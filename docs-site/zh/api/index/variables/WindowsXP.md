@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / WindowsXP
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / WindowsXP
 
 # Variable: WindowsXP
 
-&gt; `const` **WindowsXP**: `ForwardRefExoticComponent`\&lt;[`WindowsXPProps`](/windows-xp/docs/zh/api/index/interfaces/WindowsXPProps.md) & `RefAttributes`\&lt;[`XPHandle`](/windows-xp/docs/zh/api/index/interfaces/XPHandle.md)\&gt;\&gt;
+&gt; `const` **WindowsXP**: `ForwardRefExoticComponent`\&lt;[`WindowsXPProps`](/zh/api/index/interfaces/WindowsXPProps.md) & `RefAttributes`\&lt;[`XPHandle`](/zh/api/index/interfaces/XPHandle.md)\&gt;\&gt;
 
 Defined in: src/lib/index.tsx:185
 

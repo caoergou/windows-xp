@@ -23,7 +23,7 @@ export default defineConfig({
     toHaveScreenshot: { maxDiffPixelRatio: 0.05, threshold: 0.2 },
   },
   use: {
-    baseURL: 'http://localhost:5173/windows-xp/',
+    baseURL: 'http://localhost:5173/',
     ...(process.env.PW_CHROMIUM_PATH
       ? { launchOptions: { executablePath: process.env.PW_CHROMIUM_PATH } }
       : {}),
@@ -36,7 +36,7 @@ export default defineConfig({
   ],
   webServer: {
     command: 'npm run dev',
-    url: 'http://localhost:5173/windows-xp/',
+    url: 'http://localhost:5173/',
     timeout: 120000,
     reuseExistingServer: !process.env.CI,
   },

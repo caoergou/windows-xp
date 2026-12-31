@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / PuzzleGraph
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / PuzzleGraph
 
 # Interface: PuzzleGraph
 
@@ -20,7 +20,7 @@ Scenario id of the compiled output.
 
 ### initialFlags?
 
-&gt; `optional` **initialFlags?**: `Record`\&lt;`string`, [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)\&gt;
+&gt; `optional` **initialFlags?**: `Record`\&lt;`string`, [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)\&gt;
 
 Defined in: src/scenario/puzzleGraph.ts:110
 
@@ -28,7 +28,7 @@ Defined in: src/scenario/puzzleGraph.ts:110
 
 ### puzzles
 
-&gt; **puzzles**: [`PuzzleNode`](/windows-xp/docs/zh/api/index/interfaces/PuzzleNode.md)[]
+&gt; **puzzles**: [`PuzzleNode`](/zh/api/index/interfaces/PuzzleNode.md)[]
 
 Defined in: src/scenario/puzzleGraph.ts:111
 
@@ -36,7 +36,7 @@ Defined in: src/scenario/puzzleGraph.ts:111
 
 ### rehearsal?
 
-&gt; `optional` **rehearsal?**: [`RehearsalPlan`](/windows-xp/docs/zh/api/index/interfaces/RehearsalPlan.md)
+&gt; `optional` **rehearsal?**: [`RehearsalPlan`](/zh/api/index/interfaces/RehearsalPlan.md)
 
 Defined in: src/scenario/puzzleGraph.ts:115
 

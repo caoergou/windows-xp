@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-18%20%7C%2019-blue.svg)](https://reactjs.org/)
 
-[Live Demo](https://itseric.dev/windows-xp/) · [English desktop](https://itseric.dev/windows-xp/demo/en/) · [中文桌面](https://itseric.dev/windows-xp/demo/zh/) · [Docs](https://itseric.dev/windows-xp/docs/) · [Roadmap](docs/ROADMAP.md) · [Report Bug](https://github.com/caoergou/windows-xp/issues)
+[Live Demo](https://windows-xp.itseric.dev/) · [English desktop](https://windows-xp.itseric.dev/demo/en/) · [中文桌面](https://windows-xp.itseric.dev/demo/zh/) · [Docs](https://windows-xp.itseric.dev/docs/) · [Roadmap](docs/ROADMAP.md) · [Report Bug](https://github.com/caoergou/windows-xp/issues)
 
 > The live demo is a real, running desktop you can drag — no login needed (the demos use `autoLogin`). The two desktop links above drop you straight into the English or Chinese world.
 
@@ -54,7 +54,7 @@ No clone or local setup is required. Both examples install the published npm pac
 | Minimal React embed              | [Open in StackBlitz](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/quick-start?file=src%2FApp.jsx)  | [Open in CodeSandbox](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/quick-start)  |
 | Custom files + declarative story | [Open in StackBlitz](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/custom-story?file=src%2FApp.jsx) | [Open in CodeSandbox](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/custom-story) |
 
-Want to inspect features without opening an editor? Try a [deep-linked Explorer window](https://itseric.dev/windows-xp/demo/en/?lang=en&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3) or the [boot, login, and prologue story](https://itseric.dev/windows-xp/demo/zh/?lang=zh&session=full&scenario=prologue&persistence=none).
+Want to inspect features without opening an editor? Try a [deep-linked Explorer window](https://windows-xp.itseric.dev/demo/en/?lang=en&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3) or the [boot, login, and prologue story](https://windows-xp.itseric.dev/demo/zh/?lang=zh&session=full&scenario=prologue&persistence=none).
 
 ## Why this one?
 
@@ -82,7 +82,7 @@ Plenty of projects _look_ like Windows XP. This one is built to be **used inside
   ```jsx
   import { XPButton } from '@caoergou/windows-xp/components';
   ```
-  See the [gallery](https://itseric.dev/windows-xp/gallery/) for every primitive.
+  See the [gallery](https://windows-xp.itseric.dev/gallery/) for every primitive.
 - 🔍 **Faithful to XP** — colors, fonts, sounds, and behaviors are audited against real Windows XP SP3 and documented in [FIDELITY.md](FIDELITY.md).
 
 ## What people build with it
@@ -90,8 +90,8 @@ Plenty of projects _look_ like Windows XP. This one is built to be **used inside
 | Scenario                                                                                                | The relevant pieces                                                                                                                                                                                 |
 | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Portfolio / personal site** — your projects as desktop folders, About.txt in Notepad                  | `fileSystemMode="replace"`, custom apps, the built-in Internet Explorer app can open your deployed sites                                                                                            |
-| **Markdown blog** — posts as `.md` files opened in the Markdown Viewer, permalinks, RSS/sitemap for SEO | `buildContentFs`/`postFromMarkdown`, deep links, `buildRssFeed`/`buildSitemap` — see [Build a blog on the desktop](https://itseric.dev/windows-xp/docs/guide/blog)                               |
-| **Puzzle game / ARG** — locked folders, chat-log clues, a desktop that reacts to the player             | `locked`/`password`/`broken` file attributes, `onEvent`, the data-driven [scenario / story scripting system](https://itseric.dev/windows-xp/docs/guide/scenarios) (write puzzle stories as JSON) |
+| **Markdown blog** — posts as `.md` files opened in the Markdown Viewer, permalinks, RSS/sitemap for SEO | `buildContentFs`/`postFromMarkdown`, deep links, `buildRssFeed`/`buildSitemap` — see [Build a blog on the desktop](https://windows-xp.itseric.dev/docs/guide/blog)                               |
+| **Puzzle game / ARG** — locked folders, chat-log clues, a desktop that reacts to the player             | `locked`/`password`/`broken` file attributes, `onEvent`, the data-driven [scenario / story scripting system](https://windows-xp.itseric.dev/docs/guide/scenarios) (write puzzle stories as JSON) |
 | **Marketing / creative campaign** — a branded Y2K world (see A24's _Y2K_ promo site for the genre)      | embedded mode, content replacement, wallpaper/avatar injection                                                                                                                                      |
 | **Nostalgia content site** — 2000s Chinese internet or English-language Y2K, as data                    | culture packages (`cultures` prop)                                                                                                                                                                  |
 | **Teaching sandbox** — a risk-free machine to demonstrate on                                            | `skipBoot`/`autoLogin`, imperative handle, isolated storage                                                                                                                                         |
@@ -175,7 +175,7 @@ export default function App() {
 
 Top-level keys are merged into the desktop root — so put files and folders at the top level (do **not** wrap them in a `"Desktop"` folder).
 
-Every prop, the event catalog, the `XPHandle` methods, culture-package authoring, and subpath imports (`/components`, `/apps`, `/hooks`, `/theme`, `/registry`) are documented on the **[docs site](https://itseric.dev/windows-xp/docs/)**.
+Every prop, the event catalog, the `XPHandle` methods, culture-package authoring, and subpath imports (`/components`, `/apps`, `/hooks`, `/theme`, `/registry`) are documented on the **[docs site](https://windows-xp.itseric.dev/docs/)**.
 
 ## Built-in applications
 
@@ -195,7 +195,7 @@ The [original roadmap](docs/ROADMAP.md) is complete: the engine APIs, data-drive
 
 | Doc                                                                 | What's in it                                                       |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Docs site](https://itseric.dev/windows-xp/docs/) (`docs-site/`) | Consumer API: props, events, ref, subpaths, authoring              |
+| [Docs site](https://windows-xp.itseric.dev/docs/) (`docs-site/`) | Consumer API: props, events, ref, subpaths, authoring              |
 | [USAGE.md](USAGE.md)                                                | Thin jump index into the docs site                                 |
 | [FIDELITY.md](FIDELITY.md)                                          | The XP-authenticity baseline: per-behavior scoring + design tokens |
 | [AGENTS.md](AGENTS.md) / [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | Principles & code rules for contributors                           |

@@ -13,7 +13,7 @@ import pkg from './package.json';
 //   /lab/        → event lab (the glass box, moved off the landing page)
 export default defineConfig({
   plugins: [react()],
-  base: '/windows-xp/',
+  base: '/',
   // `.cur` cursor files are JS-imported by the theme's chrome sheet
   // (src/themes/xp/chromeCss.ts, #213 B1) — not a Vite built-in asset type.
   assetsInclude: ['**/*.cur'],

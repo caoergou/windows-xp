@@ -14,7 +14,7 @@ title: Props 参考
 | ----------- | --------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | `username`  | string          | `'User'`         | 登录界面用户名                                                                                                                      |
 | `password`  | string          | `'forthe2000s'`  | 登录密码                                                                                                                            |
-| `avatar`    | string          | 内置 XP 用户头像 | 登录/用户头像 —— 可以是 `XPIcon` 图标 id（如 `'user'`、`'folder'`）或图片 URL。完整图标列表见[组件画廊](/windows-xp/gallery/)       |
+| `avatar`    | string          | 内置 XP 用户头像 | 登录/用户头像 —— 可以是 `XPIcon` 图标 id（如 `'user'`、`'folder'`）或图片 URL。完整图标列表见[组件画廊](https://windows-xp.itseric.dev/gallery/)       |
 | `language`  | string          | `'en'`           | 初始语言（`'en'` 或 `'zh'`；其他代码需要文化包提供 `i18n` 资源）                                                                    |
 | `skipBoot`  | boolean         | `false`          | 首次加载时跳过开机画面                                                                                                              |
 | `autoLogin` | boolean         | `false`          | 跳过登录界面                                                                                                                        |

@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / Condition
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / Condition
 
 # Type Alias: Condition
 
-&gt; **Condition** = \{ `all`: `Condition`[]; \} \| \{ `any`: `Condition`[]; \} \| \{ `not`: `Condition`; \} \| \{ `eq?`: [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md); `flag`: `string`; `gte?`: `number`; `lte?`: `number`; \} \| \{ `event`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; \} \| \{ `happened`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/windows-xp/docs/zh/api/index/type-aliases/XPEventType.md); \}; \} \| \{ `count`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/windows-xp/docs/zh/api/index/type-aliases/XPEventType.md); \}; `eq?`: `number`; `gte?`: `number`; `lte?`: `number`; \} \| \{ `exists`: `string`[]; \} \| \{ `unlocked`: `string`[]; \} \| \{ `contentContains`: \{ `contains`: `string`; `path`: `string`[]; \}; \} \| \{ `pinned`: `string`; \} \| \{ `linked`: \{ `a`: `string`; `b`: `string`; \}; \} \| \{ `searched`: `string`; \} \| \{ `found`: `string`; \}
+&gt; **Condition** = \{ `all`: `Condition`[]; \} \| \{ `any`: `Condition`[]; \} \| \{ `not`: `Condition`; \} \| \{ `eq?`: [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md); `flag`: `string`; `gte?`: `number`; `lte?`: `number`; \} \| \{ `event`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; \} \| \{ `happened`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/zh/api/index/type-aliases/XPEventType.md); \}; \} \| \{ `count`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/zh/api/index/type-aliases/XPEventType.md); \}; `eq?`: `number`; `gte?`: `number`; `lte?`: `number`; \} \| \{ `exists`: `string`[]; \} \| \{ `unlocked`: `string`[]; \} \| \{ `contentContains`: \{ `contains`: `string`; `path`: `string`[]; \}; \} \| \{ `pinned`: `string`; \} \| \{ `linked`: \{ `a`: `string`; `b`: `string`; \}; \} \| \{ `searched`: `string`; \} \| \{ `found`: `string`; \}
 
 Defined in: src/scenario/types.ts:31
 
@@ -38,7 +38,7 @@ NOT — the child must not hold.
 
 ### Type Literal
 
-\{ `eq?`: [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md); `flag`: `string`; `gte?`: `number`; `lte?`: `number`; \}
+\{ `eq?`: [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md); `flag`: `string`; `gte?`: `number`; `lte?`: `number`; \}
 
 Flag predicate. With no comparator, tests truthiness. `eq` compares equality;
 `gte`/`lte` compare numerically (counters).
@@ -56,7 +56,7 @@ event's field (deep-equal for arrays like `path`).
 
 ### Type Literal
 
-\{ `happened`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/windows-xp/docs/zh/api/index/type-aliases/XPEventType.md); \}; \}
+\{ `happened`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/zh/api/index/type-aliases/XPEventType.md); \}; \}
 
 True if an event of `type` matching `match` has ever happened (event journal).
 
@@ -64,7 +64,7 @@ True if an event of `type` matching `match` has ever happened (event journal).
 
 ### Type Literal
 
-\{ `count`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/windows-xp/docs/zh/api/index/type-aliases/XPEventType.md); \}; `eq?`: `number`; `gte?`: `number`; `lte?`: `number`; \}
+\{ `count`: \{ `match?`: `Record`\&lt;`string`, `Scalar` \| `Scalar`[]\&gt;; `type`: [`XPEventType`](/zh/api/index/type-aliases/XPEventType.md); \}; `eq?`: `number`; `gte?`: `number`; `lte?`: `number`; \}
 
 Count of journal events of `type` matching `match`, compared with `gte`/`lte`/`eq`.
 

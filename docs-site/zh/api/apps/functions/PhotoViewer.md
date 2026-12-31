@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [apps](/windows-xp/docs/zh/api/apps/index.md) / PhotoViewer
+[@caoergou/windows-xp](/zh/api/index.md) / [apps](/zh/api/apps/index.md) / PhotoViewer
 
 # Function: PhotoViewer()
 

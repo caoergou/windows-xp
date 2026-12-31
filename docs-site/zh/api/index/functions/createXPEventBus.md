@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / createXPEventBus
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / createXPEventBus
 
 # Function: createXPEventBus()
 
-&gt; **createXPEventBus**(): [`XPEventBus`](/windows-xp/docs/zh/api/index/classes/XPEventBus.md)
+&gt; **createXPEventBus**(): [`XPEventBus`](/zh/api/index/classes/XPEventBus.md)
 
 Defined in: src/events.ts:231
 
@@ -12,4 +12,4 @@ make one bus, pass it to `EventBusProvider`, and observe it via `subscribe`
 
 ## Returns
 
-[`XPEventBus`](/windows-xp/docs/zh/api/index/classes/XPEventBus.md)
+[`XPEventBus`](/zh/api/index/classes/XPEventBus.md)

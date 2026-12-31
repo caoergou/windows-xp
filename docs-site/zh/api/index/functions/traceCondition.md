@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / traceCondition
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / traceCondition
 
 # Function: traceCondition()
 
-&gt; **traceCondition**(`condition`, `ctx`): [`ConditionTrace`](/windows-xp/docs/zh/api/index/interfaces/ConditionTrace.md)
+&gt; **traceCondition**(`condition`, `ctx`): [`ConditionTrace`](/zh/api/index/interfaces/ConditionTrace.md)
 
 Defined in: src/scenario/trace.ts:70
 
@@ -12,7 +12,7 @@ Build the truth-annotated trace tree for a condition.
 
 ### condition
 
-[`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md) \| `undefined`
+[`Condition`](/zh/api/index/type-aliases/Condition.md) \| `undefined`
 
 ### ctx
 
@@ -20,4 +20,4 @@ Build the truth-annotated trace tree for a condition.
 
 ## Returns
 
-[`ConditionTrace`](/windows-xp/docs/zh/api/index/interfaces/ConditionTrace.md)
+[`ConditionTrace`](/zh/api/index/interfaces/ConditionTrace.md)

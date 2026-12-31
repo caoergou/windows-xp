@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / buildSitemap
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / buildSitemap
 
 # Function: buildSitemap()
 
@@ -15,11 +15,11 @@ the post has a `date` (use an ISO / `YYYY-MM-DD` date for a valid sitemap).
 
 ### manifest
 
-[`ContentManifest`](/windows-xp/docs/zh/api/index/type-aliases/ContentManifest.md)
+[`ContentManifest`](/zh/api/index/type-aliases/ContentManifest.md)
 
 ### site
 
-[`SiteMeta`](/windows-xp/docs/zh/api/index/interfaces/SiteMeta.md)
+[`SiteMeta`](/zh/api/index/interfaces/SiteMeta.md)
 
 ## Returns
 

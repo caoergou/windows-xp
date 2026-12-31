@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPEventBus
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPEventBus
 
 # Class: XPEventBus
 
@@ -29,7 +29,7 @@ Defined in: src/events.ts:215
 
 ##### event
 
-[`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)
+[`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)
 
 #### Returns
 
@@ -47,7 +47,7 @@ Defined in: src/events.ts:208
 
 ##### listener
 
-[`XPEventListener`](/windows-xp/docs/zh/api/index/type-aliases/XPEventListener.md)
+[`XPEventListener`](/zh/api/index/type-aliases/XPEventListener.md)
 
 #### Returns
 

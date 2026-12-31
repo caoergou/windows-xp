@@ -2,11 +2,11 @@
 title: "函数：defineApp()"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / defineApp
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / defineApp
 
 # 函数：defineApp()
 
-&gt; **defineApp**\&lt;`TProps`\&gt;(`config`): [`AppRegistryEntry`](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)\&lt;`TProps`\&gt;
+&gt; **defineApp**\&lt;`TProps`\&gt;(`config`): [`AppRegistryEntry`](/zh/api/index/interfaces/AppRegistryEntry.md)\&lt;`TProps`\&gt;
 
 定义于：src/registry/defineApp.tsx:98
 
@@ -16,17 +16,17 @@ title: "函数：defineApp()"
 
 ### TProps
 
-`TProps` _extends_ [`SerializableProps`](/windows-xp/docs/zh/api/registry/type-aliases/SerializableProps.md) = `Record`\&lt;`string`, `never`\&gt;
+`TProps` _extends_ [`SerializableProps`](/zh/api/registry/type-aliases/SerializableProps.md) = `Record`\&lt;`string`, `never`\&gt;
 
 ## 参数
 
 ### config
 
-[`DefineAppConfig`](/windows-xp/docs/zh/api/registry/interfaces/DefineAppConfig.md)\&lt;`TProps`\&gt;
+[`DefineAppConfig`](/zh/api/registry/interfaces/DefineAppConfig.md)\&lt;`TProps`\&gt;
 
 ## 返回值
 
-[`AppRegistryEntry`](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)\&lt;`TProps`\&gt;
+[`AppRegistryEntry`](/zh/api/index/interfaces/AppRegistryEntry.md)\&lt;`TProps`\&gt;
 
 ## 示例
 

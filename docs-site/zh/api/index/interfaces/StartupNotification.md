@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / StartupNotification
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / StartupNotification
 
 # Interface: StartupNotification
 
@@ -99,4 +99,4 @@ i18n key for the title; takes precedence over title
 Defined in: src/data/culture/types.ts:78
 
 Resident tray icon (XPIcon key). When set, the icon stays in the tray; the balloon tail points to it,
-and clicking the icon or balloon opens [app](/windows-xp/docs/zh/api/index/interfaces/StartupNotification.md#app). Leaving it empty makes the balloon pop from the notification area (right side).
+and clicking the icon or balloon opens [app](/zh/api/index/interfaces/StartupNotification.md#app). Leaving it empty makes the balloon pop from the notification area (right side).

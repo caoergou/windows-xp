@@ -2,13 +2,13 @@
 title: "接口：NotifyOptions"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / NotifyOptions
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / NotifyOptions
 
 # 接口：NotifyOptions
 
 定义于：src/context/TrayContext.tsx:23
 
-[TrayContextType.notify](/windows-xp/docs/zh/api/index/interfaces/TrayContextType.md#notify) 的选项（#118）。
+[TrayContextType.notify](/zh/api/index/interfaces/TrayContextType.md#notify) 的选项（#118）。
 
 ## 属性
 

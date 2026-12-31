@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / FlagChange
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / FlagChange
 
 # Interface: FlagChange
 
@@ -28,6 +28,6 @@ Defined in: src/devtools/traceChannel.ts:36
 
 ### value
 
-&gt; **value**: [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)
+&gt; **value**: [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)
 
 Defined in: src/devtools/traceChannel.ts:37

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [theme](/windows-xp/docs/zh/api/theme/index.md) / TIME
+[@caoergou/windows-xp](/zh/api/index.md) / [theme](/zh/api/theme/index.md) / TIME
 
 # Variable: TIME
 

@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / fsTreeToSolveNodes
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / fsTreeToSolveNodes
 
 # Function: fsTreeToSolveNodes()
 
-&gt; **fsTreeToSolveNodes**(`root`): [`SolveFsNode`](/windows-xp/docs/zh/api/index/interfaces/SolveFsNode.md)[]
+&gt; **fsTreeToSolveNodes**(`root`): [`SolveFsNode`](/zh/api/index/interfaces/SolveFsNode.md)[]
 
 Defined in: src/scenario/rehearsal.ts:83
 
@@ -14,8 +14,8 @@ starting world rather than an empty disk.
 
 ### root
 
-[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)
+[`FileNode`](/zh/api/index/type-aliases/FileNode.md)
 
 ## Returns
 
-[`SolveFsNode`](/windows-xp/docs/zh/api/index/interfaces/SolveFsNode.md)[]
+[`SolveFsNode`](/zh/api/index/interfaces/SolveFsNode.md)[]

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / PuzzleNode
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / PuzzleNode
 
 # Interface: PuzzleNode
 
@@ -20,7 +20,7 @@ Marks an act bottleneck: everything "after" it must transitively require it.
 
 ### grants?
 
-&gt; `optional` **grants?**: [`Action`](/windows-xp/docs/zh/api/index/type-aliases/Action.md)[]
+&gt; `optional` **grants?**: [`Action`](/zh/api/index/type-aliases/Action.md)[]
 
 Defined in: src/scenario/puzzleGraph.ts:99
 
@@ -30,7 +30,7 @@ Actions performed once, when the puzzle is solved (reveals, unlocks).
 
 ### hints?
 
-&gt; `optional` **hints?**: [`PuzzleHint`](/windows-xp/docs/zh/api/index/interfaces/PuzzleHint.md)[]
+&gt; `optional` **hints?**: [`PuzzleHint`](/zh/api/index/interfaces/PuzzleHint.md)[]
 
 Defined in: src/scenario/puzzleGraph.ts:101
 
@@ -72,7 +72,7 @@ Puzzle ids that must be solved before this one can be solved.
 
 ### solvedWhen
 
-&gt; **solvedWhen**: [`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+&gt; **solvedWhen**: [`Condition`](/zh/api/index/type-aliases/Condition.md)
 
 Defined in: src/scenario/puzzleGraph.ts:97
 

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / SeekResult
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / SeekResult
 
 # Interface: SeekResult
 
@@ -8,13 +8,13 @@ The deterministic state of a seek, tagged with the tape index it lands on.
 
 ## Extends
 
-- [`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md)
+- [`SolveResult`](/zh/api/index/interfaces/SolveResult.md)
 
 ## Properties
 
 ### actions
 
-&gt; **actions**: [`Action`](/windows-xp/docs/zh/api/index/type-aliases/Action.md)[]
+&gt; **actions**: [`Action`](/zh/api/index/type-aliases/Action.md)[]
 
 Defined in: src/scenario/solver.ts:42
 
@@ -22,7 +22,7 @@ Non-flag side-effecting actions, in order (each `notify`/`unlock`/`emit`/…).
 
 #### Inherited from
 
-[`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md).[`actions`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md#actions)
+[`SolveResult`](/zh/api/index/interfaces/SolveResult.md).[`actions`](/zh/api/index/interfaces/SolveResult.md#actions)
 
 ---
 
@@ -36,13 +36,13 @@ Per-trigger fire counts, keyed by trigger id or index.
 
 #### Inherited from
 
-[`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md).[`fired`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md#fired)
+[`SolveResult`](/zh/api/index/interfaces/SolveResult.md).[`fired`](/zh/api/index/interfaces/SolveResult.md#fired)
 
 ---
 
 ### flags
 
-&gt; **flags**: `Record`\&lt;`string`, [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)\&gt;
+&gt; **flags**: `Record`\&lt;`string`, [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)\&gt;
 
 Defined in: src/scenario/solver.ts:36
 
@@ -50,7 +50,7 @@ Final flag values.
 
 #### Inherited from
 
-[`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md).[`flags`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md#flags)
+[`SolveResult`](/zh/api/index/interfaces/SolveResult.md).[`flags`](/zh/api/index/interfaces/SolveResult.md#flags)
 
 ---
 
@@ -66,7 +66,7 @@ The tape index this state corresponds to (−1 = before any step).
 
 ### journal
 
-&gt; **journal**: [`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)[]
+&gt; **journal**: [`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)[]
 
 Defined in: src/scenario/solver.ts:38
 
@@ -74,4 +74,4 @@ The (bounded) event journal, matching the runtime.
 
 #### Inherited from
 
-[`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md).[`journal`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md#journal)
+[`SolveResult`](/zh/api/index/interfaces/SolveResult.md).[`journal`](/zh/api/index/interfaces/SolveResult.md#journal)

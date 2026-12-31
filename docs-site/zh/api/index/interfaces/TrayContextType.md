@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / TrayContextType
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / TrayContextType
 
 # Interface: TrayContextType
 
@@ -28,7 +28,7 @@ Dismiss a queued or visible notification by id.
 
 ### items
 
-&gt; **items**: [`TrayItem`](/windows-xp/docs/zh/api/index/interfaces/TrayItem.md)[]
+&gt; **items**: [`TrayItem`](/zh/api/index/interfaces/TrayItem.md)[]
 
 Defined in: src/context/TrayContext.tsx:49
 
@@ -48,7 +48,7 @@ and `notification:click` on click. Returns the notification id.
 
 ##### options
 
-[`NotifyOptions`](/windows-xp/docs/zh/api/index/interfaces/NotifyOptions.md)
+[`NotifyOptions`](/zh/api/index/interfaces/NotifyOptions.md)
 
 #### Returns
 
@@ -70,7 +70,7 @@ Defined in: src/context/TrayContext.tsx:50
 
 ##### config
 
-`Omit`\&lt;[`TrayItem`](/windows-xp/docs/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;
+`Omit`\&lt;[`TrayItem`](/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;
 
 #### Returns
 
@@ -110,7 +110,7 @@ Defined in: src/context/TrayContext.tsx:52
 
 ##### updates
 
-`Partial`\&lt;`Omit`\&lt;[`TrayItem`](/windows-xp/docs/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;\&gt;
+`Partial`\&lt;`Omit`\&lt;[`TrayItem`](/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;\&gt;
 
 #### Returns
 

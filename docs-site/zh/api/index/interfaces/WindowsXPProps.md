@@ -2,7 +2,7 @@
 title: "接口：WindowsXPProps"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / WindowsXPProps
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / WindowsXPProps
 
 # 接口：WindowsXPProps
 
@@ -12,7 +12,7 @@ title: "接口：WindowsXPProps"
 
 ### apps?
 
-> `optional` **apps?**: [`AppRegistryEntry`](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)&lt;`unknown`&gt;[]
+> `optional` **apps?**: [`AppRegistryEntry`](/zh/api/index/interfaces/AppRegistryEntry.md)&lt;`unknown`&gt;[]
 
 定义于：src/lib/index.tsx:52
 
@@ -42,7 +42,7 @@ title: "接口：WindowsXPProps"
 
 ### boot?
 
-> `optional` **boot?**: [`BootBranding`](/windows-xp/docs/zh/api/index/interfaces/BootBranding.md)
+> `optional` **boot?**: [`BootBranding`](/zh/api/index/interfaces/BootBranding.md)
 
 定义于：src/lib/index.tsx:138
 
@@ -53,7 +53,7 @@ title: "接口：WindowsXPProps"
 
 ### cultures?
 
-> `optional` **cultures?**: [`CulturePackage`](/windows-xp/docs/zh/api/index/interfaces/CulturePackage.md)[]
+> `optional` **cultures?**: [`CulturePackage`](/zh/api/index/interfaces/CulturePackage.md)[]
 
 定义于：src/lib/index.tsx:50
 
@@ -63,7 +63,7 @@ title: "接口：WindowsXPProps"
 
 ### customFileSystem?
 
-> `optional` **customFileSystem?**: `Record`&lt;`string`, [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)&gt;
+> `optional` **customFileSystem?**: `Record`&lt;`string`, [`FileNode`](/zh/api/index/type-aliases/FileNode.md)&gt;
 
 定义于：src/lib/index.tsx:35
 
@@ -204,7 +204,7 @@ title: "接口：WindowsXPProps"
 
 ### lessons?
 
-> `optional` **lessons?**: [`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)[]
+> `optional` **lessons?**: [`Lesson`](/zh/api/index/interfaces/Lesson.md)[]
 
 定义于：src/lib/index.tsx:158
 
@@ -226,7 +226,7 @@ title: "接口：WindowsXPProps"
 
 ### login?
 
-> `optional` **login?**: [`LoginBranding`](/windows-xp/docs/zh/api/index/interfaces/LoginBranding.md)
+> `optional` **login?**: [`LoginBranding`](/zh/api/index/interfaces/LoginBranding.md)
 
 定义于：src/lib/index.tsx:144
 
@@ -238,7 +238,7 @@ title: "接口：WindowsXPProps"
 
 ### markdown?
 
-> `optional` **markdown?**: [`MarkdownOptions`](/windows-xp/docs/zh/api/index/interfaces/MarkdownOptions.md)
+> `optional` **markdown?**: [`MarkdownOptions`](/zh/api/index/interfaces/MarkdownOptions.md)
 
 定义于：src/lib/index.tsx:73
 
@@ -263,7 +263,7 @@ title: "接口：WindowsXPProps"
 
 ### onEvent?
 
-> `optional` **onEvent?**: [`XPEventListener`](/windows-xp/docs/zh/api/index/type-aliases/XPEventListener.md)
+> `optional` **onEvent?**: [`XPEventListener`](/zh/api/index/type-aliases/XPEventListener.md)
 
 定义于：src/lib/index.tsx:167
 
@@ -294,7 +294,7 @@ title: "接口：WindowsXPProps"
 
 ### persistence?
 
-> `optional` **persistence?**: [`PersistenceMode`](/windows-xp/docs/zh/api/index/type-aliases/PersistenceMode.md)
+> `optional` **persistence?**: [`PersistenceMode`](/zh/api/index/type-aliases/PersistenceMode.md)
 
 定义于：src/lib/index.tsx:65
 
@@ -306,7 +306,7 @@ title: "接口：WindowsXPProps"
 
 ### routes?
 
-> `optional` **routes?**: [`DeepLinkRoutes`](/windows-xp/docs/zh/api/index/type-aliases/DeepLinkRoutes.md)
+> `optional` **routes?**: [`DeepLinkRoutes`](/zh/api/index/type-aliases/DeepLinkRoutes.md)
 
 定义于：src/lib/index.tsx:125
 
@@ -317,7 +317,7 @@ title: "接口：WindowsXPProps"
 
 ### scenario?
 
-> `optional` **scenario?**: [`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+> `optional` **scenario?**: [`Scenario`](/zh/api/index/interfaces/Scenario.md)
 
 定义于：src/lib/index.tsx:151
 
@@ -375,7 +375,7 @@ localStorage / IndexedDB 键的命名空间前缀（默认：`'xp_'`）。
 
 ### wallpapers?
 
-> `optional` **wallpapers?**: [`WallpaperItem`](/windows-xp/docs/zh/api/index/interfaces/WallpaperItem.md)[]
+> `optional` **wallpapers?**: [`WallpaperItem`](/zh/api/index/interfaces/WallpaperItem.md)[]
 
 定义于：src/lib/index.tsx:46
 

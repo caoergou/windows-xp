@@ -2,7 +2,7 @@
 title: "components"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / components
+[@caoergou/windows-xp](/zh/api/index.md) / components
 
 # components
 
@@ -10,65 +10,65 @@ title: "components"
 
 ## 类
 
-- [ErrorBoundary](/windows-xp/docs/zh/api/components/classes/ErrorBoundary.md)
+- [ErrorBoundary](/zh/api/components/classes/ErrorBoundary.md)
 
 ## 接口
 
-- [BalloonTipProps](/windows-xp/docs/zh/api/components/interfaces/BalloonTipProps.md)
+- [BalloonTipProps](/zh/api/components/interfaces/BalloonTipProps.md)
 
 ## 变量
 
-- [BalloonTip](/windows-xp/docs/zh/api/components/variables/BalloonTip.md)
-- [BootScreen](/windows-xp/docs/zh/api/components/variables/BootScreen.md)
-- [BsodScreen](/windows-xp/docs/zh/api/components/variables/BsodScreen.md)
-- [ContextMenu](/windows-xp/docs/zh/api/components/variables/ContextMenu.md)
-- [Desktop](/windows-xp/docs/zh/api/components/variables/Desktop.md)
-- [DesktopProperties](/windows-xp/docs/zh/api/components/variables/DesktopProperties.md)
-- [FileProperties](/windows-xp/docs/zh/api/components/variables/FileProperties.md)
-- [LoginScreen](/windows-xp/docs/zh/api/components/variables/LoginScreen.md)
-- [MobileWarning](/windows-xp/docs/zh/api/components/variables/MobileWarning.md)
-- [ResizableWrapper](/windows-xp/docs/zh/api/components/variables/ResizableWrapper.md)
-- [StartButton](/windows-xp/docs/zh/api/components/variables/StartButton.md)
-- [StartMenu](/windows-xp/docs/zh/api/components/variables/StartMenu.md)
-- [SystemTray](/windows-xp/docs/zh/api/components/variables/SystemTray.md)
-- [Taskbar](/windows-xp/docs/zh/api/components/variables/Taskbar.md)
-- [TaskList](/windows-xp/docs/zh/api/components/variables/TaskList.md)
-- [VolumePopup](/windows-xp/docs/zh/api/components/variables/VolumePopup.md)
-- [Window](/windows-xp/docs/zh/api/components/variables/Window.md)
-- [WindowChrome](/windows-xp/docs/zh/api/components/variables/WindowChrome.md)
-- [WindowControls](/windows-xp/docs/zh/api/components/variables/WindowControls.md)
-- [XPButton](/windows-xp/docs/zh/api/components/variables/XPButton.md)
-- [XPCheckbox](/windows-xp/docs/zh/api/components/variables/XPCheckbox.md)
-- [XPDialog](/windows-xp/docs/zh/api/components/variables/XPDialog.md)
-- [XPGroupBox](/windows-xp/docs/zh/api/components/variables/XPGroupBox.md)
-- [XPInput](/windows-xp/docs/zh/api/components/variables/XPInput.md)
-- [XPMenuBar](/windows-xp/docs/zh/api/components/variables/XPMenuBar.md)
-- [XPMenuBarItem](/windows-xp/docs/zh/api/components/variables/XPMenuBarItem.md)
-- [XPMenuDropdown](/windows-xp/docs/zh/api/components/variables/XPMenuDropdown.md)
-- [XPMenuDropdownItem](/windows-xp/docs/zh/api/components/variables/XPMenuDropdownItem.md)
-- [XPMenuMark](/windows-xp/docs/zh/api/components/variables/XPMenuMark.md)
-- [XPMenuSeparator](/windows-xp/docs/zh/api/components/variables/XPMenuSeparator.md)
-- [XPMenuSlot](/windows-xp/docs/zh/api/components/variables/XPMenuSlot.md)
-- [XPProgressBar](/windows-xp/docs/zh/api/components/variables/XPProgressBar.md)
-- [XPRadio](/windows-xp/docs/zh/api/components/variables/XPRadio.md)
-- [XPSelect](/windows-xp/docs/zh/api/components/variables/XPSelect.md)
-- [XPStatusBar](/windows-xp/docs/zh/api/components/variables/XPStatusBar.md)
-- [XPStatusBarField](/windows-xp/docs/zh/api/components/variables/XPStatusBarField.md)
-- [XPTabs](/windows-xp/docs/zh/api/components/variables/XPTabs.md)
-- [XPTextInput](/windows-xp/docs/zh/api/components/variables/XPTextInput.md)
-- [XPTooltip](/windows-xp/docs/zh/api/components/variables/XPTooltip.md)
+- [BalloonTip](/zh/api/components/variables/BalloonTip.md)
+- [BootScreen](/zh/api/components/variables/BootScreen.md)
+- [BsodScreen](/zh/api/components/variables/BsodScreen.md)
+- [ContextMenu](/zh/api/components/variables/ContextMenu.md)
+- [Desktop](/zh/api/components/variables/Desktop.md)
+- [DesktopProperties](/zh/api/components/variables/DesktopProperties.md)
+- [FileProperties](/zh/api/components/variables/FileProperties.md)
+- [LoginScreen](/zh/api/components/variables/LoginScreen.md)
+- [MobileWarning](/zh/api/components/variables/MobileWarning.md)
+- [ResizableWrapper](/zh/api/components/variables/ResizableWrapper.md)
+- [StartButton](/zh/api/components/variables/StartButton.md)
+- [StartMenu](/zh/api/components/variables/StartMenu.md)
+- [SystemTray](/zh/api/components/variables/SystemTray.md)
+- [Taskbar](/zh/api/components/variables/Taskbar.md)
+- [TaskList](/zh/api/components/variables/TaskList.md)
+- [VolumePopup](/zh/api/components/variables/VolumePopup.md)
+- [Window](/zh/api/components/variables/Window.md)
+- [WindowChrome](/zh/api/components/variables/WindowChrome.md)
+- [WindowControls](/zh/api/components/variables/WindowControls.md)
+- [XPButton](/zh/api/components/variables/XPButton.md)
+- [XPCheckbox](/zh/api/components/variables/XPCheckbox.md)
+- [XPDialog](/zh/api/components/variables/XPDialog.md)
+- [XPGroupBox](/zh/api/components/variables/XPGroupBox.md)
+- [XPInput](/zh/api/components/variables/XPInput.md)
+- [XPMenuBar](/zh/api/components/variables/XPMenuBar.md)
+- [XPMenuBarItem](/zh/api/components/variables/XPMenuBarItem.md)
+- [XPMenuDropdown](/zh/api/components/variables/XPMenuDropdown.md)
+- [XPMenuDropdownItem](/zh/api/components/variables/XPMenuDropdownItem.md)
+- [XPMenuMark](/zh/api/components/variables/XPMenuMark.md)
+- [XPMenuSeparator](/zh/api/components/variables/XPMenuSeparator.md)
+- [XPMenuSlot](/zh/api/components/variables/XPMenuSlot.md)
+- [XPProgressBar](/zh/api/components/variables/XPProgressBar.md)
+- [XPRadio](/zh/api/components/variables/XPRadio.md)
+- [XPSelect](/zh/api/components/variables/XPSelect.md)
+- [XPStatusBar](/zh/api/components/variables/XPStatusBar.md)
+- [XPStatusBarField](/zh/api/components/variables/XPStatusBarField.md)
+- [XPTabs](/zh/api/components/variables/XPTabs.md)
+- [XPTextInput](/zh/api/components/variables/XPTextInput.md)
+- [XPTooltip](/zh/api/components/variables/XPTooltip.md)
 
 ## 函数
 
-- [PasswordDialog](/windows-xp/docs/zh/api/components/functions/PasswordDialog.md)
-- [StickyNote](/windows-xp/docs/zh/api/components/functions/StickyNote.md)
-- [SystemClock](/windows-xp/docs/zh/api/components/functions/SystemClock.md)
-- [XPAlert](/windows-xp/docs/zh/api/components/functions/XPAlert.md)
-- [XPConfirm](/windows-xp/docs/zh/api/components/functions/XPConfirm.md)
-- [XPIcon](/windows-xp/docs/zh/api/components/functions/XPIcon.md)
+- [PasswordDialog](/zh/api/components/functions/PasswordDialog.md)
+- [StickyNote](/zh/api/components/functions/StickyNote.md)
+- [SystemClock](/zh/api/components/functions/SystemClock.md)
+- [XPAlert](/zh/api/components/functions/XPAlert.md)
+- [XPConfirm](/zh/api/components/functions/XPConfirm.md)
+- [XPIcon](/zh/api/components/functions/XPIcon.md)
 
 ## 引用
 
 ### AppProviders
 
-重新导出 [AppProviders](/windows-xp/docs/zh/api/index/variables/AppProviders.md)
+重新导出 [AppProviders](/zh/api/index/variables/AppProviders.md)

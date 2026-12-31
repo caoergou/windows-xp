@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [components](/windows-xp/docs/zh/api/components/index.md) / VolumePopup
+[@caoergou/windows-xp](/zh/api/index.md) / [components](/zh/api/components/index.md) / VolumePopup
 
 # Variable: VolumePopup
 

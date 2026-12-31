@@ -2,11 +2,11 @@
 title: "函数：buildContentFs()"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / buildContentFs
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / buildContentFs
 
 # 函数：buildContentFs()
 
-> **buildContentFs**(`manifest`): `Record`\<`string`, [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\>
+> **buildContentFs**(`manifest`): `Record`\<`string`, [`FileNode`](/zh/api/index/type-aliases/FileNode.md)\>
 
 定义于：src/content/blog.ts:173
 
@@ -16,8 +16,8 @@ title: "函数：buildContentFs()"
 
 ### manifest
 
-[`ContentManifest`](/windows-xp/docs/zh/api/index/type-aliases/ContentManifest.md)
+[`ContentManifest`](/zh/api/index/type-aliases/ContentManifest.md)
 
 ## 返回值
 
-`Record`\<`string`, [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\>
+`Record`\<`string`, [`FileNode`](/zh/api/index/type-aliases/FileNode.md)\>

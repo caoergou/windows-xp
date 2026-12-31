@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [components](/windows-xp/docs/zh/api/components/index.md) / ErrorBoundary
+[@caoergou/windows-xp](/zh/api/index.md) / [components](/zh/api/components/index.md) / ErrorBoundary
 
 # Class: ErrorBoundary
 
@@ -199,7 +199,7 @@ Defined in: node_modules/@types/react/index.d.ts:1440
 
 Called immediately after updating occurs. Not called for the initial render.
 
-The snapshot is only present if [getSnapshotBeforeUpdate](/windows-xp/docs/zh/api/components/classes/ErrorBoundary.md#getsnapshotbeforeupdate) is present and returns non-null.
+The snapshot is only present if [getSnapshotBeforeUpdate](/zh/api/components/classes/ErrorBoundary.md#getsnapshotbeforeupdate) is present and returns non-null.
 
 #### Parameters
 
@@ -397,7 +397,7 @@ Defined in: node_modules/@types/react/index.d.ts:1031
 Defined in: node_modules/@types/react/index.d.ts:1434
 
 Runs before React applies the result of Component.render render to the document, and
-returns an object to be given to [componentDidUpdate](/windows-xp/docs/zh/api/components/classes/ErrorBoundary.md#componentdidupdate). Useful for saving
+returns an object to be given to [componentDidUpdate](/zh/api/components/classes/ErrorBoundary.md#componentdidupdate). Useful for saving
 things such as scroll position before Component.render render causes changes to it.
 
 Note: the presence of this method prevents any of the deprecated

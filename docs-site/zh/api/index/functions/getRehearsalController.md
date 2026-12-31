@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / getRehearsalController
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / getRehearsalController
 
 # Function: getRehearsalController()
 
-&gt; **getRehearsalController**(`prefix`): [`RehearsalController`](/windows-xp/docs/zh/api/index/interfaces/RehearsalController.md) \| `null`
+&gt; **getRehearsalController**(`prefix`): [`RehearsalController`](/zh/api/index/interfaces/RehearsalController.md) \| `null`
 
 Defined in: src/devtools/rehearsalChannel.ts:67
 
@@ -16,4 +16,4 @@ The controller registered on `prefix`, or null (no scenario / not mounted).
 
 ## Returns
 
-[`RehearsalController`](/windows-xp/docs/zh/api/index/interfaces/RehearsalController.md) \| `null`
+[`RehearsalController`](/zh/api/index/interfaces/RehearsalController.md) \| `null`

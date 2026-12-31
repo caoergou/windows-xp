@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / RehearsalController
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / RehearsalController
 
 # Interface: RehearsalController
 
@@ -24,7 +24,7 @@ Leave rehearsal and restore the pre-rehearsal live save.
 
 ### getState
 
-&gt; **getState**: () =&gt; [`RehearsalState`](/windows-xp/docs/zh/api/index/interfaces/RehearsalState.md)
+&gt; **getState**: () =&gt; [`RehearsalState`](/zh/api/index/interfaces/RehearsalState.md)
 
 Defined in: src/devtools/rehearsalChannel.ts:49
 
@@ -32,7 +32,7 @@ The current cursor (for a consumer that mounts mid-session).
 
 #### Returns
 
-[`RehearsalState`](/windows-xp/docs/zh/api/index/interfaces/RehearsalState.md)
+[`RehearsalState`](/zh/api/index/interfaces/RehearsalState.md)
 
 ---
 

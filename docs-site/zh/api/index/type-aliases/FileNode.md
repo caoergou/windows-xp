@@ -2,11 +2,11 @@
 title: "类型别名：FileNode"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / FileNode
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / FileNode
 
 # 类型别名：FileNode
 
-&gt; **FileNode** = [`RootNode`](/windows-xp/docs/zh/api/index/interfaces/RootNode.md) \| [`FolderNode`](/windows-xp/docs/zh/api/index/interfaces/FolderNode.md) \| [`DriveNode`](/windows-xp/docs/zh/api/index/interfaces/DriveNode.md) \| [`FileContentNode`](/windows-xp/docs/zh/api/index/interfaces/FileContentNode.md) \| [`AppShortcutNode`](/windows-xp/docs/zh/api/index/interfaces/AppShortcutNode.md) \| `ExternalLinkNode`
+&gt; **FileNode** = [`RootNode`](/zh/api/index/interfaces/RootNode.md) \| [`FolderNode`](/zh/api/index/interfaces/FolderNode.md) \| [`DriveNode`](/zh/api/index/interfaces/DriveNode.md) \| [`FileContentNode`](/zh/api/index/interfaces/FileContentNode.md) \| [`AppShortcutNode`](/zh/api/index/interfaces/AppShortcutNode.md) \| `ExternalLinkNode`
 
 定义于：src/types/index.ts:118
 

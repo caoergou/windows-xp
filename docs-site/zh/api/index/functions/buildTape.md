@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / buildTape
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / buildTape
 
 # Function: buildTape()
 
-&gt; **buildTape**(`plan`): [`RehearsalTape`](/windows-xp/docs/zh/api/index/interfaces/RehearsalTape.md)
+&gt; **buildTape**(`plan`): [`RehearsalTape`](/zh/api/index/interfaces/RehearsalTape.md)
 
 Defined in: src/scenario/rehearsal.ts:39
 
@@ -12,8 +12,8 @@ Flatten a plan into an event tape + beat index map (empty when no plan).
 
 ### plan
 
-[`RehearsalPlan`](/windows-xp/docs/zh/api/index/interfaces/RehearsalPlan.md) \| `undefined`
+[`RehearsalPlan`](/zh/api/index/interfaces/RehearsalPlan.md) \| `undefined`
 
 ## Returns
 
-[`RehearsalTape`](/windows-xp/docs/zh/api/index/interfaces/RehearsalTape.md)
+[`RehearsalTape`](/zh/api/index/interfaces/RehearsalTape.md)

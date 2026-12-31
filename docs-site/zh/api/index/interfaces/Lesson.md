@@ -2,7 +2,7 @@
 title: "接口：Lesson"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / Lesson
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / Lesson
 
 # 接口：Lesson
 
@@ -24,7 +24,7 @@ title: "接口：Lesson"
 
 ### steps
 
-&gt; **steps**: [`LessonStep`](/windows-xp/docs/zh/api/index/interfaces/LessonStep.md)[]
+&gt; **steps**: [`LessonStep`](/zh/api/index/interfaces/LessonStep.md)[]
 
 定义于：src/lesson/types.ts:69
 

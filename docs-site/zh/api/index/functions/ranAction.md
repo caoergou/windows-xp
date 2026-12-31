@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / ranAction
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / ranAction
 
 # Function: ranAction()
 
@@ -12,7 +12,7 @@ Whether the solved run ran at least one action of the given kind (e.g. `'unlock'
 
 ### result
 
-[`SolveResult`](/windows-xp/docs/zh/api/index/interfaces/SolveResult.md)
+[`SolveResult`](/zh/api/index/interfaces/SolveResult.md)
 
 ### kind
 

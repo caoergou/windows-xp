@@ -30,7 +30,7 @@ jobs:
       - run: npm run test:smoke
       - run: npm run build
       # Build the VitePress docs site (#214) — a self-contained workspace — and
-      # nest it under dist/docs so Pages serves it at /windows-xp/docs/.
+      # nest it under dist/docs so Pages serves it at /docs/.
       - name: Build docs site
         run: |
           npm ci

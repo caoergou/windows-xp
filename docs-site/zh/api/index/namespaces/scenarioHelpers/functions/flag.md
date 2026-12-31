@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / [scenarioHelpers](/windows-xp/docs/zh/api/index/namespaces/scenarioHelpers/index.md) / flag
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / [scenarioHelpers](/zh/api/index/namespaces/scenarioHelpers/index.md) / flag
 
 # Function: flag()
 
-&gt; **flag**(`name`, `cmp?`): [`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+&gt; **flag**(`name`, `cmp?`): [`Condition`](/zh/api/index/type-aliases/Condition.md)
 
 Defined in: src/scenario/builder.ts:25
 
@@ -16,7 +16,7 @@ Defined in: src/scenario/builder.ts:25
 
 #### eq?
 
-[`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)
+[`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)
 
 #### gte?
 
@@ -28,4 +28,4 @@ Defined in: src/scenario/builder.ts:25
 
 ## Returns
 
-[`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+[`Condition`](/zh/api/index/type-aliases/Condition.md)

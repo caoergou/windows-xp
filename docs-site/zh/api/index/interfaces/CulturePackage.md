@@ -2,7 +2,7 @@
 title: "接口：CulturePackage"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / CulturePackage
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / CulturePackage
 
 # 接口：CulturePackage
 
@@ -11,14 +11,14 @@ title: "接口：CulturePackage"
 一个文化包——桌面的时代/地区/语言内容：快捷方式、
 开始菜单、主页、便签、壁纸、i18n 资源等。
 
-建议优先使用 [defineCulture](/windows-xp/docs/zh/api/index/functions/defineCulture.md) 工厂函数，它会在编写时验证包（应用 ID 引用、
+建议优先使用 [defineCulture](/zh/api/index/functions/defineCulture.md) 工厂函数，它会在编写时验证包（应用 ID 引用、
 区域设置一致性、缺失的 i18n 键）。
 
 ## 属性
 
 ### browser?
 
-&gt; `optional` **browser?**: [`BrowserCultureProfile`](/windows-xp/docs/zh/api/index/interfaces/BrowserCultureProfile.md)
+&gt; `optional` **browser?**: [`BrowserCultureProfile`](/zh/api/index/interfaces/BrowserCultureProfile.md)
 
 定义于：src/data/culture/types.ts:106
 
@@ -28,7 +28,7 @@ title: "接口：CulturePackage"
 
 ### desktopShortcuts?
 
-&gt; `optional` **desktopShortcuts?**: [`DesktopShortcut`](/windows-xp/docs/zh/api/index/interfaces/DesktopShortcut.md)[]
+&gt; `optional` **desktopShortcuts?**: [`DesktopShortcut`](/zh/api/index/interfaces/DesktopShortcut.md)[]
 
 定义于：src/data/culture/types.ts:102
 
@@ -108,7 +108,7 @@ QQ Messenger 个人资料——好友/群组/脚本消息（#119），由 QQ 应
 
 ### startMenu?
 
-&gt; `optional` **startMenu?**: [`StartMenuProfile`](/windows-xp/docs/zh/api/index/interfaces/StartMenuProfile.md)
+&gt; `optional` **startMenu?**: [`StartMenuProfile`](/zh/api/index/interfaces/StartMenuProfile.md)
 
 定义于：src/data/culture/types.ts:104
 
@@ -118,7 +118,7 @@ QQ Messenger 个人资料——好友/群组/脚本消息（#119），由 QQ 应
 
 ### startupNotification?
 
-&gt; `optional` **startupNotification?**: [`StartupNotification`](/windows-xp/docs/zh/api/index/interfaces/StartupNotification.md)
+&gt; `optional` **startupNotification?**: [`StartupNotification`](/zh/api/index/interfaces/StartupNotification.md)
 
 定义于：src/data/culture/types.ts:110
 
@@ -128,7 +128,7 @@ QQ Messenger 个人资料——好友/群组/脚本消息（#119），由 QQ 应
 
 ### stickyNote?
 
-&gt; `optional` **stickyNote?**: [`StickyNoteContent`](/windows-xp/docs/zh/api/index/interfaces/StickyNoteContent.md)
+&gt; `optional` **stickyNote?**: [`StickyNoteContent`](/zh/api/index/interfaces/StickyNoteContent.md)
 
 定义于：src/data/culture/types.ts:108
 

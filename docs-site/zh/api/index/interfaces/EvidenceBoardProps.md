@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / EvidenceBoardProps
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / EvidenceBoardProps
 
 # Interface: EvidenceBoardProps
 
@@ -16,7 +16,7 @@ Defined in: src/apps/EvidenceBoard/index.tsx:24
 
 ### items?
 
-&gt; `optional` **items?**: [`EvidenceItem`](/windows-xp/docs/zh/api/index/interfaces/EvidenceItem.md)[]
+&gt; `optional` **items?**: [`EvidenceItem`](/zh/api/index/interfaces/EvidenceItem.md)[]
 
 Defined in: src/apps/EvidenceBoard/index.tsx:27
 

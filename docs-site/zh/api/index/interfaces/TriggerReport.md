@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / TriggerReport
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / TriggerReport
 
 # Interface: TriggerReport
 
@@ -64,7 +64,7 @@ Defined in: src/devtools/traceChannel.ts:23
 
 ### skip?
 
-&gt; `optional` **skip?**: [`SkipReason`](/windows-xp/docs/zh/api/index/type-aliases/SkipReason.md)
+&gt; `optional` **skip?**: [`SkipReason`](/zh/api/index/type-aliases/SkipReason.md)
 
 Defined in: src/devtools/traceChannel.ts:29
 
@@ -72,7 +72,7 @@ Defined in: src/devtools/traceChannel.ts:29
 
 ### when?
 
-&gt; `optional` **when?**: [`ConditionTrace`](/windows-xp/docs/zh/api/index/interfaces/ConditionTrace.md)
+&gt; `optional` **when?**: [`ConditionTrace`](/zh/api/index/interfaces/ConditionTrace.md)
 
 Defined in: src/devtools/traceChannel.ts:27
 

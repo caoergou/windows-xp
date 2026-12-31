@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / WindowState
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / WindowState
 
 # Interface: WindowState
 
@@ -164,7 +164,7 @@ Defined in: src/types/index.ts:195
 
 ### props
 
-&gt; **props**: [`WindowProps`](/windows-xp/docs/zh/api/index/interfaces/WindowProps.md)
+&gt; **props**: [`WindowProps`](/zh/api/index/interfaces/WindowProps.md)
 
 Defined in: src/types/index.ts:185
 

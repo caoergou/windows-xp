@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / SCENARIO_MAX_BYTES
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / SCENARIO_MAX_BYTES
 
 # Variable: SCENARIO_MAX_BYTES
 

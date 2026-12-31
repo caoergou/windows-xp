@@ -18,5 +18,5 @@
   "excludeInternal": true,
   "skipErrorChecking": true,
   "entryFileName": "index",
-  "publicPath": "/windows-xp/docs/api/"
+  "publicPath": "/api/"
 }

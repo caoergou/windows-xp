@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / PuzzleHint
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / PuzzleHint
 
 # Interface: PuzzleHint
 
@@ -7,7 +7,7 @@ Defined in: src/scenario/puzzleGraph.ts:23
 A hint rung for a puzzle's anti-stuck ladder (M12). A rung reveals its `text`
 (as a tray balloon) once the player looks stuck: after `afterFails`
 `password:fail`s, or `afterIdles` `user:idle` periods — whichever comes first.
-Prefer the [ladder](/windows-xp/docs/zh/api/index/functions/ladder.md) helper over writing rungs by hand.
+Prefer the [ladder](/zh/api/index/functions/ladder.md) helper over writing rungs by hand.
 
 ## Properties
 

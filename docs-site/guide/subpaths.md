@@ -132,4 +132,4 @@ import {
 ```
 
 See every primitive rendered in isolation at the standalone
-[component gallery](/windows-xp/gallery/).
+[component gallery](https://windows-xp.itseric.dev/gallery/).

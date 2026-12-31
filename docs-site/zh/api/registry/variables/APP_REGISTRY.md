@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / APP_REGISTRY
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / APP_REGISTRY
 
 # Variable: APP_REGISTRY
 
-&gt; `const` **APP_REGISTRY**: `Record`\&lt;`string`, [`AppRegistryEntry`](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)\&gt;
+&gt; `const` **APP_REGISTRY**: `Record`\&lt;`string`, [`AppRegistryEntry`](/zh/api/index/interfaces/AppRegistryEntry.md)\&gt;
 
 Defined in: src/registry/apps.tsx:126
 

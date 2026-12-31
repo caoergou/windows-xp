@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / PuzzleGraphReport
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / PuzzleGraphReport
 
 # Interface: PuzzleGraphReport
 
@@ -18,7 +18,7 @@ Count of puzzles at each dependency depth (0 = roots). Pacing/"bushiness".
 
 ### issues
 
-&gt; **issues**: [`GraphLintIssue`](/windows-xp/docs/zh/api/index/interfaces/GraphLintIssue.md)[]
+&gt; **issues**: [`GraphLintIssue`](/zh/api/index/interfaces/GraphLintIssue.md)[]
 
 Defined in: src/scenario/puzzleGraph.ts:206
 

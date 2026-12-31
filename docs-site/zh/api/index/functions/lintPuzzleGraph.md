@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / lintPuzzleGraph
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / lintPuzzleGraph
 
 # Function: lintPuzzleGraph()
 
-&gt; **lintPuzzleGraph**(`graph`): [`PuzzleGraphReport`](/windows-xp/docs/zh/api/index/interfaces/PuzzleGraphReport.md)
+&gt; **lintPuzzleGraph**(`graph`): [`PuzzleGraphReport`](/zh/api/index/interfaces/PuzzleGraphReport.md)
 
 Defined in: src/scenario/puzzleGraph.ts:220
 
@@ -14,8 +14,8 @@ unreachable, no trigger event) mean the graph can't run correctly; warnings
 
 ### graph
 
-[`PuzzleGraph`](/windows-xp/docs/zh/api/index/interfaces/PuzzleGraph.md)
+[`PuzzleGraph`](/zh/api/index/interfaces/PuzzleGraph.md)
 
 ## Returns
 
-[`PuzzleGraphReport`](/windows-xp/docs/zh/api/index/interfaces/PuzzleGraphReport.md)
+[`PuzzleGraphReport`](/zh/api/index/interfaces/PuzzleGraphReport.md)

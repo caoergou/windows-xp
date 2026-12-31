@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / [scenarioHelpers](/windows-xp/docs/zh/api/index/namespaces/scenarioHelpers/index.md) / setFlag
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / [scenarioHelpers](/zh/api/index/namespaces/scenarioHelpers/index.md) / setFlag
 
 # Function: setFlag()
 
-&gt; **setFlag**(`name`, `value?`): [`Action`](/windows-xp/docs/zh/api/index/type-aliases/Action.md)
+&gt; **setFlag**(`name`, `value?`): [`Action`](/zh/api/index/type-aliases/Action.md)
 
 Defined in: src/scenario/builder.ts:52
 
@@ -14,8 +14,8 @@ Defined in: src/scenario/builder.ts:52
 
 ### value?
 
-[`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)
+[`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)
 
 ## Returns
 
-[`Action`](/windows-xp/docs/zh/api/index/type-aliases/Action.md)
+[`Action`](/zh/api/index/type-aliases/Action.md)

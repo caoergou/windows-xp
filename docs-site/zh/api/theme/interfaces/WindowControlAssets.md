@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [theme](/windows-xp/docs/zh/api/theme/index.md) / WindowControlAssets
+[@caoergou/windows-xp](/zh/api/index.md) / [theme](/zh/api/theme/index.md) / WindowControlAssets
 
 # Interface: WindowControlAssets
 
@@ -10,7 +10,7 @@ Image assets a theme's window chrome needs.
 
 ### close
 
-&gt; **close**: [`ButtonStateImages`](/windows-xp/docs/zh/api/theme/interfaces/ButtonStateImages.md)
+&gt; **close**: [`ButtonStateImages`](/zh/api/theme/interfaces/ButtonStateImages.md)
 
 Defined in: src/themes/xp/assets/index.ts:49
 
@@ -18,7 +18,7 @@ Defined in: src/themes/xp/assets/index.ts:49
 
 ### maximize
 
-&gt; **maximize**: [`ButtonStateImages`](/windows-xp/docs/zh/api/theme/interfaces/ButtonStateImages.md)
+&gt; **maximize**: [`ButtonStateImages`](/zh/api/theme/interfaces/ButtonStateImages.md)
 
 Defined in: src/themes/xp/assets/index.ts:47
 
@@ -26,7 +26,7 @@ Defined in: src/themes/xp/assets/index.ts:47
 
 ### minimize
 
-&gt; **minimize**: [`ButtonStateImages`](/windows-xp/docs/zh/api/theme/interfaces/ButtonStateImages.md)
+&gt; **minimize**: [`ButtonStateImages`](/zh/api/theme/interfaces/ButtonStateImages.md)
 
 Defined in: src/themes/xp/assets/index.ts:46
 
@@ -34,6 +34,6 @@ Defined in: src/themes/xp/assets/index.ts:46
 
 ### restore
 
-&gt; **restore**: [`ButtonStateImages`](/windows-xp/docs/zh/api/theme/interfaces/ButtonStateImages.md)
+&gt; **restore**: [`ButtonStateImages`](/zh/api/theme/interfaces/ButtonStateImages.md)
 
 Defined in: src/themes/xp/assets/index.ts:48

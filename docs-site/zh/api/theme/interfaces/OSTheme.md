@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [theme](/windows-xp/docs/zh/api/theme/index.md) / OSTheme
+[@caoergou/windows-xp](/zh/api/index.md) / [theme](/zh/api/theme/index.md) / OSTheme
 
 # Interface: OSTheme
 
@@ -10,7 +10,7 @@ A complete OS theme: the contract a new theme (Win7 / macOS / custom) fills.
 
 ### assets
 
-&gt; **assets**: [`ThemeAssets`](/windows-xp/docs/zh/api/theme/interfaces/ThemeAssets.md)
+&gt; **assets**: [`ThemeAssets`](/zh/api/theme/interfaces/ThemeAssets.md)
 
 Defined in: src/themes/contract.ts:50
 
@@ -18,7 +18,7 @@ Defined in: src/themes/contract.ts:50
 
 ### chrome?
 
-&gt; `optional` **chrome?**: `Partial`\&lt;[`ChromeSlots`](/windows-xp/docs/zh/api/theme/type-aliases/ChromeSlots.md)\&gt;
+&gt; `optional` **chrome?**: `Partial`\&lt;[`ChromeSlots`](/zh/api/theme/type-aliases/ChromeSlots.md)\&gt;
 
 Defined in: src/themes/contract.ts:53
 
@@ -48,7 +48,7 @@ Human-facing name, e.g. `'Windows XP (Luna)'`.
 
 ### styles
 
-&gt; **styles**: [`ThemeStyles`](/windows-xp/docs/zh/api/theme/interfaces/ThemeStyles.md)
+&gt; **styles**: [`ThemeStyles`](/zh/api/theme/interfaces/ThemeStyles.md)
 
 Defined in: src/themes/contract.ts:51
 
