@@ -1,8 +1,8 @@
 # Windows XP custom story
 
-A Vite + React example that combines a custom file system with a declarative scenario.
+A Vite + React example that combines a custom file system with `onEvent` and the `ref` handle.
 
-Open `START HERE.txt` on the desktop. The scenario responds with an XP notification and creates `NEXT.txt` without adding any React interaction code.
+Open `START HERE.txt` on the desktop. The event handler shows an XP notification and creates `NEXT.txt`.
 
 ```bash
 npm install

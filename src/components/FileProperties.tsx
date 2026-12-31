@@ -109,7 +109,7 @@ const FileProperties: React.FC<FilePropertiesProps> = ({
   const properties = fileItem ? getFileProperties(parentPath || [], fileItem.name) : null;
 
   // The Properties dialog is the one layer where "metadata was inspected" is
-  // observable — emit once per open so scenarios can treat it as a clue channel.
+  // observable — emit once per open so hosts can react to it.
   useEffect(() => {
     if (!fileItem) return;
     bus.emit({

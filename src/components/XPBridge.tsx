@@ -31,15 +31,6 @@ import type { XPEvent, XPEventListener } from '../events';
 import { qqStore } from '../apps/QQ/qqStore';
 import type { QQProfile } from '../data/qq/types';
 import { defaultQQProfile } from '../data/qq/defaultProfile';
-import { SCENARIO_FLAGS_KEY } from './ScenarioRunner';
-import { useLesson } from '../context/LessonContext';
-import type { LessonMode } from '../lesson/types';
-import {
-  getRehearsalController,
-  type RehearsalState,
-  type ScenarioDebugState,
-} from '../devtools/rehearsalChannel';
-import type { FlagValue } from '../scenario/types';
 import { useCulture } from '../context/CultureContext';
 import { usePowerTransition } from '../context/PowerTransitionContext';
 import { useOSPackage } from '../os/OSPackageContext';
@@ -98,7 +89,7 @@ export interface XPWindowsApi {
 }
 
 /**
- * QQ Messenger actuation (#119) — lets a scenario/host drive the buddy chat:
+ * QQ Messenger actuation (#119) — lets the host drive the buddy chat:
  * open the client (or a specific chat), have a buddy come online, or push an
  * incoming message. Content otherwise flows from the culture package's `qq`
  * profile; `loadProfile` replaces it at runtime.
@@ -110,7 +101,7 @@ export interface XPQQApi {
   sendMessage: (buddyId: string, text: string) => boolean;
   /** Whether the live QQ profile currently contains this buddy. */
   hasBuddy: (buddyId: string) => boolean;
-  /** Idempotently load the active culture's profile for host-driven rehearsal. */
+  /** Idempotently load the active culture's profile. */
   ensureProfile: () => void;
   /** Bring a buddy online now (knock sound + tray blink + "上线了" balloon). */
   bringOnline: (buddyId: string) => void;
@@ -119,35 +110,8 @@ export interface XPQQApi {
 }
 
 /**
- * Rehearsal / deterministic seek (#207) — the author's iteration-loop unlock.
- * Replays the scenario's canonical walkthrough prefix through the headless
- * solver to jump to any beat's exact state in a second, without replaying events
- * onto the bus (so no external side effects). Requires the scenario to declare a
- * `rehearsal.walkthrough`; the methods no-op / return false otherwise.
- */
-export interface XPScenarioApi {
-  /** Jump to a named beat's state. Returns false if the beat / walkthrough is unknown. */
-  seekTo: (beat: string) => boolean;
-  /** Jump to a tape index (clamped; −1 = pristine start). */
-  seekToIndex: (index: number) => void;
-  /** Step one beat back (re-solve the shorter prefix). */
-  stepBack: () => void;
-  /** Step one beat forward. */
-  stepForward: () => void;
-  /** Leave rehearsal and restore the pre-rehearsal live save. */
-  exitRehearsal: () => void;
-  /** The current rehearsal cursor (active flag, index, tape length, named beats). */
-  getState: () => RehearsalState;
-  /** Set one flag through the live scenario runtime. Returns false without a scenario. */
-  setFlag: (flag: string, value: FlagValue) => boolean;
-  /** Inspect live flags, trigger fire budgets, and condition traces. */
-  getDebugState: () => ScenarioDebugState;
-}
-
-/**
  * Imperative handle exposed via `ref` on <WindowsXP/> (#76, extended in #115):
- * lets the host drive the desktop programmatically (demos, tests, scenario
- * scripting). The five original top-level methods are kept for backward
+ * lets the host drive the desktop programmatically (demos, tests, scripting). The five original top-level methods are kept for backward
  * compatibility; new capabilities are grouped by domain.
  */
 export interface XPHandle {
@@ -198,7 +162,7 @@ export interface XPHandle {
   sound: { play: (name: string) => void };
   /** Pop an XP tray balloon notification (#118). Returns the notification id. */
   notify: (options: NotifyOptions) => string;
-  /** Inject an event onto the same bus `onEvent` and scenario triggers read. */
+  /** Inject an event onto the same bus `onEvent` reads. */
   emit: (event: XPEvent) => void;
   /**
    * Schedule an event to fire after a delay or at a wall-clock deadline (#130).
@@ -208,16 +172,6 @@ export interface XPHandle {
   schedule: (options: ScheduleOptions) => string;
   /** Cancel a pending schedule by id (#130). */
   cancelSchedule: (id: string) => void;
-  /**
-   * Start a guided lesson by id (#141) in `try` (default), `do`, or `watch`
-   * mode. Returns false if no lesson with that id was registered via the
-   * `lessons` prop. Emits `lesson:*` events; progress persists per instance.
-   */
-  startLesson: (lessonId: string, mode?: LessonMode) => boolean;
-  /** Stop the running lesson and clear its saved progress (#141). */
-  stopLesson: () => void;
-  /** Rehearsal / deterministic seek over the scenario's walkthrough (#207). */
-  scenario: XPScenarioApi;
   /** Capture the full desktop state as a portable, versioned snapshot (#117). */
   getSnapshot: () => XPSnapshot;
   /**
@@ -234,13 +188,7 @@ export const XPEventBridge: React.FC<{ onEvent?: XPEventListener }> = ({ onEvent
   ref.current = onEvent;
   useEffect(() => {
     if (!ref.current) return undefined;
-    // Rehearsal/seek events (#207) are engine-internal provenance: never surface
-    // them to the host, so fast-forwarding to a beat can't fire external side
-    // effects or pollute host analytics (the observer-effect guard).
-    return bus.subscribe(event => {
-      if (event.rehearsal) return;
-      ref.current?.(event);
-    });
+    return bus.subscribe(event => ref.current?.(event));
   }, [bus]);
   return null;
 };
@@ -272,7 +220,6 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
     const clock = useClock();
     const { entries: recentDocuments } = useRecentDocuments();
     const print = usePrintSpooler();
-    const { start: startLesson, stop: stopLesson } = useLesson();
     const { culture } = useCulture();
     const power = usePowerTransition();
     const os = useOSPackage();
@@ -476,36 +423,6 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
           removeJob: print.removeJob,
         },
 
-        startLesson: (lessonId, lessonMode) => startLesson(lessonId, lessonMode),
-        stopLesson,
-
-        scenario: {
-          seekTo: beat => getRehearsalController(storage.prefix)?.seekTo(beat) ?? false,
-          seekToIndex: index => getRehearsalController(storage.prefix)?.seekToIndex(index),
-          stepBack: () => getRehearsalController(storage.prefix)?.stepBack(),
-          stepForward: () => getRehearsalController(storage.prefix)?.stepForward(),
-          exitRehearsal: () => getRehearsalController(storage.prefix)?.exitRehearsal(),
-          getState: () =>
-            getRehearsalController(storage.prefix)?.getState() ?? {
-              active: false,
-              index: -1,
-              length: 0,
-              beats: [],
-            },
-          setFlag: (flag, value) =>
-            getRehearsalController(storage.prefix)?.setFlag(flag, value) ?? false,
-          getDebugState: () =>
-            getRehearsalController(storage.prefix)?.getDebugState() ?? {
-              scenarioId: null,
-              flags: {},
-              fires: {},
-              journalLength: 0,
-              pending: [],
-              rehearsal: { active: false, index: -1, length: 0, beats: [] },
-              triggers: [],
-            },
-        },
-
         getSnapshot: (): XPSnapshot => {
           const openWindows = decodeOpenWindows(storage.local.getItem(storage.key('open_windows')));
           const snapshotFs = getFsSnapshot();
@@ -514,27 +431,12 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
             assets: content.assets,
             resolver: content.resolver,
           });
-          // Scenario progress (#84) lives under the canonical flags key.
-          let flags: Record<string, unknown> = {};
           let mediaSessions: Record<string, { index: number; position: number }> = {};
-          let evidenceReports: Record<string, unknown> = {};
-          try {
-            const raw = storage.local.getItem(storage.key(SCENARIO_FLAGS_KEY));
-            if (raw) flags = JSON.parse(raw);
-          } catch (e) {
-            console.warn('[windows-xp] getSnapshot: scenario flags parse failed', e);
-          }
           try {
             const raw = storage.local.getItem(storage.key('wmp_sessions'));
             if (raw) mediaSessions = JSON.parse(raw) as typeof mediaSessions;
           } catch (e) {
             console.warn('[windows-xp] getSnapshot: media sessions parse failed', e);
-          }
-          try {
-            const raw = storage.local.getItem(storage.key('evidence_reports'));
-            if (raw) evidenceReports = JSON.parse(raw) as typeof evidenceReports;
-          } catch (e) {
-            console.warn('[windows-xp] getSnapshot: evidence reports parse failed', e);
           }
           return {
             version: XP_SNAPSHOT_VERSION,
@@ -543,12 +445,10 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
             openWindows,
             wallpaper: wallpaper ?? null,
             language: getSavedLanguage(),
-            flags,
             clock: clock.getSnapshot(),
             recentDocuments,
             printJobs: print.jobs,
             mediaSessions,
-            evidenceReports,
             ...(contentRefs.length > 0 ? { contentRefs } : {}),
           };
         },
@@ -568,9 +468,6 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
           if (snapshot.wallpaper) {
             storage.local.setItem(storage.key('wallpaper'), snapshot.wallpaper);
           }
-          if (snapshot.flags && Object.keys(snapshot.flags).length > 0) {
-            storage.local.setItem(storage.key(SCENARIO_FLAGS_KEY), JSON.stringify(snapshot.flags));
-          }
           if (snapshot.language) saveLanguage(snapshot.language);
           if (snapshot.clock) clock.loadSnapshot(snapshot.clock);
           if (snapshot.recentDocuments) {
@@ -586,12 +483,6 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
             storage.local.setItem(
               storage.key('wmp_sessions'),
               JSON.stringify(snapshot.mediaSessions)
-            );
-          }
-          if (snapshot.evidenceReports) {
-            storage.local.setItem(
-              storage.key('evidence_reports'),
-              JSON.stringify(snapshot.evidenceReports)
             );
           }
           if (canUseDOM) window.location.reload();
@@ -624,8 +515,6 @@ export const XPImperativeApi = React.forwardRef<XPHandle, { storagePrefix?: stri
       storage,
       schedule,
       cancelSchedule,
-      startLesson,
-      stopLesson,
       culture,
       clock,
       recentDocuments,

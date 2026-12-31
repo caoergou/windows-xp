@@ -22,7 +22,6 @@ import { useProviders } from '../../providers/ProviderContext';
 import { useFileSystem } from '../../context/FileSystemContext';
 import { useStorage } from '../../context/StorageContext';
 import { useContentPacks } from '../../context/ContentPackContext';
-import { SCENARIO_FLAGS_KEY } from '../../components/ScenarioRunner';
 import QQArchive from './QQArchive';
 import QQGroupChat, { findQQGroupConversation } from './QQGroupChat';
 
@@ -307,14 +306,6 @@ const QQClient: React.FC<QQClientProps> = ({ windowId, versionEgg = false }) => 
       emit: event => bus.emit(event),
       chatProvider: providers.chat,
       moderationProvider: providers.moderation,
-      getFlags: () => {
-        try {
-          const raw = storage.local.getItem(storage.key(SCENARIO_FLAGS_KEY));
-          return raw ? JSON.parse(raw) : {};
-        } catch {
-          return {};
-        }
-      },
       getFileSummary: path => {
         const node = getFile(path);
         if (!node) return null;

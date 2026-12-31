@@ -19,7 +19,6 @@ const base = () => ({
   openWindows: [],
   wallpaper: null,
   language: null,
-  flags: {},
 });
 
 const err = (v: unknown): string => {
@@ -77,11 +76,9 @@ describe('assertLoadableSnapshot', () => {
     expect(err(snap)).toContain('fs.root.children');
   });
 
-  it('rejects a non-primitive flag value with its key', () => {
-    const snap = base();
-    // @ts-expect-error deliberately malformed
-    snap.flags = { good: 1, bad: { nested: true } };
-    expect(err(snap)).toContain('flags["bad"]');
+  it('accepts 0.4 snapshots that still carry story state', () => {
+    const legacy = { ...base(), flags: { intro: true }, evidenceReports: { finale: {} } };
+    expect(() => assertLoadableSnapshot(legacy)).not.toThrow();
   });
 
   it('rejects openWindows that is not an array', () => {

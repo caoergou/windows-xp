@@ -32,8 +32,6 @@ description: "WindowsXP 组件的完整 props 参考：登录与开机、文件�
 | `defaultWallpaper` | string                   | 内置      | 初始壁纸 —— 壁纸 id 或图片 URL                                                                                                            |
 | `cultures`         | `CulturePackage[]`       | `[]`      | 扩展/覆盖内置 `en`/`zh` 的文化包                                                                                                          |
 | `apps`             | `AppRegistryEntry[]`     | `[]`      | 自定义应用，合并到内置注册表                                                                                                              |
-| `scenario`         | `Scenario`               | —         | 数据驱动的剧情/解谜脚本：用普通 JSON 编写标志位（flags）、触发器（triggers）和条件门控动作。见[场景系统](/zh/guide/scenarios)             |
-| `lessons`          | `Lesson[]`               | —         | 引导式教程：数据驱动的“观看→尝试→独立完成”三阶段教程。在这里注册后，通过 `ref` 启动。见[引导式教程](/zh/guide/lessons)                    |
 | `markdown`         | `MarkdownOptions`        | —         | Markdown 查看器选项：`linkTarget`（`'ie'` \| `'external'`）、自定义 `components` 和 `remarkPlugins`。见[在桌面上搭建博客](/zh/guide/blog) |
 
 ## 宿主集成
@@ -54,7 +52,6 @@ description: "WindowsXP 组件的完整 props 参考：登录与开机、文件�
 | Prop                      | 类型                             | 默认值                                   | 说明                                                                                                                         |
 | ------------------------- | -------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | `onEvent`                 | `(e: XPEvent) => void`           | —                                        | 订阅桌面所有事件。事件对象形如 `{ type, payload, ... }`，例如 `file:open` 的 `payload` 含 `path`。见[事件](/zh/guide/events) |
-| `devtools`                | boolean                          | `false`                                  | 挂载场景/事件 DevTools 浮层（仅开发时；关闭时会被 tree-shake 掉）。见[场景系统](/zh/guide/scenarios)                         |
 | `disableContextMenuBlock` | boolean                          | `false`（`mode='embedded'` 时为 `true`） | 允许浏览器右键菜单                                                                                                           |
 | `disableDevToolsBlock`    | boolean                          | `false`（`mode='embedded'` 时为 `true`） | 允许 F12 / Ctrl+Shift+I/J/C                                                                                                  |
 | `disableGlobalShortcuts`  | boolean                          | `false`（`mode='embedded'` 时为 `true`） | 禁用所有全局快捷键（Ctrl+Esc、Alt+F4、Alt+Tab、蓝屏彩蛋）                                                                    |

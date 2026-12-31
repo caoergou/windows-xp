@@ -31,9 +31,8 @@ const extractUnionBlock = src => {
   const start = src.indexOf('export type XPEventBody =');
   if (start === -1) throw new Error('XPEventBody union not found in src/events.ts');
   // Members contain their own `;`, so terminate at the next top-level
-  // declaration (`export type XPEvent = XPEventBody & …`) rather than the first
-  // semicolon. The `rehearsal` meta field (#207) lives on XPEvent, not in the
-  // catalog, so it is intentionally excluded from the generated table.
+  // declaration (`export type XPEvent = XPEventBody`) rather than the first
+  // semicolon.
   const end = src.indexOf('export type XPEvent =', start);
   return src.slice(start, end === -1 ? undefined : end);
 };
@@ -110,10 +109,7 @@ const DOMAIN_TITLES = {
   qq: 'QQ Messenger',
   game: 'Games',
   media: 'Media playback',
-  search: 'Search oracle',
-  evidence: 'Evidence board',
-  deduction: 'Deduction forms',
-  lesson: 'Guided lessons',
+  search: 'In-world search',
   install: 'Software install',
   ui: 'Semantic UI actions',
   link: 'Outbound links',

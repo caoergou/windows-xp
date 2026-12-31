@@ -1,7 +1,7 @@
 /**
  * QQ Messenger content data model (#119).
  *
- * Buddies, groups, and scripted messages all come from data (culture package / scenario JSON);
+ * Buddies, groups, and scripted messages all come from data (culture package);
  * components hard-code no story text - consistent with the principle "content authors don't write React".
  * Reply sources align with the #148 ChatProvider shape: 'reply: { kind: 'script' } | { kind: 'provider' }',
  * with the script path as the default and offline-safe option.
@@ -132,7 +132,7 @@ export interface QQArchiveConversation {
   messages: QQArchiveMessage[];
 }
 
-/** Authored, read-only QQ message history used by forensic scenarios (#280). */
+/** Authored, read-only QQ message history (#280). */
 export interface QQArchive {
   id: string;
   title?: string;

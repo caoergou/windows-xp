@@ -36,7 +36,7 @@ function App() {
 1. [Props 参考](/zh/guide/props) — `<WindowsXP>` 全部 props 与默认值。
 2. [打造你的专属桌面](/zh/guide/content) — 自定义文件、壁纸、文化包。
 3. [事件与命令式控制](/zh/guide/events) — 监听用户操作并用 `ref` 驱动桌面。
-4. [场景系统](/zh/guide/scenarios) — 用 JSON 让桌面响应玩家。
+4. [互动剧情](/zh/guide/scenarios) — 用事件和 `ref` 让桌面响应用户。
 5. [嵌入宿主应用](/zh/guide/embedding) — 把桌面嵌入到宿主页面。
 
 核心 API 参考已提供[中文文档](/zh/api/)，完整 TypeDoc 仍可在英文站点阅读。

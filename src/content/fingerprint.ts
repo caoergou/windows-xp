@@ -17,8 +17,7 @@ const canonicalRef = (ref: ContentRef): ContentRef =>
 /**
  * Stable compatibility fingerprint for an authored asset manifest.
  *
- * This is deliberately not an authenticity primitive; signed `.xpspack`
- * manifests provide that guarantee. Snapshots use it only to detect that an
+ * This is deliberately not an authenticity primitive. Snapshots use it only to detect that an
  * unread reference is being restored against a different pack revision.
  */
 export const fingerprintAssetManifest = (

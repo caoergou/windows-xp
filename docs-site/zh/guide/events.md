@@ -64,7 +64,6 @@ function App() {
 | `session:logout`        | —                                  | 用户注销。                                                                                                                                             |
 | `session:boot-complete` | —                                  | 桌面完成启动并进入可交互状态。                                                                                                                         |
 | `session:shutdown`      | `mode`                             | 机器通过开始菜单被关机、重启或注销。                                                                                                                   |
-| `flag:change`           | `flag`, `value`                    | 场景标志的值发生变化（set/inc）。允许触发器在进度本身上触发，而不仅限于 UI 事件。由场景运行时发出，而非核心引擎。                                      |
 | `cmd:exec`              | `command`                          | 在命令提示符中执行了一条命令。                                                                                                                         |
 | `ie:navigate`           | `url`, `generated?`                | Internet Explorer 导航到一个 URL；当页面来自宿主内容提供方而非捆绑/创作页面时，`generated` 为 true。                                                   |
 | `wallpaper:change`      | `wallpaper`                        | 桌面壁纸被更换（`wallpaper` 为 id 或 URL）。                                                                                                           |
@@ -92,18 +91,6 @@ function App() {
 | `media:ended`           | `path?`                            | 媒体播放到达曲目末尾。                                                                                                                                 |
 | `media:seek`            | `path?`, `position`                | 播放头被移动；`position` 为新的播放时间（秒）。                                                                                                        |
 | `search:query`          | `query`, `hit`, `resultIds?`       | 对虚构世界中的搜索引擎执行了一次查询（伪造的 Baidu/AltaVista）；hit 表示是否有创作结果匹配。由场景运行时/应用发出，而非核心引擎。                      |
-| `evidence:collect`      | `termId`, `source?`                | 一个术语/线索进入玩家的词库（点击了高亮术语，或由场景授予）。                                                                                          |
-| `evidence:pin`          | `itemId`                           | 一个条目被固定到证据板。                                                                                                                               |
-| `evidence:link`         | `sourceId`, `targetId`             | 两个已固定条目在证据板上被关联。                                                                                                                       |
-| `evidence:unpin`        | `itemId`                           | 一个条目从证据板上被移除。                                                                                                                             |
-| `deduction:submit`      | `formId`, `slots?`                 | 玩家提交了一份推理表单（Mad-Libs 槽位 / Obra-Dinn 三元组）；`slots` 将槽位 id 映射为所选值。                                                           |
-| `deduction:verified`    | `formId`, `groups?`                | 提交的推理被验证为正确；`groups` 列出匹配的槽位组（支持批量验证）。                                                                                    |
-| `deduction:failed`      | `formId`, `groups?`                | 提交的推理被拒绝；`groups` 列出失败的槽位组。                                                                                                          |
-| `lesson:start`          | `lessonId`                         | 一个引导式教程开始。                                                                                                                                   |
-| `lesson:step-complete`  | `lessonId`, `stepId`               | 一个教程步骤已完成（学习者执行了预期操作）。                                                                                                           |
-| `lesson:hint-shown`     | `lessonId`, `stepId`, `hintId?`    | 为当前步骤显示了提示（提示阶梯升级）。                                                                                                                 |
-| `lesson:step-failed`    | `lessonId`, `stepId`               | 学习者在某一步执行了错误操作。                                                                                                                         |
-| `lesson:complete`       | `lessonId`, `score?`               | 一个教程结束；`score` 为教程评分时的评估结果。                                                                                                         |
 | `install:start`         | `appId`                            | 一个软件安装/设置流程开始。                                                                                                                            |
 | `install:complete`      | `appId`                            | 一个软件安装完成。                                                                                                                                     |
 | `install:cancelled`     | `appId`                            | 一个软件在完成前被取消安装。                                                                                                                           |
@@ -160,9 +147,8 @@ _Generated from `src/events.ts` by `npm run docs:events` — do not edit by hand
 - `openApp(appId, props?)`、`openFile(path)`、`closeWindow(id)`
 - `showAlert(title, message)`、`notify(options)`
 - `openExternal(url, { newTab })`、`getShareUrl(windowId)`
-- `startLesson(lessonId)`、`stopLesson()`
 - `getSnapshot()`、`loadSnapshot(snapshot)`、`reset()`
-- `emit(event)` — 向 `onEvent` 与场景触发器共用的事件总线注入事件（总线即所有事件的统一分发通道）
+- `emit(event)` — 向 `onEvent` 监听的同一条事件总线注入事件（总线即所有事件的统一分发通道）
 
 分组 API：
 

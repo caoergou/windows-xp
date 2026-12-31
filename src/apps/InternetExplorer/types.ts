@@ -16,7 +16,7 @@ export interface FavoriteItem {
 }
 
 /**
- * One authored page in a scenario's in-world "web" (#219 / #134). It surfaces in
+ * One authored page in the in-world "web" (#219 / #134). It surfaces in
  * the search engine (see `searchCorpus`) and, when the player clicks through,
  * IE renders its `html` as the landing page. `match` lists the query terms that
  * surface it (case-insensitive substring against the query).
@@ -47,10 +47,9 @@ export interface InternetExplorerProps {
     openNewIE: (url: string) => void
   ) => React.ReactNode;
   /**
-   * Scenario-provided search corpus (#219 / #134). When present, the in-world
-   * search engine (`baidu.com`) searches over it and emits `search:query`;
-   * scenarios gate on `searched(term)` / `found(id)`. JSON-serializable, so it
-   * rides the window props through refresh-restoration.
+   * Host-provided search corpus (#219 / #134). When present, the in-world
+   * search engine (`baidu.com`) searches over it and emits `search:query`. JSON-serializable, so it rides
+   * the window props through refresh-restoration.
    */
   searchCorpus?: SearchResultPage[];
 }

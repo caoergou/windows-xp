@@ -10,7 +10,7 @@ import { useClock } from './ClockContext';
  * Timer / scheduler subsystem (#130).
  *
  * Three time-based signal sources, all emitting on the same event bus so
- * 'onEvent' consumers and scenario (#84) triggers see them uniformly:
+ * 'onEvent' consumers see them uniformly:
  *
  *  1. **Persisted scheduler** - 'schedule({ delayMs | at })' registers a task
  *     that fires a 'time:fire' (or a caller-supplied event) after the delay.
@@ -20,7 +20,7 @@ import { useClock } from './ClockContext';
  *  2. **'time:hour'** - wall-clock, fires on the top of each hour. Derived from
  *     the clock (not persisted); the hourly chime is an opt-in consumer.
  *  3. **'user:idle' / 'user:active'** - inactivity detection at a configurable
- *     threshold, for scenario hint escalation and screensaver logic.
+ *     threshold, for host logic and the screensaver.
  */
 
 interface ScheduledTask {

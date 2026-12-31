@@ -3,8 +3,7 @@
  *
  * An `XPSnapshot` is a self-contained, versioned JSON description of a desktop
  * instance's state — filesystem (with file contents), recycle bin, open
- * windows, wallpaper, language, and a reserved `flags` slot for the scenario
- * system (#84). Snapshots can be exported from one instance/browser and
+ * windows, wallpaper, and language. Snapshots can be exported from one instance/browser and
  * imported into another ("share a save"), or shipped by an author as a
  * checkpoint.
  */
@@ -33,8 +32,6 @@ export interface XPSnapshot {
   wallpaper: string | null;
   /** Active language code, or null. */
   language: string | null;
-  /** Reserved for the scenario system (#84): scenario flags. */
-  flags: Record<string, unknown>;
   /** Instance-local virtual wall-clock state (#275). */
   clock?: ClockSnapshot;
   /** Seeded and runtime recent-document history (#282). */
@@ -43,8 +40,6 @@ export interface XPSnapshot {
   printJobs?: PrintJob[];
   /** Per-playlist track index and playhead; audio never auto-resumes (#277). */
   mediaSessions?: Record<string, { index: number; position: number }>;
-  /** Evidence report drafts and review state (#278). */
-  evidenceReports?: Record<string, unknown>;
   /** ContentRef provenance and optional bodies for portable shared saves (#266). */
   contentRefs?: SnapshotContentRefEntry[];
 }
@@ -352,18 +347,6 @@ export function assertLoadableSnapshot(value: unknown): asserts value is XPSnaps
       `language: expected a string or null, got ${describe(snap.language)}.`
     );
   }
-  if (snap.flags !== undefined) {
-    if (!isPlainObject(snap.flags)) {
-      throw new XPSnapshotError(`flags: expected an object, got ${describe(snap.flags)}.`);
-    }
-    for (const [key, v] of Object.entries(snap.flags)) {
-      if (!isPrimitive(v)) {
-        throw new XPSnapshotError(
-          `flags[${JSON.stringify(key)}]: expected a string/number/boolean/null, got ${describe(v)}.`
-        );
-      }
-    }
-  }
   if (snap.clock !== undefined) {
     if (!isPlainObject(snap.clock)) {
       throw new XPSnapshotError(`clock: expected an object, got ${describe(snap.clock)}.`);
@@ -384,9 +367,6 @@ export function assertLoadableSnapshot(value: unknown): asserts value is XPSnaps
   }
   if (snap.mediaSessions !== undefined && !isPlainObject(snap.mediaSessions)) {
     throw new XPSnapshotError('mediaSessions: expected an object.');
-  }
-  if (snap.evidenceReports !== undefined && !isPlainObject(snap.evidenceReports)) {
-    throw new XPSnapshotError('evidenceReports: expected an object.');
   }
   if (snap.contentRefs !== undefined) {
     if (!Array.isArray(snap.contentRefs)) {

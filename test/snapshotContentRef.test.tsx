@@ -73,7 +73,6 @@ const snapshotWith = (fs: { root: FileNode }, source: SnapshotContentSource): XP
   openWindows: [],
   wallpaper: null,
   language: null,
-  flags: {},
   contentRefs: captureSnapshotContentRefs(fs, source),
 });
 

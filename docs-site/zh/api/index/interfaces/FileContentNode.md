@@ -95,8 +95,7 @@ Path pointing to an EXIF JSON file (under src/data/photos)
 Defined in: src/types/index.ts:52
 
 XP "Hidden" attribute (#219). Filtered out of Explorer unless the user turns
-on "show hidden files"; shown ghosted (dimmed) when revealed. Lets a scenario
-hide a clue the player must go looking for.
+on "show hidden files"; shown ghosted (dimmed) when revealed.
 
 #### Inherited from
 

@@ -25,7 +25,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run format:check
-      - run: npm run schema:check
       - run: npm run lint
       - run: npm run typecheck
       - name: Dead files & dependencies (knip)
@@ -34,12 +33,8 @@ jobs:
       - run: npm run guard:purity
       - name: Unit tests (full suite)
         run: npx vitest run
-      - name: Story toolchain (lint / solve / pack)
-        run: npm run scenario:ci
       - name: Library build (for size guard)
         run: npm run build:lib
-      - name: Scenario tools package build
-        run: npm run scenario:build
       - run: npm run size:check
 
   consumer-smoke:

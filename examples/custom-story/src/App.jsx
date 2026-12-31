@@ -1,3 +1,4 @@
+import { useRef } from 'react';
 import { WindowsXP } from '@caoergou/windows-xp';
 import '@caoergou/windows-xp/style.css';
 
@@ -22,37 +23,32 @@ const files = {
   },
 };
 
-const scenario = {
-  id: 'online-template-v1',
-  strings: {
-    en: {
-      'opened.title': 'Story event',
-      'opened.body': 'The scenario noticed that you opened the file.',
-      'next.content': 'This file was created by a declarative scenario action.',
-    },
-  },
-  triggers: [
-    {
-      id: 'open-start-file',
-      on: 'file:open',
-      when: { event: { name: 'START HERE.txt' } },
-      once: true,
-      do: [
-        { notify: { titleKey: 'opened.title', bodyKey: 'opened.body' } },
-        {
-          addFile: {
-            path: ['NEXT.txt'],
-            node: { type: 'file', name: 'NEXT.txt', app: 'Notepad' },
-            contentKey: 'next.content',
-          },
-        },
-      ],
-    },
-  ],
-};
-
 export default function App() {
+  const xp = useRef(null);
+
+  const handleEvent = event => {
+    if (event.type !== 'file:open' || event.name !== 'START HERE.txt') return;
+    if (xp.current.fs.exists(['NEXT.txt'])) return;
+
+    xp.current.notify({
+      title: 'Story event',
+      body: 'Your code noticed that you opened the file.',
+    });
+    xp.current.fs.createFile(['NEXT.txt'], {
+      type: 'file',
+      app: 'Notepad',
+      content: 'This file was created from an onEvent handler.',
+    });
+  };
+
   return (
-    <WindowsXP autoLogin skipBoot persistence="none" customFileSystem={files} scenario={scenario} />
+    <WindowsXP
+      ref={xp}
+      autoLogin
+      skipBoot
+      persistence="none"
+      customFileSystem={files}
+      onEvent={handleEvent}
+    />
   );
 }

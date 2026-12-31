@@ -29,15 +29,7 @@ import { PrintSpoolerProvider } from '../context/PrintSpoolerContext';
 import { PowerTransitionProvider, type PowerSequence } from '../context/PowerTransitionContext';
 import { PowerTransitionOverlay } from './PowerTransitionOverlay';
 import { XPEventBridge, XPImperativeApi, type XPHandle } from './XPBridge';
-import { ScenarioRunner } from './ScenarioRunner';
-// Dev-only overlay (#209): lazy so a production build that never sets `devtools`
-// tree-shakes the panel out of the main chunk.
-const DevToolsPanel = React.lazy(() => import('../devtools/DevToolsPanel'));
-import { LessonProvider } from '../context/LessonContext';
-import { NotesProvider } from '../context/NotesContext';
 import { InstalledAppsProvider } from '../context/InstalledAppsContext';
-import type { Scenario } from '../scenario/types';
-import type { Lesson } from '../lesson/types';
 import { DeepLinkLoader } from './DeepLinkLoader';
 import { MarkdownProvider } from './MarkdownProvider';
 import type { MarkdownOptions } from '../apps/MarkdownViewer/config';
@@ -108,8 +100,6 @@ export interface AppProvidersProps {
   boot?: BootBranding;
   /** Login-screen branding (#139). */
   login?: LoginBranding;
-  /** Declarative scenario/story script — triggers, flags, gated actions (#84). */
-  scenario?: Scenario;
   /**
    * Content packs (#241): bundles of authorized IE sites, a `customFileSystem`
    * fragment, an asset manifest, and per-culture string tables. Mounted into the
@@ -117,14 +107,6 @@ export interface AppProvidersProps {
    * `customFileSystem`), and authorized sites become available to IE.
    */
   contentPacks?: ContentPack[];
-  /** Guided lessons (#141) — data-driven tutorials, driven via `startLesson`. */
-  lessons?: Lesson[];
-  /**
-   * Mount the Scenario / event DevTools overlay (#209): a dev-time panel showing
-   * the live event stream, current flags, and per-trigger hit/miss with the
-   * `when` predicate tree. Opt-in; off in production.
-   */
-  devtools?: boolean;
   /** Small-screen / portrait strategy (#215). */
   viewportPolicy?: ViewportPolicy;
   /**
@@ -172,9 +154,6 @@ const CultureAwareProviders: React.FC<Omit<AppProvidersProps, 'cultures'>> = ({
   markdown,
   boot,
   login,
-  scenario,
-  lessons,
-  devtools,
   contentPacks,
   providers,
 }) => {
@@ -304,37 +283,27 @@ const CultureAwareProviders: React.FC<Omit<AppProvidersProps, 'cultures'>> = ({
                               >
                                 <TrayProvider>
                                   <SystemDialogs modality={os.behavior.dialogModality}>
-                                    <NotesProvider>
-                                      <InstalledAppsProvider>
-                                        <LessonProvider lessons={lessons}>
-                                          <XPImperativeApi
-                                            ref={handleRef}
-                                            storagePrefix={storagePrefix}
-                                          />
-                                          <ScenarioRunner scenario={scenario} />
-                                          {devtools && (
-                                            <React.Suspense fallback={null}>
-                                              <DevToolsPanel scenario={scenario} />
-                                            </React.Suspense>
-                                          )}
-                                          <DeepLinkLoader
-                                            open={openOnLoad}
-                                            routes={routes}
-                                            location={location}
-                                            historyIntegration={historyIntegration}
-                                          />
-                                          <App
-                                            initialLanguage={language}
-                                            skipBoot={skipBoot}
-                                            disableContextMenuBlock={disableContextMenuBlock}
-                                            disableDevToolsBlock={disableDevToolsBlock}
-                                            disableScreenSaver={disableScreenSaver}
-                                            boot={boot}
-                                            login={login}
-                                          />
-                                        </LessonProvider>
-                                      </InstalledAppsProvider>
-                                    </NotesProvider>
+                                    <InstalledAppsProvider>
+                                      <XPImperativeApi
+                                        ref={handleRef}
+                                        storagePrefix={storagePrefix}
+                                      />
+                                      <DeepLinkLoader
+                                        open={openOnLoad}
+                                        routes={routes}
+                                        location={location}
+                                        historyIntegration={historyIntegration}
+                                      />
+                                      <App
+                                        initialLanguage={language}
+                                        skipBoot={skipBoot}
+                                        disableContextMenuBlock={disableContextMenuBlock}
+                                        disableDevToolsBlock={disableDevToolsBlock}
+                                        disableScreenSaver={disableScreenSaver}
+                                        boot={boot}
+                                        login={login}
+                                      />
+                                    </InstalledAppsProvider>
                                   </SystemDialogs>
                                 </TrayProvider>
                               </KeymapProvider>

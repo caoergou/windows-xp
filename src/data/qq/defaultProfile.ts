@@ -3,7 +3,7 @@ import { QQProfile } from './types';
 /**
  * Default QQ profile: 2005-2007 Chinese netizen memories, used as the default content of the 'zh' culture package.
  *
- * "Me" = 往事随风, scripted buddy = 水晶女孩, echoing the two protagonists of the D-drive '聊天记录.txt' (#119 acceptance scenario).
+ * "Me" = 往事随风, scripted buddy = 水晶女孩, echoing the two protagonists of the D-drive '聊天记录.txt'.
  * Other buddies' nicknames / signatures / avatars are taken from the original assets of mengkunsoft/QQ2006, preserving the era feel.
  * The host can override via 'XPHandle.qq.loadProfile()'.
  */

@@ -8,9 +8,6 @@ import FileProperties, { FILE_PROPERTIES_WINDOW_PROPS } from '../components/File
 import QQ from '../apps/QQ';
 import SafeGuard360 from '../apps/SafeGuard360';
 import Calculator from '../apps/Calculator';
-// Lazy: HelpAndSupport uses the lesson context (#141), which pulls the app
-// registry; loading it eagerly here would be a circular import. Lazy defers it
-// until the window opens, by which point this module is fully initialized.
 const HelpAndSupport = React.lazy(() => import('../apps/HelpAndSupport'));
 import RunDialog from '../apps/RunDialog';
 import TaskManager from '../apps/TaskManager';
@@ -21,12 +18,9 @@ import ControlPanel from '../apps/ControlPanel';
 const MicrosoftPaint = React.lazy(() => import('../apps/MicrosoftPaint'));
 import Minesweeper from '../apps/Minesweeper';
 const Solitaire = React.lazy(() => import('../apps/Solitaire'));
-const DeductionSheet = React.lazy(() => import('../apps/DeductionSheet'));
-const EvidenceBoard = React.lazy(() => import('../apps/EvidenceBoard'));
 const WindowsMediaPlayer = React.lazy(() => import('../apps/WindowsMediaPlayer'));
 const RecentDocuments = React.lazy(() => import('../apps/RecentDocuments'));
 const PrintersAndFaxes = React.lazy(() => import('../apps/PrintersAndFaxes'));
-const EvidenceReport = React.lazy(() => import('../apps/EvidenceReport'));
 const SetupWizard = React.lazy(() => import('../apps/SetupWizard'));
 const Thunder = React.lazy(() => import('../apps/Thunder'));
 const BaofengPlayer = React.lazy(() => import('../apps/BaofengPlayer'));
@@ -394,37 +388,6 @@ export const APP_REGISTRY: Record<string, AppRegistryEntry> = {
     restore: restoreApp(MicrosoftPaint),
   },
 
-  DeductionSheet: {
-    id: 'DeductionSheet',
-    name: 'Deduction Sheet',
-    nameKey: 'apps.deductionSheet',
-    icon: 'notepad',
-    showInStartMenu: false,
-    // Scenario-layer app (#219): opened by a scenario/host with a puzzle via
-    // `openApp('DeductionSheet', { formId, wordBank, slots, groups, solution })`.
-    window: { width: 460, height: 420 },
-    restore: restoreApp(DeductionSheet),
-  },
-  EvidenceBoard: {
-    id: 'EvidenceBoard',
-    name: 'Evidence Board',
-    nameKey: 'apps.evidenceBoard',
-    icon: 'notepad',
-    showInStartMenu: false,
-    // Scenario-layer app (#219): opened with an evidence pool via
-    // `openApp('EvidenceBoard', { boardId, items })`.
-    window: { width: 560, height: 400 },
-    restore: restoreApp(EvidenceBoard),
-  },
-  EvidenceReport: {
-    id: 'EvidenceReport',
-    name: 'Evidence Report',
-    nameKey: 'apps.evidenceReport',
-    icon: 'notepad',
-    showInStartMenu: false,
-    window: { width: 600, height: 520 },
-    restore: restoreApp(EvidenceReport),
-  },
   Minesweeper: {
     id: 'Minesweeper',
     name: '扫雷',

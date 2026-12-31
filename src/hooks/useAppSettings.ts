@@ -4,8 +4,7 @@
  * Apps declare a settings descriptor (typed key→default pairs) and consume
  * this hook to read/write them. Changes are persisted via the instance's
  * `useStorage()` handle and automatically emit a `ui:action` event on the
- * bus — so scenarios can gate on `settingEquals(appId, key, value)` without
- * the app doing anything extra.
+ * bus, so hosts can observe them without the app doing anything extra.
  *
  * The store is JSON-serializable (values are primitives) and survives
  * page refresh.
@@ -108,8 +107,7 @@ export function useAppSettings<T extends SettingsDescriptor>(
 }
 
 /**
- * Read app settings from storage without a React context — used by the
- * scenario engine's `settingEquals` predicate at evaluation time.
+ * Read app settings from storage without a React context.
  */
 export function readAppSetting(
   storageLocal: { getItem: (key: string) => string | null },

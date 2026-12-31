@@ -49,12 +49,12 @@ function App() {
 
 无需克隆仓库或配置本地环境。两个示例都直接安装已发布的 npm 包，与真实消费项目一致：
 
-| 示例                   | StackBlitz                                                                                                                        | CodeSandbox                                                                                                  |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| 最小 React 嵌入        | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/quick-start?file=src%2FApp.jsx)  | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/quick-start)  |
-| 自定义文件＋声明式剧情 | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/custom-story?file=src%2FApp.jsx) | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/custom-story) |
+| 示例                 | StackBlitz                                                                                                                        | CodeSandbox                                                                                                  |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| 最小 React 嵌入      | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/quick-start?file=src%2FApp.jsx)  | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/quick-start)  |
+| 自定义文件＋响应事件 | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/custom-story?file=src%2FApp.jsx) | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/custom-story) |
 
-只想体验功能、不打开编辑器？可以直接查看[通过深链打开的资源管理器窗口](https://windows-xp.itseric.dev/demo/zh/?lang=zh&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3)，或体验[开机、登录与序章剧情](https://windows-xp.itseric.dev/demo/zh/?lang=zh&session=full&scenario=prologue&persistence=none)。
+只想体验功能、不打开编辑器？可以直接查看[通过深链打开的资源管理器窗口](https://windows-xp.itseric.dev/demo/zh/?lang=zh&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3)，或体验[开机与登录流程](https://windows-xp.itseric.dev/demo/zh/?session=full&persistence=none)。
 
 ## 为什么选这个？
 
@@ -84,16 +84,16 @@ function App() {
 
 ## 大家用它做什么
 
-| 场景                                                                                           | 用到的能力                                                                                                                                               |
-| ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **个人主页 / 作品集** —— 项目变成桌面文件夹，About.txt 用记事本打开                            | `fileSystemMode="replace"`、自定义应用、内置 Internet Explorer 可打开你部署的项目                                                                        |
+| 场景                                                                                           | 用到的能力                                                                                                                                            |
+| ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **个人主页 / 作品集** —— 项目变成桌面文件夹，About.txt 用记事本打开                            | `fileSystemMode="replace"`、自定义应用、内置 Internet Explorer 可打开你部署的项目                                                                     |
 | **Markdown 博客** —— 文章作为 `.md` 文件在 Markdown 查看器中打开，永久链接，RSS/sitemap 做 SEO | `buildContentFs`/`postFromMarkdown`、深链接、`buildRssFeed`/`buildSitemap` —— 见[在桌面上搭建博客](https://windows-xp.itseric.dev/docs/zh/guide/blog) |
-| **解谜游戏 / ARG** —— 加密文件夹、聊天记录线索、会回应玩家的桌面                               | 文件的 `locked`/`password`/`broken` 属性、`onEvent`、[场景系统](https://windows-xp.itseric.dev/docs/zh/guide/scenarios)                               |
-| **品牌营销 / 创意页** —— 一个品牌化的千禧年世界（同类标杆：A24 电影《Y2K》官方桌面站）         | 嵌入模式、内容替换、壁纸/头像注入                                                                                                                        |
-| **怀旧内容站** —— 2000 年代中文互联网，或英文语境 Y2K，全部数据化                              | 文化包（`cultures` prop）                                                                                                                                |
-| **教学沙盒** —— 一台可以随便折腾、随时重置的演示机器                                           | `skipBoot`/`autoLogin`、React ref 句柄、隔离存储                                                                                                         |
+| **解谜游戏 / ARG** —— 加密文件夹、聊天记录线索、会回应玩家的桌面                               | 文件的 `locked`/`password`/`broken` 属性、`onEvent`、`ref` 句柄，见[互动剧情](https://windows-xp.itseric.dev/docs/zh/guide/scenarios)                 |
+| **品牌营销 / 创意页** —— 一个品牌化的千禧年世界（同类标杆：A24 电影《Y2K》官方桌面站）         | 嵌入模式、内容替换、壁纸/头像注入                                                                                                                     |
+| **怀旧内容站** —— 2000 年代中文互联网，或英文语境 Y2K，全部数据化                              | 文化包（`cultures` prop）                                                                                                                             |
+| **教学沙盒** —— 一台可以随便折腾、随时重置的演示机器                                           | `skipBoot`/`autoLogin`、React ref 句柄、隔离存储                                                                                                      |
 
-逐场景的完整设计推导见 [`docs/USE-CASES.md`](docs/USE-CASES.md)、[`docs/PUZZLE-DESIGN.md`](docs/PUZZLE-DESIGN.md) 与 [`docs/OS-PLATFORM-VISION.md`](docs/OS-PLATFORM-VISION.md)。
+逐场景的完整设计推导见 [`docs/USE-CASES.md`](docs/USE-CASES.md) 与 [`docs/OS-PLATFORM-VISION.md`](docs/OS-PLATFORM-VISION.md)。
 
 ## 配置速览
 
@@ -188,18 +188,18 @@ export default function App() {
 
 ## 项目方向
 
-[原始路线图](docs/ROADMAP.md)已经完成：引擎 API、数据驱动的剧本系统、独立作者工具和 OS 包契约均已交付。长期方向仍是[可安装的 OS 包](docs/OS-PLATFORM-VISION.md)，XP 是第一套默认包。后续工作通过边界明确的 GitHub issue 跟踪，不再保留一个永久开放的总括 issue。
+[原始路线图](docs/ROADMAP.md)已经完成：引擎 API 和 OS 包契约均已交付。场景系统和引导教程已在 0.5 移除，见[迁移对照表](https://windows-xp.itseric.dev/docs/zh/guide/scenarios)。长期方向仍是[可安装的 OS 包](docs/OS-PLATFORM-VISION.md)，XP 是第一套默认包。后续工作通过边界明确的 GitHub issue 跟踪，不再保留一个永久开放的总括 issue。
 
 ## 贡献与文档
 
 | 文档                                                                | 内容                                           |
 | ------------------------------------------------------------------- | ---------------------------------------------- |
-| [文档站](https://windows-xp.itseric.dev/docs/)（`docs-site/`）   | 使用方 API：props、事件、ref、子路径、内容编写 |
+| [文档站](https://windows-xp.itseric.dev/docs/)（`docs-site/`）      | 使用方 API：props、事件、ref、子路径、内容编写 |
 | [USAGE.md](USAGE.md)                                                | 指向文档站的薄跳转索引                         |
 | [FIDELITY.md](FIDELITY.md)                                          | XP 保真基线：逐行为打分 + design token 权威值  |
 | [AGENTS.md](AGENTS.md) / [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | 贡献者原则与代码规则                           |
 | [CONTRIBUTING.md](CONTRIBUTING.md)                                  | 工作流、检查项、PR 要求                        |
-| [docs/](docs/)                                                      | 设计与分析：使用场景、解谜设计、平台远景       |
+| [docs/](docs/)                                                      | 设计与分析：使用场景、平台远景                 |
 
 ## 技术栈与支持
 

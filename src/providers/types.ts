@@ -33,7 +33,7 @@ export interface ChatTurn {
  */
 export interface WorldContextItem {
   /** What kind of data this is. */
-  kind: 'flag' | 'event' | 'file';
+  kind: 'event' | 'file';
   /** Display key (flag name / event type / file path). */
   key: string;
   /** The value or summary. */
@@ -134,8 +134,6 @@ export interface XPProviders {
  * leaves the browser.
  */
 export interface ContextSelector {
-  /** Include scenario flag values matching these names. */
-  flags?: string[];
   /** Include recent events matching these type prefixes. */
   recentEvents?: string[];
   /** Include file summaries (name + exists + locked) for these paths. */
@@ -146,7 +144,7 @@ export interface ContextSelector {
 
 /**
  * Extended fields for a `QQReply` of `kind: 'provider'`. These live on the
- * buddy data (culture package / scenario JSON), not on the provider itself.
+ * buddy data (culture package), not on the provider itself.
  */
 export interface ProviderReplyConfig {
   /** Freeform persona prompt forwarded as {@link ChatContext.persona}. */

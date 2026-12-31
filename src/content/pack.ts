@@ -96,7 +96,6 @@ export interface MountedContent {
   printers: NonNullable<ContentPack['printers']>;
   printJobs: NonNullable<ContentPack['printJobs']>;
   playlists: NonNullable<ContentPack['playlists']>;
-  reports: NonNullable<ContentPack['reports']>;
   powerSequence?: ContentPack['powerSequence'];
   qqArchives: NonNullable<ContentPack['qqArchives']>;
   /** Merged per-culture string tables. */
@@ -114,9 +113,7 @@ function mergeStrings(base: PackStrings, incoming: PackStrings): PackStrings {
 /**
  * Merge content packs into one {@link MountedContent} bundle. Later packs win on
  * key collisions (asset keys, site URLs, string keys), and filesystem fragments
- * deep-merge so two packs can contribute into the same folder. Scenarios are
- * **not** merged here — a run has at most one active scenario; the host picks it
- * (or the last pack that declares one) separately.
+ * deep-merge so two packs can contribute into the same folder.
  *
  * `onSiteConflict` surfaces two author URLs that normalize to the same key
  * (#238 lint hook); omit it to merge silently.
@@ -135,7 +132,6 @@ export function mergeContentPacks(
     printers: [],
     printJobs: [],
     playlists: [],
-    reports: [],
     strings: {},
     qqArchives: [],
   };
@@ -148,7 +144,6 @@ export function mergeContentPacks(
     result.printers.push(...(pack.printers ?? []));
     result.printJobs.push(...(pack.printJobs ?? []));
     result.playlists.push(...(pack.playlists ?? []));
-    result.reports.push(...(pack.reports ?? []));
     if (pack.powerSequence) result.powerSequence = pack.powerSequence;
     result.qqArchives.push(...(pack.qqArchives ?? []));
     result.strings = mergeStrings(result.strings, pack.strings ?? {});

@@ -45,12 +45,4 @@ test.describe('Demo session and story links (#216)', () => {
     await expect(page.getByText('Microsoft Windows')).toBeVisible();
     await expect(page.locator('[data-testid="login-title"]')).toHaveCount(0);
   });
-
-  test('scenario=prologue mounts the declarative story', async ({ page }) => {
-    await page.addInitScript(() => localStorage.clear());
-    await page.goto('demo/zh/?scenario=prologue&persistence=none');
-
-    await expect(page.locator('[data-testid="taskbar"]')).toBeVisible({ timeout: 20000 });
-    await expect(page.getByText('还记得吗？')).toBeVisible();
-  });
 });

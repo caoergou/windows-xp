@@ -1,13 +1,12 @@
 /**
- * In-world search engine (#219 / #134) — the scenario-layer search page rendered
+ * In-world search engine (#219 / #134) — a search page rendered
  * *inside* Internet Explorer at `baidu.com`, not as a standalone window (in the
  * XP era a search engine is a web page you open in the browser).
  *
  * The query rides in the URL (`/s?wd=…`), so a search is an ordinary IE
  * navigation that Back/Forward replay. When a results page is shown the page
- * emits `search:query { query, hit, resultIds }`; scenarios gate on the derived
- * predicates `searched(term)` / `found(id)`. Content — the result corpus — is
- * scenario-provided via IE's `searchCorpus` prop (axiom 2). Clicking a result
+ * emits `search:query { query, hit, resultIds }`. The result corpus
+ * comes from the host via IE's `searchCorpus` prop. Clicking a result
  * navigates IE to that result's URL, rendering its authored `html` landing page.
  */
 import React, { useEffect, useState } from 'react';
@@ -184,7 +183,7 @@ const SearchEnginePage: React.FC<SearchEnginePageProps> = ({
 
   const hits = query ? searchCorpus(corpus, query) : [];
 
-  // A results page is an in-world search: announce it so scenarios can react.
+  // A results page is an in-world search: announce it so hosts can react.
   useEffect(() => {
     if (!query) return;
     bus.emit({

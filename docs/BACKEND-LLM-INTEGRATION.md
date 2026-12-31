@@ -1,5 +1,9 @@
 # BACKEND-LLM-INTEGRATION.md — Beyond the Static Page
 
+> **Historical note:** version 0.5 removed the scenario and lesson systems. The
+> parts below that build on them, and the design documents they cite, are kept as
+> background only.
+
 > Design research: how this engine connects **safely** to backends — LLM APIs
 > inside the IM apps, an LLM-aware desktop, server-pushed live events — without
 > compromising what makes the package good (offline-first, embeddable,

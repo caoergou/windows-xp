@@ -41,4 +41,6 @@ for (const f of js) {
 if (failed) process.exit(1);
 
 const largest = js.reduce((a, f) => Math.max(a, statSync(f).size), 0);
-console.log(`app bundle OK: ${js.length} JS chunks, largest ${fmt(largest)} (budget ${fmt(CHUNK_BUDGET)}).`);
+console.log(
+  `app bundle OK: ${js.length} JS chunks, largest ${fmt(largest)} (budget ${fmt(CHUNK_BUDGET)}).`
+);

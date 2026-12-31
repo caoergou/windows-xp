@@ -4,6 +4,34 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-31
+
+This release removes the story tooling so the package can focus on being an
+embeddable desktop. It contains breaking changes. The
+[migration table](https://windows-xp.itseric.dev/docs/guide/scenarios#migrate-from-0-4)
+lists replacements. Projects that need the scenario system can stay on 0.4.
+
+### Removed
+
+- The `scenario`, `lessons`, and `devtools` props, and every scenario, puzzle
+  graph, rehearsal, trace, and lesson export.
+- `startLesson`, `stopLesson`, and `scenario` on the `XPHandle` ref.
+- The Deduction Sheet, Evidence Board, and Evidence Report apps.
+- The `flag:*`, `evidence:*`, `deduction:*`, and `lesson:*` events, and the
+  `rehearsal` marker on events.
+- The `scenario`, `narrative`, and `reports` fields of a `ContentPack`, and the
+  `flags` selector in chat provider context.
+- The `content-pack-loader` entry, the `.xpspack` format, and the published JSON
+  Schemas. Pass content packs as plain objects.
+- The `ajv` and `@floating-ui/react` dependencies.
+
+### Changed
+
+- Snapshots no longer include `flags` or `evidenceReports`. Snapshots saved by
+  0.4 still load, and those fields are ignored.
+- `@caoergou/xp-scenario-tools` is no longer developed in this repository. The
+  published 0.1.0 works with 0.4.
+
 ## [0.4.1] - 2026-12-31
 
 ### Added

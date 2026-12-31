@@ -83,18 +83,6 @@ title: "接口：WindowsXPProps"
 
 ---
 
-### devtools?
-
-> `optional` **devtools?**: `boolean`
-
-定义于：src/lib/index.tsx:165
-
-挂载场景/事件 DevTools 覆盖层（#209）：一个开发时面板，可查看实时事件流、当前
-`flags` 以及每个 `trigger` 的命中/未命中，并展示某个 `trigger` 为什么没有触发（其 `when`
-谓词树会标注 ✓/✗）。默认关闭；生产环境请勿开启。详见 `docs/SCENARIOS.md`。
-
----
-
 ### disableContextMenuBlock?
 
 > `optional` **disableContextMenuBlock?**: `boolean`
@@ -202,18 +190,6 @@ title: "接口：WindowsXPProps"
 
 ---
 
-### lessons?
-
-> `optional` **lessons?**: [`Lesson`](/zh/api/index/interfaces/Lesson.md)[]
-
-定义于：src/lib/index.tsx:158
-
-引导式课程（#141）：数据驱动的 Watch/Try/Do 教程。在此注册后，通过
-`startLesson(id, mode)` ref 句柄启动。步骤在真实、经过事件验证的操作后推进；
-`lesson:*` 事件会报告进度。详见 `docs/LESSONS.md`。
-
----
-
 ### location?
 
 > `optional` **location?**: `string`
@@ -312,18 +288,6 @@ title: "接口：WindowsXPProps"
 
 美化 URL 路由（`{ '/blog/:slug': ({ slug }) => ({ open: `D:/posts/${slug}.md` }) }`），
 根据 `location` 匹配（#136）。与宿主路由无关——不依赖任何路由库。
-
----
-
-### scenario?
-
-> `optional` **scenario?**: [`Scenario`](/zh/api/index/interfaces/Scenario.md)
-
-定义于：src/lib/index.tsx:151
-
-声明式场景/故事脚本（#84）：以普通 JSON 编写的 `flags`、`triggers` 和 gated actions。
-运行时订阅事件流并驱动关卡（门与钥匙）、推送（QQ/托盘/文件事件）和进度——无需 React。
-详见 `docs/SCENARIOS.md`。
 
 ---
 

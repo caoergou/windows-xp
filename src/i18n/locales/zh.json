@@ -410,7 +410,6 @@
     "cancel": "取消"
   },
   "apps": {
-    "evidenceReport": "证据报告",
     "recentDocuments": "我最近的文档",
     "explorer": "Windows 资源管理器",
     "notepad": "记事本",
@@ -422,8 +421,6 @@
     "networkConnections": "网络连接",
     "minesweeper": "扫雷",
     "solitaire": "纸牌",
-    "deductionSheet": "推理表",
-    "evidenceBoard": "证据板",
     "wordpad": "写字板",
     "mediaPlayer": "Windows Media Player",
     "messenger": "MSN Messenger",
@@ -573,24 +570,6 @@
     "dateModified": "修改日期",
     "folder": "文件夹",
     "file": "文件"
-  },
-  "evidenceReport": {
-    "title": "证据报告",
-    "confidence": "置信度",
-    "note": "备注",
-    "submit": "提交报告",
-    "confidences": {
-      "proven": "已证明",
-      "probable": "高度可能",
-      "unconfirmed": "无法确认",
-      "refuted": "被反证"
-    },
-    "results": {
-      "supported": "引用证据充分支持该结论",
-      "under-supported": "方向可能正确，但证据不足",
-      "conflicted": "引用证据之间存在冲突",
-      "unknown": "尚未成立"
-    }
   },
   "print": {
     "document": "文档名",
@@ -1161,12 +1140,7 @@
       "explorer": "文件资源管理器",
       "internet": "Internet Explorer",
       "applications": "应用程序",
-      "settings": "系统设置",
-      "lessons": "引导课程"
-    },
-    "lessons": {
-      "title": "引导课程",
-      "intro": "选择一节课，一步步带你完成任务。桌面会引导你，并在你完成每一步后自动推进。"
+      "settings": "系统设置"
     },
     "content": {
       "welcome": {
@@ -1213,21 +1187,9 @@
     "restoreFallbackTitle": "回收站",
     "restoreFallbackMessage": "\"{{name}}\"的原始文件夹已不存在，已将其还原到桌面。"
   },
-  "deductionSheet": {
-    "title": "推理",
-    "verify": "核验",
-    "choose": "— 选择 —",
-    "wordBank": "词库",
-    "solved": "案件了结——所有推理均已核验。"
-  },
   "stickyNote": {
     "defaultTitle": "便笺",
     "dismiss": "撕掉"
-  },
-  "evidenceBoard": {
-    "tray": "证据",
-    "unpin": "从板上移除",
-    "linkHint": "点一张卡片，再点另一张，把它们用线连起来。"
   },
   "searchOracle": {
     "brand": "搜索",
@@ -1236,24 +1198,6 @@
     "stat": "找到 {{count}} 条关于“{{query}}”的结果",
     "empty": "没有找到与“{{query}}”相关的结果",
     "noResults": "抱歉，没有找到相关网页。"
-  },
-  "lesson": {
-    "close": "关闭课程",
-    "progress": "第 {{current}} / {{total}} 步",
-    "done": "课程完成！",
-    "score": "得分：{{score}} / 100",
-    "watch": {
-      "pause": "⏸ 暂停",
-      "resume": "▶ 继续"
-    },
-    "notepad": {
-      "title": "课程：记事本入门",
-      "step1": "从「开始」菜单打开记事本。",
-      "hint1a": "点击左下角的「开始」按钮。",
-      "hint1b": "记事本在「所有程序 → 附件」里。",
-      "step2": "输入一小段文字，然后保存到「我的文档」。",
-      "hint2": "打开「文件」菜单选择「保存」，再确认保存位置。"
-    }
   },
   "setup": {
     "welcomeTitle": "欢迎使用 {{product}} 安装向导",
