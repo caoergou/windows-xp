@@ -2,7 +2,7 @@
 title: "接口：XPScenarioApi"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPScenarioApi
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPScenarioApi
 
 # 接口：XPScenarioApi
 
@@ -28,7 +28,7 @@ title: "接口：XPScenarioApi"
 
 ### getState
 
-&gt; **getState**: () =&gt; [`RehearsalState`](/windows-xp/docs/zh/api/index/interfaces/RehearsalState.md)
+&gt; **getState**: () =&gt; [`RehearsalState`](/zh/api/index/interfaces/RehearsalState.md)
 
 定义于：src/components/XPBridge.tsx:115
 
@@ -36,7 +36,7 @@ title: "接口：XPScenarioApi"
 
 #### 返回值
 
-[`RehearsalState`](/windows-xp/docs/zh/api/index/interfaces/RehearsalState.md)
+[`RehearsalState`](/zh/api/index/interfaces/RehearsalState.md)
 
 ---
 

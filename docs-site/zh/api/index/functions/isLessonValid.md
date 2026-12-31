@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / isLessonValid
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / isLessonValid
 
 # Function: isLessonValid()
 
@@ -12,7 +12,7 @@ Convenience: does the lesson have any `error`-level issues?
 
 ### lesson
 
-[`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)
+[`Lesson`](/zh/api/index/interfaces/Lesson.md)
 
 ## Returns
 

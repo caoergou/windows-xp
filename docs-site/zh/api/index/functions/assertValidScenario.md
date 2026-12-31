@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / assertValidScenario
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / assertValidScenario
 
 # Function: assertValidScenario()
 
@@ -6,7 +6,7 @@
 
 Defined in: src/scenario/validate.ts:360
 
-Throw [ScenarioValidationError](/windows-xp/docs/zh/api/index/classes/ScenarioValidationError.md) (with all errors) if the scenario is invalid.
+Throw [ScenarioValidationError](/zh/api/index/classes/ScenarioValidationError.md) (with all errors) if the scenario is invalid.
 
 ## Parameters
 

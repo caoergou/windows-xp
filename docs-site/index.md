@@ -11,7 +11,7 @@ hero:
       link: /guide/getting-started
     - theme: alt
       text: Live demo
-      link: /windows-xp/demo/en/
+      link: https://windows-xp.itseric.dev/demo/en/
     - theme: alt
       text: Component gallery
       link: /components

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / resolveFileOpen
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / resolveFileOpen
 
 # Function: resolveFileOpen()
 
@@ -18,7 +18,7 @@ The node's key among its parent's children (used as Explorer's initialPath)
 
 ### item
 
-[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)
+[`FileNode`](/zh/api/index/type-aliases/FileNode.md)
 
 A node from filesystem.json
 

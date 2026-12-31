@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / CulturalItem
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / CulturalItem
 
 # Interface: CulturalItem
 
@@ -6,9 +6,9 @@ Defined in: src/data/culture/types.ts:11
 
 ## Extended by
 
-- [`DesktopShortcut`](/windows-xp/docs/zh/api/index/interfaces/DesktopShortcut.md)
-- [`StickyNoteContent`](/windows-xp/docs/zh/api/index/interfaces/StickyNoteContent.md)
-- [`StartMenuApp`](/windows-xp/docs/zh/api/index/interfaces/StartMenuApp.md)
+- [`DesktopShortcut`](/zh/api/index/interfaces/DesktopShortcut.md)
+- [`StickyNoteContent`](/zh/api/index/interfaces/StickyNoteContent.md)
+- [`StartMenuApp`](/zh/api/index/interfaces/StartMenuApp.md)
 
 ## Properties
 

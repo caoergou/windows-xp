@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / TrayItem
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / TrayItem
 
 # Interface: TrayItem
 
@@ -8,7 +8,7 @@ Defined in: src/context/TrayContext.tsx:8
 
 ### contextMenuItems?
 
-&gt; `optional` **contextMenuItems?**: [`MenuItem`](/windows-xp/docs/zh/api/index/interfaces/MenuItem.md)[]
+&gt; `optional` **contextMenuItems?**: [`MenuItem`](/zh/api/index/interfaces/MenuItem.md)[]
 
 Defined in: src/context/TrayContext.tsx:19
 

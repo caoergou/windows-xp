@@ -2,7 +2,7 @@
 title: "hooks"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / hooks
+[@caoergou/windows-xp](/zh/api/index.md) / hooks
 
 # hooks
 
@@ -12,52 +12,52 @@ title: "hooks"
 
 ### useApp
 
-重新导出 [useApp](/windows-xp/docs/zh/api/index/functions/useApp.md)
+重新导出 [useApp](/zh/api/index/functions/useApp.md)
 
 ---
 
 ### useAppRegistry
 
-重新导出 [useAppRegistry](/windows-xp/docs/zh/api/index/functions/useAppRegistry.md)
+重新导出 [useAppRegistry](/zh/api/index/functions/useAppRegistry.md)
 
 ---
 
 ### useCulture
 
-重新导出 [useCulture](/windows-xp/docs/zh/api/index/functions/useCulture.md)
+重新导出 [useCulture](/zh/api/index/functions/useCulture.md)
 
 ---
 
 ### useFileSystem
 
-重新导出 [useFileSystem](/windows-xp/docs/zh/api/index/functions/useFileSystem.md)
+重新导出 [useFileSystem](/zh/api/index/functions/useFileSystem.md)
 
 ---
 
 ### useModal
 
-重新导出 [useModal](/windows-xp/docs/zh/api/index/functions/useModal.md)
+重新导出 [useModal](/zh/api/index/functions/useModal.md)
 
 ---
 
 ### useScheduler
 
-重新导出 [useScheduler](/windows-xp/docs/zh/api/index/functions/useScheduler.md)
+重新导出 [useScheduler](/zh/api/index/functions/useScheduler.md)
 
 ---
 
 ### useTray
 
-重新导出 [useTray](/windows-xp/docs/zh/api/index/functions/useTray.md)
+重新导出 [useTray](/zh/api/index/functions/useTray.md)
 
 ---
 
 ### useUserSession
 
-重新导出 [useUserSession](/windows-xp/docs/zh/api/index/functions/useUserSession.md)
+重新导出 [useUserSession](/zh/api/index/functions/useUserSession.md)
 
 ---
 
 ### useWindowManager
 
-重新导出 [useWindowManager](/windows-xp/docs/zh/api/index/functions/useWindowManager.md)
+重新导出 [useWindowManager](/zh/api/index/functions/useWindowManager.md)

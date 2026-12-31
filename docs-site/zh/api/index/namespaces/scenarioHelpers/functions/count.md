@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / [scenarioHelpers](/windows-xp/docs/zh/api/index/namespaces/scenarioHelpers/index.md) / count
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / [scenarioHelpers](/zh/api/index/namespaces/scenarioHelpers/index.md) / count
 
 # Function: count()
 
-&gt; **count**(`type`, `cmp`, `match?`): [`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+&gt; **count**(`type`, `cmp`, `match?`): [`Condition`](/zh/api/index/type-aliases/Condition.md)
 
 Defined in: src/scenario/builder.ts:36
 
@@ -32,4 +32,4 @@ Defined in: src/scenario/builder.ts:36
 
 ## Returns
 
-[`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+[`Condition`](/zh/api/index/type-aliases/Condition.md)

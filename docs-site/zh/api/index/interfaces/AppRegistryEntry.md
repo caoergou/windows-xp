@@ -2,7 +2,7 @@
 title: "接口：AppRegistryEntry"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / AppRegistryEntry
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / AppRegistryEntry
 
 # 接口：AppRegistryEntry\&lt;TProps\&gt;
 
@@ -13,7 +13,7 @@ title: "接口：AppRegistryEntry"
 `TProps` 是 `restore(props)` 接收的类型。**重要：**窗口的
 `componentProps` 会被持久化到 localStorage，以便页面刷新后重建窗口，
 因此 restore 的 props 必须是 JSON 可序列化的（参见
-[JsonValue](/windows-xp/docs/zh/api/index/type-aliases/JsonValue.md)）——不要传递函数、回调、DOM 节点或类实例，否则刷新后的恢复将失败。
+[JsonValue](/zh/api/index/type-aliases/JsonValue.md)）——不要传递函数、回调、DOM 节点或类实例，否则刷新后的恢复将失败。
 运行时回调应通过事件总线（`onEvent`）或 `AppLifecycle` 路由，而不是通过 props。
 
 建议优先使用 defineApp 工厂函数，而不是手动编写该字面量。
@@ -28,7 +28,7 @@ title: "接口：AppRegistryEntry"
 
 ### associations?
 
-&gt; `optional` **associations?**: [`AppAssociation`](/windows-xp/docs/zh/api/index/interfaces/AppAssociation.md)\&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md), `unknown`\&gt;[]
+&gt; `optional` **associations?**: [`AppAssociation`](/zh/api/index/interfaces/AppAssociation.md)\&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md), `unknown`\&gt;[]
 
 定义于：src/types/index.ts:285
 
@@ -42,7 +42,7 @@ title: "接口：AppRegistryEntry"
 
 #### 已弃用
 
-请改用 [AppRegistryEntry.window](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md#window) ——这个重复的形态将被移除。
+请改用 [AppRegistryEntry.window](/zh/api/index/interfaces/AppRegistryEntry.md#window) ——这个重复的形态将被移除。
 
 ---
 
@@ -64,7 +64,7 @@ title: "接口：AppRegistryEntry"
 
 ### lifecycle?
 
-&gt; `optional` **lifecycle?**: [`AppLifecycle`](/windows-xp/docs/zh/api/index/interfaces/AppLifecycle.md)
+&gt; `optional` **lifecycle?**: [`AppLifecycle`](/zh/api/index/interfaces/AppLifecycle.md)
 
 定义于：src/types/index.ts:284
 

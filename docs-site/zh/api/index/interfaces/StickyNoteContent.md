@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / StickyNoteContent
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / StickyNoteContent
 
 # Interface: StickyNoteContent
 
@@ -6,7 +6,7 @@ Defined in: src/data/culture/types.ts:27
 
 ## Extends
 
-- [`CulturalItem`](/windows-xp/docs/zh/api/index/interfaces/CulturalItem.md)
+- [`CulturalItem`](/zh/api/index/interfaces/CulturalItem.md)
 
 ## Properties
 
@@ -30,7 +30,7 @@ Unique id within the package.
 
 #### Inherited from
 
-[`CulturalItem`](/windows-xp/docs/zh/api/index/interfaces/CulturalItem.md).[`id`](/windows-xp/docs/zh/api/index/interfaces/CulturalItem.md#id)
+[`CulturalItem`](/zh/api/index/interfaces/CulturalItem.md).[`id`](/zh/api/index/interfaces/CulturalItem.md#id)
 
 ---
 
@@ -44,7 +44,7 @@ Language whitelist; omit to show in every language. Matched base-aware (see filt
 
 #### Inherited from
 
-[`CulturalItem`](/windows-xp/docs/zh/api/index/interfaces/CulturalItem.md).[`locales`](/windows-xp/docs/zh/api/index/interfaces/CulturalItem.md#locales)
+[`CulturalItem`](/zh/api/index/interfaces/CulturalItem.md).[`locales`](/zh/api/index/interfaces/CulturalItem.md#locales)
 
 ---
 

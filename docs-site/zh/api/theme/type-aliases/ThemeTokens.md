@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [theme](/windows-xp/docs/zh/api/theme/index.md) / ThemeTokens
+[@caoergou/windows-xp](/zh/api/index.md) / [theme](/zh/api/theme/index.md) / ThemeTokens
 
 # Type Alias: ThemeTokens
 
-&gt; **ThemeTokens** = _typeof_ [`COLORS`](/windows-xp/docs/zh/api/theme/variables/COLORS.md)
+&gt; **ThemeTokens** = _typeof_ [`COLORS`](/zh/api/theme/variables/COLORS.md)
 
 Defined in: src/themes/xp/tokens.ts:69
 

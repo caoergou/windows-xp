@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPSnapshotVersionError
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPSnapshotVersionError
 
 # Class: XPSnapshotVersionError
 
@@ -8,7 +8,7 @@ Thrown when a snapshot's version is missing or newer than this build.
 
 ## Extends
 
-- [`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md)
+- [`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md)
 
 ## Constructors
 
@@ -30,7 +30,7 @@ Defined in: src/snapshot.ts:44
 
 #### Overrides
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`constructor`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#constructor)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`constructor`](/zh/api/index/classes/XPSnapshotError.md#constructor)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Defined in: docs-site/node_modules/typescript/lib/lib.es5.d.ts:1077
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`message`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#message)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`message`](/zh/api/index/classes/XPSnapshotError.md#message)
 
 ---
 
@@ -54,7 +54,7 @@ Defined in: docs-site/node_modules/typescript/lib/lib.es5.d.ts:1076
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`name`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#name)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`name`](/zh/api/index/classes/XPSnapshotError.md#name)
 
 ---
 
@@ -66,7 +66,7 @@ Defined in: docs-site/node_modules/typescript/lib/lib.es5.d.ts:1078
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`stack`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#stack)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`stack`](/zh/api/index/classes/XPSnapshotError.md#stack)
 
 ---
 
@@ -88,7 +88,7 @@ not capture any frames.
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`stackTraceLimit`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#stacktracelimit)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`stackTraceLimit`](/zh/api/index/classes/XPSnapshotError.md#stacktracelimit)
 
 ## Methods
 
@@ -158,7 +158,7 @@ a();
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`captureStackTrace`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#capturestacktrace)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`captureStackTrace`](/zh/api/index/classes/XPSnapshotError.md#capturestacktrace)
 
 ---
 
@@ -188,4 +188,4 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 #### Inherited from
 
-[`XPSnapshotError`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md).[`prepareStackTrace`](/windows-xp/docs/zh/api/index/classes/XPSnapshotError.md#preparestacktrace)
+[`XPSnapshotError`](/zh/api/index/classes/XPSnapshotError.md).[`prepareStackTrace`](/zh/api/index/classes/XPSnapshotError.md#preparestacktrace)

@@ -2,7 +2,7 @@
 title: "接口：DefineAppConfig"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / DefineAppConfig
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / DefineAppConfig
 
 # 接口：DefineAppConfig\&lt;TProps\&gt;
 
@@ -12,13 +12,13 @@ title: "接口：DefineAppConfig"
 
 ### TProps
 
-`TProps` _extends_ [`SerializableProps`](/windows-xp/docs/zh/api/registry/type-aliases/SerializableProps.md)
+`TProps` _extends_ [`SerializableProps`](/zh/api/registry/type-aliases/SerializableProps.md)
 
 ## 属性
 
 ### associations?
 
-&gt; `optional` **associations?**: [`AppAssociation`](/windows-xp/docs/zh/api/index/interfaces/AppAssociation.md)\&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md), `unknown`\&gt;[]
+&gt; `optional` **associations?**: [`AppAssociation`](/zh/api/index/interfaces/AppAssociation.md)\&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md), `unknown`\&gt;[]
 
 定义于：src/registry/defineApp.tsx:51
 
@@ -32,7 +32,7 @@ title: "接口：DefineAppConfig"
 
 定义于：src/registry/defineApp.tsx:56
 
-应用组件。它还可能接收到注入的 `windowId`。其自身 props（`TProps`）必须是 JSON 可序列化的（参见 [SerializableProps](/windows-xp/docs/zh/api/registry/type-aliases/SerializableProps.md)）。
+应用组件。它还可能接收到注入的 `windowId`。其自身 props（`TProps`）必须是 JSON 可序列化的（参见 [SerializableProps](/zh/api/registry/type-aliases/SerializableProps.md)）。
 
 ---
 
@@ -58,7 +58,7 @@ title: "接口：DefineAppConfig"
 
 ### lifecycle?
 
-&gt; `optional` **lifecycle?**: [`AppLifecycle`](/windows-xp/docs/zh/api/index/interfaces/AppLifecycle.md)
+&gt; `optional` **lifecycle?**: [`AppLifecycle`](/zh/api/index/interfaces/AppLifecycle.md)
 
 定义于：src/registry/defineApp.tsx:49
 
@@ -98,7 +98,7 @@ title: "接口：DefineAppConfig"
 
 ### window?
 
-&gt; `optional` **window?**: [`AppWindowConfig`](/windows-xp/docs/zh/api/registry/interfaces/AppWindowConfig.md)
+&gt; `optional` **window?**: [`AppWindowConfig`](/zh/api/registry/interfaces/AppWindowConfig.md)
 
 定义于：src/registry/defineApp.tsx:47
 

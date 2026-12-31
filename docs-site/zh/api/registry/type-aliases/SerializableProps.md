@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / SerializableProps
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / SerializableProps
 
 # Type Alias: SerializableProps
 
-&gt; **SerializableProps** = `Record`\&lt;`string`, [`JsonValue`](/windows-xp/docs/zh/api/index/type-aliases/JsonValue.md)\&gt;
+&gt; **SerializableProps** = `Record`\&lt;`string`, [`JsonValue`](/zh/api/index/type-aliases/JsonValue.md)\&gt;
 
 Defined in: src/registry/defineApp.tsx:18
 

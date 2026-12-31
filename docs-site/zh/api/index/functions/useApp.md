@@ -2,7 +2,7 @@
 title: "函数：useApp()"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / useApp
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / useApp
 
 # 函数：useApp()
 
@@ -159,7 +159,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ###### node
 
-[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)
+[`FileNode`](/zh/api/index/type-aliases/FileNode.md)
 
 ###### passwordInput
 
@@ -181,7 +181,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ###### node?
 
-`Partial`\&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\&gt; = `{}`
+`Partial`\&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md)\&gt; = `{}`
 
 ##### 返回值
 
@@ -203,7 +203,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 #### fs.readDir
 
-&gt; **readDir**: (`path`) =&gt; `Record`\&lt;`string`, [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\&gt; \| `null`
+&gt; **readDir**: (`path`) =&gt; `Record`\&lt;`string`, [`FileNode`](/zh/api/index/type-aliases/FileNode.md)\&gt; \| `null`
 
 ##### 参数
 
@@ -213,11 +213,11 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ##### 返回值
 
-`Record`\&lt;`string`, [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\&gt; \| `null`
+`Record`\&lt;`string`, [`FileNode`](/zh/api/index/type-aliases/FileNode.md)\&gt; \| `null`
 
 #### fs.readFile
 
-&gt; **readFile**: (`path`) =&gt; [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md) \| `null`
+&gt; **readFile**: (`path`) =&gt; [`FileNode`](/zh/api/index/type-aliases/FileNode.md) \| `null`
 
 ##### 参数
 
@@ -227,7 +227,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ##### 返回值
 
-[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md) \| `null`
+[`FileNode`](/zh/api/index/type-aliases/FileNode.md) \| `null`
 
 #### fs.writeFile
 
@@ -255,7 +255,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ##### args
 
-...\[`string`, `string`, `ReactNode`, `string`, [`WindowProps`](/windows-xp/docs/zh/api/index/interfaces/WindowProps.md)\]
+...\[`string`, `string`, `ReactNode`, `string`, [`WindowProps`](/zh/api/index/interfaces/WindowProps.md)\]
 
 #### 返回值
 
@@ -307,7 +307,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ###### config
 
-`Omit`\&lt;[`TrayItem`](/windows-xp/docs/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;
+`Omit`\&lt;[`TrayItem`](/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;
 
 ##### 返回值
 
@@ -329,7 +329,7 @@ await api.dialog.alert({ title: 'Tip', message: 'Hello' });
 
 ###### updates
 
-`Partial`\&lt;`Omit`\&lt;[`TrayItem`](/windows-xp/docs/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;\&gt;
+`Partial`\&lt;`Omit`\&lt;[`TrayItem`](/zh/api/index/interfaces/TrayItem.md), `"id"`\&gt;\&gt;
 
 ##### 返回值
 

@@ -11,7 +11,7 @@ module.exports = defineConfig({
   expect: { timeout: 15000 },
   reporter: 'html',
   use: {
-    baseURL: 'http://localhost:5173/windows-xp/',
+    baseURL: 'http://localhost:5173/',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
     // Allow overriding the browser binary in sandboxed environments where
@@ -30,7 +30,7 @@ module.exports = defineConfig({
 
   webServer: {
     command: 'npm run dev',
-    url: 'http://localhost:5173/windows-xp/',
+    url: 'http://localhost:5173/',
     timeout: 120000,
     reuseExistingServer: true,
   },

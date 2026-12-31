@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / RehearsalTape
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / RehearsalTape
 
 # Interface: RehearsalTape
 
@@ -20,7 +20,7 @@ beat name → index of the step that reaches it.
 
 ### events
 
-&gt; **events**: [`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)[]
+&gt; **events**: [`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)[]
 
 Defined in: src/scenario/rehearsal.ts:33
 

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / RehearsalState
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / RehearsalState
 
 # Interface: RehearsalState
 
@@ -20,7 +20,7 @@ Whether a rehearsal is in progress (the live save is being previewed).
 
 ### beats
 
-&gt; **beats**: [`RehearsalBeat`](/windows-xp/docs/zh/api/index/interfaces/RehearsalBeat.md)[]
+&gt; **beats**: [`RehearsalBeat`](/zh/api/index/interfaces/RehearsalBeat.md)[]
 
 Defined in: src/devtools/rehearsalChannel.ts:33
 

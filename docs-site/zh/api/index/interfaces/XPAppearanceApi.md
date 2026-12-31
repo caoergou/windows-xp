@@ -2,7 +2,7 @@
 title: "接口：XPAppearanceApi"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPAppearanceApi
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPAppearanceApi
 
 # 接口：XPAppearanceApi
 

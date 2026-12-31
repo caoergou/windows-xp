@@ -2,7 +2,7 @@
 title: "theme"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / theme
+[@caoergou/windows-xp](/zh/api/index.md) / theme
 
 # theme
 
@@ -10,26 +10,26 @@ title: "theme"
 
 ## 接口
 
-- [ButtonStateImages](/windows-xp/docs/zh/api/theme/interfaces/ButtonStateImages.md)
-- [OSTheme](/windows-xp/docs/zh/api/theme/interfaces/OSTheme.md)
-- [StartButtonAssets](/windows-xp/docs/zh/api/theme/interfaces/StartButtonAssets.md)
-- [ThemeAssets](/windows-xp/docs/zh/api/theme/interfaces/ThemeAssets.md)
-- [ThemeStyles](/windows-xp/docs/zh/api/theme/interfaces/ThemeStyles.md)
-- [WindowControlAssets](/windows-xp/docs/zh/api/theme/interfaces/WindowControlAssets.md)
+- [ButtonStateImages](/zh/api/theme/interfaces/ButtonStateImages.md)
+- [OSTheme](/zh/api/theme/interfaces/OSTheme.md)
+- [StartButtonAssets](/zh/api/theme/interfaces/StartButtonAssets.md)
+- [ThemeAssets](/zh/api/theme/interfaces/ThemeAssets.md)
+- [ThemeStyles](/zh/api/theme/interfaces/ThemeStyles.md)
+- [WindowControlAssets](/zh/api/theme/interfaces/WindowControlAssets.md)
 
 ## 类型别名
 
-- [ChromeSlots](/windows-xp/docs/zh/api/theme/type-aliases/ChromeSlots.md)
-- [StyleFragment](/windows-xp/docs/zh/api/theme/type-aliases/StyleFragment.md)
-- [ThemeTokens](/windows-xp/docs/zh/api/theme/type-aliases/ThemeTokens.md)
+- [ChromeSlots](/zh/api/theme/type-aliases/ChromeSlots.md)
+- [StyleFragment](/zh/api/theme/type-aliases/StyleFragment.md)
+- [ThemeTokens](/zh/api/theme/type-aliases/ThemeTokens.md)
 
 ## 变量
 
-- [COLORS](/windows-xp/docs/zh/api/theme/variables/COLORS.md)
-- [DESKTOP_DEFAULTS](/windows-xp/docs/zh/api/theme/variables/DESKTOP_DEFAULTS.md)
-- [TIME](/windows-xp/docs/zh/api/theme/variables/TIME.md)
-- [WINDOW_DEFAULTS](/windows-xp/docs/zh/api/theme/variables/WINDOW_DEFAULTS.md)
-- [xpButtonStyles](/windows-xp/docs/zh/api/theme/variables/xpButtonStyles.md)
-- [xpScrollbarStyles](/windows-xp/docs/zh/api/theme/variables/xpScrollbarStyles.md)
-- [xpTheme](/windows-xp/docs/zh/api/theme/variables/xpTheme.md)
-- [xpTitleBarStyles](/windows-xp/docs/zh/api/theme/variables/xpTitleBarStyles.md)
+- [COLORS](/zh/api/theme/variables/COLORS.md)
+- [DESKTOP_DEFAULTS](/zh/api/theme/variables/DESKTOP_DEFAULTS.md)
+- [TIME](/zh/api/theme/variables/TIME.md)
+- [WINDOW_DEFAULTS](/zh/api/theme/variables/WINDOW_DEFAULTS.md)
+- [xpButtonStyles](/zh/api/theme/variables/xpButtonStyles.md)
+- [xpScrollbarStyles](/zh/api/theme/variables/xpScrollbarStyles.md)
+- [xpTheme](/zh/api/theme/variables/xpTheme.md)
+- [xpTitleBarStyles](/zh/api/theme/variables/xpTitleBarStyles.md)

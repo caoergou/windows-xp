@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / postPermalink
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / postPermalink
 
 # Function: postPermalink()
 
@@ -12,11 +12,11 @@ Absolute permalink that opens a post's window on a fresh load (#136 deep link).
 
 ### post
 
-[`BlogPost`](/windows-xp/docs/zh/api/index/interfaces/BlogPost.md)
+[`BlogPost`](/zh/api/index/interfaces/BlogPost.md)
 
 ### site
 
-[`SiteMeta`](/windows-xp/docs/zh/api/index/interfaces/SiteMeta.md)
+[`SiteMeta`](/zh/api/index/interfaces/SiteMeta.md)
 
 ## Returns
 

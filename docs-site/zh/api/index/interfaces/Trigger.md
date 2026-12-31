@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / Trigger
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / Trigger
 
 # Interface: Trigger
 
@@ -10,7 +10,7 @@ One `{ on, when?, do }` rule.
 
 ### do
 
-&gt; **do**: [`Action`](/windows-xp/docs/zh/api/index/type-aliases/Action.md)[]
+&gt; **do**: [`Action`](/zh/api/index/type-aliases/Action.md)[]
 
 Defined in: src/scenario/types.ts:168
 
@@ -60,7 +60,7 @@ Fire at most once for the lifetime of the save (default false).
 
 ### when?
 
-&gt; `optional` **when?**: [`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+&gt; `optional` **when?**: [`Condition`](/zh/api/index/type-aliases/Condition.md)
 
 Defined in: src/scenario/types.ts:166
 

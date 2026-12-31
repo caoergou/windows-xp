@@ -2,7 +2,7 @@
 title: "接口：Scenario"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / Scenario
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / Scenario
 
 # 接口：Scenario
 
@@ -24,7 +24,7 @@ title: "接口：Scenario"
 
 ### initialFlags?
 
-&gt; `optional` **initialFlags?**: `Record`\&lt;`string`, [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)\&gt;
+&gt; `optional` **initialFlags?**: `Record`\&lt;`string`, [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)\&gt;
 
 定义于：src/scenario/types.ts:204
 
@@ -34,7 +34,7 @@ title: "接口：Scenario"
 
 ### rehearsal?
 
-&gt; `optional` **rehearsal?**: [`RehearsalPlan`](/windows-xp/docs/zh/api/index/interfaces/RehearsalPlan.md)
+&gt; `optional` **rehearsal?**: [`RehearsalPlan`](/zh/api/index/interfaces/RehearsalPlan.md)
 
 定义于：src/scenario/types.ts:219
 
@@ -57,7 +57,7 @@ title: "接口：Scenario"
 
 ### triggers
 
-&gt; **triggers**: [`Trigger`](/windows-xp/docs/zh/api/index/interfaces/Trigger.md)[]
+&gt; **triggers**: [`Trigger`](/zh/api/index/interfaces/Trigger.md)[]
 
 定义于：src/scenario/types.ts:206
 

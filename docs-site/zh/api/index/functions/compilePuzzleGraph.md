@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / compilePuzzleGraph
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / compilePuzzleGraph
 
 # Function: compilePuzzleGraph()
 
-&gt; **compilePuzzleGraph**(`graph`): [`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+&gt; **compilePuzzleGraph**(`graph`): [`Scenario`](/zh/api/index/interfaces/Scenario.md)
 
 Defined in: src/scenario/puzzleGraph.ts:144
 
@@ -10,8 +10,8 @@ Defined in: src/scenario/puzzleGraph.ts:144
 
 ### graph
 
-[`PuzzleGraph`](/windows-xp/docs/zh/api/index/interfaces/PuzzleGraph.md)
+[`PuzzleGraph`](/zh/api/index/interfaces/PuzzleGraph.md)
 
 ## Returns
 
-[`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+[`Scenario`](/zh/api/index/interfaces/Scenario.md)

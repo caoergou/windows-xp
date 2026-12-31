@@ -2,11 +2,11 @@
 title: "函数：defineLesson()"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / defineLesson
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / defineLesson
 
 # 函数：defineLesson()
 
-> **defineLesson**(`lesson`): [`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)
+> **defineLesson**(`lesson`): [`Lesson`](/zh/api/index/interfaces/Lesson.md)
 
 定义于：src/lesson/types.ts:91
 
@@ -16,8 +16,8 @@ title: "函数：defineLesson()"
 
 ### lesson
 
-[`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)
+[`Lesson`](/zh/api/index/interfaces/Lesson.md)
 
 ## 返回值
 
-[`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)
+[`Lesson`](/zh/api/index/interfaces/Lesson.md)

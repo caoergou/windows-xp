@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / getAppDisplayName
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / getAppDisplayName
 
 # Function: getAppDisplayName()
 
@@ -12,7 +12,7 @@ Resolve the localized display title for a registry entry.
 
 ### def
 
-[`AppRegistryEntry`](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)
+[`AppRegistryEntry`](/zh/api/index/interfaces/AppRegistryEntry.md)
 
 ### t
 

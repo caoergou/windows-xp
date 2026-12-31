@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-18%20%7C%2019-blue.svg)](https://reactjs.org/)
 
-[在线演示](https://eric.run.place/windows-xp/) · [English desktop](https://eric.run.place/windows-xp/demo/en/) · [中文桌面](https://eric.run.place/windows-xp/demo/zh/) · [文档站](https://eric.run.place/windows-xp/docs/) · [路线图](docs/ROADMAP.md) · [报告问题](https://github.com/caoergou/windows-xp/issues)
+[在线演示](https://windows-xp.itseric.dev/) · [English desktop](https://windows-xp.itseric.dev/demo/en/) · [中文桌面](https://windows-xp.itseric.dev/demo/zh/) · [文档站](https://windows-xp.itseric.dev/docs/) · [路线图](docs/ROADMAP.md) · [报告问题](https://github.com/caoergou/windows-xp/issues)
 
 > 在线演示是一个真实运行、可以拖动的桌面——无需登录（演示页自动登录）。上面两个桌面链接可直接进入英文 / 中文世界。
 
@@ -54,7 +54,7 @@ function App() {
 | 最小 React 嵌入        | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/quick-start?file=src%2FApp.jsx)  | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/quick-start)  |
 | 自定义文件＋声明式剧情 | [在 StackBlitz 中打开](https://stackblitz.com/fork/github/caoergou/windows-xp/tree/main/examples/custom-story?file=src%2FApp.jsx) | [在 CodeSandbox 中打开](https://codesandbox.io/s/github/caoergou/windows-xp/tree/main/examples/custom-story) |
 
-只想体验功能、不打开编辑器？可以直接查看[通过深链打开的资源管理器窗口](https://eric.run.place/windows-xp/demo/zh/?lang=zh&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3)，或体验[开机、登录与序章剧情](https://eric.run.place/windows-xp/demo/zh/?lang=zh&session=full&scenario=prologue&persistence=none)。
+只想体验功能、不打开编辑器？可以直接查看[通过深链打开的资源管理器窗口](https://windows-xp.itseric.dev/demo/zh/?lang=zh&open=%E6%88%91%E7%9A%84%E6%96%87%E6%A1%A3)，或体验[开机、登录与序章剧情](https://windows-xp.itseric.dev/demo/zh/?lang=zh&session=full&scenario=prologue&persistence=none)。
 
 ## 为什么选这个？
 
@@ -79,7 +79,7 @@ function App() {
   ```jsx
   import { XPButton } from '@caoergou/windows-xp/components';
   ```
-  与 xp.css 逐值对齐，见[组件画廊](https://eric.run.place/windows-xp/gallery/)。
+  与 xp.css 逐值对齐，见[组件画廊](https://windows-xp.itseric.dev/gallery/)。
 - 🔍 **严格对照真实 XP** —— 每个视觉与行为细节都在 [FIDELITY.md](FIDELITY.md) 中对照真实 Windows XP SP3 逐项打分，design token 全部标注出处，CI 挂视觉回归基线。这里没有"现代化改良"的圆角。
 
 ## 大家用它做什么
@@ -87,8 +87,8 @@ function App() {
 | 场景                                                                                           | 用到的能力                                                                                                                                               |
 | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **个人主页 / 作品集** —— 项目变成桌面文件夹，About.txt 用记事本打开                            | `fileSystemMode="replace"`、自定义应用、内置 Internet Explorer 可打开你部署的项目                                                                        |
-| **Markdown 博客** —— 文章作为 `.md` 文件在 Markdown 查看器中打开，永久链接，RSS/sitemap 做 SEO | `buildContentFs`/`postFromMarkdown`、深链接、`buildRssFeed`/`buildSitemap` —— 见[在桌面上搭建博客](https://eric.run.place/windows-xp/docs/zh/guide/blog) |
-| **解谜游戏 / ARG** —— 加密文件夹、聊天记录线索、会回应玩家的桌面                               | 文件的 `locked`/`password`/`broken` 属性、`onEvent`、[场景系统](https://eric.run.place/windows-xp/docs/zh/guide/scenarios)                               |
+| **Markdown 博客** —— 文章作为 `.md` 文件在 Markdown 查看器中打开，永久链接，RSS/sitemap 做 SEO | `buildContentFs`/`postFromMarkdown`、深链接、`buildRssFeed`/`buildSitemap` —— 见[在桌面上搭建博客](https://windows-xp.itseric.dev/docs/zh/guide/blog) |
+| **解谜游戏 / ARG** —— 加密文件夹、聊天记录线索、会回应玩家的桌面                               | 文件的 `locked`/`password`/`broken` 属性、`onEvent`、[场景系统](https://windows-xp.itseric.dev/docs/zh/guide/scenarios)                               |
 | **品牌营销 / 创意页** —— 一个品牌化的千禧年世界（同类标杆：A24 电影《Y2K》官方桌面站）         | 嵌入模式、内容替换、壁纸/头像注入                                                                                                                        |
 | **怀旧内容站** —— 2000 年代中文互联网，或英文语境 Y2K，全部数据化                              | 文化包（`cultures` prop）                                                                                                                                |
 | **教学沙盒** —— 一台可以随便折腾、随时重置的演示机器                                           | `skipBoot`/`autoLogin`、React ref 句柄、隔离存储                                                                                                         |
@@ -174,7 +174,7 @@ export default function App() {
 
 顶层键会合并进桌面根目录——所以直接把文件和文件夹放在顶层即可（**不要**再套一层 `"Desktop"` 文件夹）。
 
-全部 props、事件目录、`XPHandle` 方法、文化包编写、子路径导入（`/components`、`/apps`、`/hooks`、`/theme`、`/registry`）见 **[文档站](https://eric.run.place/windows-xp/docs/)**。
+全部 props、事件目录、`XPHandle` 方法、文化包编写、子路径导入（`/components`、`/apps`、`/hooks`、`/theme`、`/registry`）见 **[文档站](https://windows-xp.itseric.dev/docs/)**。
 
 ## 内置应用
 
@@ -194,7 +194,7 @@ export default function App() {
 
 | 文档                                                                | 内容                                           |
 | ------------------------------------------------------------------- | ---------------------------------------------- |
-| [文档站](https://eric.run.place/windows-xp/docs/)（`docs-site/`）   | 使用方 API：props、事件、ref、子路径、内容编写 |
+| [文档站](https://windows-xp.itseric.dev/docs/)（`docs-site/`）   | 使用方 API：props、事件、ref、子路径、内容编写 |
 | [USAGE.md](USAGE.md)                                                | 指向文档站的薄跳转索引                         |
 | [FIDELITY.md](FIDELITY.md)                                          | XP 保真基线：逐行为打分 + design token 权威值  |
 | [AGENTS.md](AGENTS.md) / [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | 贡献者原则与代码规则                           |

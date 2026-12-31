@@ -122,4 +122,4 @@ import {
 } from '@caoergou/windows-xp/components';
 ```
 
-在独立的[组件画廊](/windows-xp/gallery/)可以看到每个基础组件单独渲染的效果。
+在独立的[组件画廊](https://windows-xp.itseric.dev/gallery/)可以看到每个基础组件单独渲染的效果。

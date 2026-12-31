@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / Action
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / Action
 
 # Type Alias: Action
 
-&gt; **Action** = \{ `setFlag`: `string`; `value?`: [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md); \} \| \{ `by?`: `number`; `incFlag`: `string`; \} \| \{ `unlock`: `string`[]; \} \| \{ `addFile`: \{ `contentKey?`: `string`; `node?`: `Partial`\&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\&gt;; `path`: `string`[]; \}; \} \| \{ `removeFile`: `string`[]; \} \| \{ `writeFile`: \{ `content`: `string`; `path`: `string`[]; \}; \} \| \{ `notify`: \{ `anchorId?`: `string`; `body?`: `string`; `bodyKey?`: `string`; `icon?`: `string`; `timeout?`: `number`; `title?`: `string`; `titleKey?`: `string`; \}; \} \| \{ `qqMessage`: \{ `buddyId`: `string`; `text?`: `string`; `textKey?`: `string`; \}; \} \| \{ `qqOnline`: `string`; \} \| \{ `openApp`: \{ `appId`: `string`; `props?`: `Record`\&lt;`string`, `unknown`\&gt;; \}; \} \| \{ `openFile`: `string`[]; \} \| \{ `playSound`: `string`; \} \| \{ `emit`: [`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md); \} \| \{ `alert`: \{ `message?`: `string`; `messageKey?`: `string`; `title?`: `string`; `titleKey?`: `string`; \}; \} \| \{ `note`: [`ScenarioNote`](/windows-xp/docs/zh/api/index/interfaces/ScenarioNote.md); \} \| \{ `removeNote`: `string`; \} \| \{ `after`: \{ `do`: `Action`[]; `ms`: `number`; \}; \}
+&gt; **Action** = \{ `setFlag`: `string`; `value?`: [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md); \} \| \{ `by?`: `number`; `incFlag`: `string`; \} \| \{ `unlock`: `string`[]; \} \| \{ `addFile`: \{ `contentKey?`: `string`; `node?`: `Partial`\&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md)\&gt;; `path`: `string`[]; \}; \} \| \{ `removeFile`: `string`[]; \} \| \{ `writeFile`: \{ `content`: `string`; `path`: `string`[]; \}; \} \| \{ `notify`: \{ `anchorId?`: `string`; `body?`: `string`; `bodyKey?`: `string`; `icon?`: `string`; `timeout?`: `number`; `title?`: `string`; `titleKey?`: `string`; \}; \} \| \{ `qqMessage`: \{ `buddyId`: `string`; `text?`: `string`; `textKey?`: `string`; \}; \} \| \{ `qqOnline`: `string`; \} \| \{ `openApp`: \{ `appId`: `string`; `props?`: `Record`\&lt;`string`, `unknown`\&gt;; \}; \} \| \{ `openFile`: `string`[]; \} \| \{ `playSound`: `string`; \} \| \{ `emit`: [`XPEvent`](/zh/api/index/type-aliases/XPEvent.md); \} \| \{ `alert`: \{ `message?`: `string`; `messageKey?`: `string`; `title?`: `string`; `titleKey?`: `string`; \}; \} \| \{ `note`: [`ScenarioNote`](/zh/api/index/interfaces/ScenarioNote.md); \} \| \{ `removeNote`: `string`; \} \| \{ `after`: \{ `do`: `Action`[]; `ms`: `number`; \}; \}
 
 Defined in: src/scenario/types.ts:77
 
@@ -14,7 +14,7 @@ semantics.
 
 ### Type Literal
 
-\{ `setFlag`: `string`; `value?`: [`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md); \}
+\{ `setFlag`: `string`; `value?`: [`FlagValue`](/zh/api/index/type-aliases/FlagValue.md); \}
 
 Set a flag (default `true`).
 
@@ -38,7 +38,7 @@ Clear a node's `locked` flag (the "door opens" beat).
 
 ### Type Literal
 
-\{ `addFile`: \{ `contentKey?`: `string`; `node?`: `Partial`\&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)\&gt;; `path`: `string`[]; \}; \}
+\{ `addFile`: \{ `contentKey?`: `string`; `node?`: `Partial`\&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md)\&gt;; `path`: `string`[]; \}; \}
 
 Create a file/folder node at `path` (a scripted "new file appeared").
 `contentKey` resolves the file's text body against the scenario's string
@@ -113,7 +113,7 @@ Play a named XP system sound.
 
 ### Type Literal
 
-\{ `emit`: [`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md); \}
+\{ `emit`: [`XPEvent`](/zh/api/index/type-aliases/XPEvent.md); \}
 
 Inject an event onto the bus (also visible to `onEvent` and other triggers).
 
@@ -129,7 +129,7 @@ Show a modal alert dialog. `titleKey`/`messageKey` resolve against the string ta
 
 ### Type Literal
 
-\{ `note`: [`ScenarioNote`](/windows-xp/docs/zh/api/index/interfaces/ScenarioNote.md); \}
+\{ `note`: [`ScenarioNote`](/zh/api/index/interfaces/ScenarioNote.md); \}
 
 Pin or update a desktop sticky note (#207) — the cheapest "narration" channel
 for nudging the story forward. Upserts by `id`; call again with the same id to

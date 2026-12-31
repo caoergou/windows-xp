@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / ScenarioNote
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / ScenarioNote
 
 # Interface: ScenarioNote
 
@@ -10,7 +10,7 @@ A desktop sticky note pinned by a scenario (#207). JSON-serializable.
 
 ### color?
 
-&gt; `optional` **color?**: [`NoteColor`](/windows-xp/docs/zh/api/index/type-aliases/NoteColor.md)
+&gt; `optional` **color?**: [`NoteColor`](/zh/api/index/type-aliases/NoteColor.md)
 
 Defined in: src/scenario/types.ts:156
 

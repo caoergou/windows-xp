@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / buildPostMirrorHtml
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / buildPostMirrorHtml
 
 # Function: buildPostMirrorHtml()
 
@@ -16,11 +16,11 @@ permalink, so search engines index content while humans get the desktop.
 
 ### post
 
-[`BlogPost`](/windows-xp/docs/zh/api/index/interfaces/BlogPost.md)
+[`BlogPost`](/zh/api/index/interfaces/BlogPost.md)
 
 ### site
 
-[`SiteMeta`](/windows-xp/docs/zh/api/index/interfaces/SiteMeta.md)
+[`SiteMeta`](/zh/api/index/interfaces/SiteMeta.md)
 
 ### bodyHtml?
 

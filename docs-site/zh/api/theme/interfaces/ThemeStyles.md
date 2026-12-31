@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [theme](/windows-xp/docs/zh/api/theme/index.md) / ThemeStyles
+[@caoergou/windows-xp](/zh/api/index.md) / [theme](/zh/api/theme/index.md) / ThemeStyles
 
 # Interface: ThemeStyles
 

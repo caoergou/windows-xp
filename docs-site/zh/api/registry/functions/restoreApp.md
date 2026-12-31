@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / restoreApp
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / restoreApp
 
 # Function: restoreApp()
 
@@ -7,7 +7,7 @@
 Defined in: src/registry/defineApp.tsx:68
 
 Wrap a component so the registry can restore it from persisted (`unknown`)
-props. Exported for authors who build an [AppRegistryEntry](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md) by hand and
+props. Exported for authors who build an [AppRegistryEntry](/zh/api/index/interfaces/AppRegistryEntry.md) by hand and
 want the same `unknown → props` cast the built-ins use.
 
 ## Type Parameters

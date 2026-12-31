@@ -1,10 +1,10 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / ScenarioBuilder
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / ScenarioBuilder
 
 # Class: ScenarioBuilder
 
 Defined in: src/scenario/builder.ts:149
 
-A scenario under construction. Call `.build()` for the Layer-1 [Scenario](/windows-xp/docs/zh/api/index/interfaces/Scenario.md).
+A scenario under construction. Call `.build()` for the Layer-1 [Scenario](/zh/api/index/interfaces/Scenario.md).
 
 ## Constructors
 
@@ -28,7 +28,7 @@ Defined in: src/scenario/builder.ts:153
 
 ### build()
 
-&gt; **build**(): [`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+&gt; **build**(): [`Scenario`](/zh/api/index/interfaces/Scenario.md)
 
 Defined in: src/scenario/builder.ts:175
 
@@ -36,7 +36,7 @@ Compile to the Layer-1 Scenario JSON.
 
 #### Returns
 
-[`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+[`Scenario`](/zh/api/index/interfaces/Scenario.md)
 
 ---
 
@@ -56,7 +56,7 @@ Seed an initial flag value.
 
 ##### value
 
-[`FlagValue`](/windows-xp/docs/zh/api/index/type-aliases/FlagValue.md)
+[`FlagValue`](/zh/api/index/type-aliases/FlagValue.md)
 
 #### Returns
 

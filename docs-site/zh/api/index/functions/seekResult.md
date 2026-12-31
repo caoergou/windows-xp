@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / seekResult
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / seekResult
 
 # Function: seekResult()
 
-&gt; **seekResult**(`scenario`, `tape`, `index`, `fs?`): [`SeekResult`](/windows-xp/docs/zh/api/index/interfaces/SeekResult.md)
+&gt; **seekResult**(`scenario`, `tape`, `index`, `fs?`): [`SeekResult`](/zh/api/index/interfaces/SeekResult.md)
 
 Defined in: src/scenario/rehearsal.ts:65
 
@@ -15,11 +15,11 @@ solver's filesystem model for FS-predicate gates.
 
 ### scenario
 
-[`Scenario`](/windows-xp/docs/zh/api/index/interfaces/Scenario.md)
+[`Scenario`](/zh/api/index/interfaces/Scenario.md)
 
 ### tape
 
-[`RehearsalTape`](/windows-xp/docs/zh/api/index/interfaces/RehearsalTape.md)
+[`RehearsalTape`](/zh/api/index/interfaces/RehearsalTape.md)
 
 ### index
 
@@ -27,8 +27,8 @@ solver's filesystem model for FS-predicate gates.
 
 ### fs?
 
-[`SolveFsNode`](/windows-xp/docs/zh/api/index/interfaces/SolveFsNode.md)[]
+[`SolveFsNode`](/zh/api/index/interfaces/SolveFsNode.md)[]
 
 ## Returns
 
-[`SeekResult`](/windows-xp/docs/zh/api/index/interfaces/SeekResult.md)
+[`SeekResult`](/zh/api/index/interfaces/SeekResult.md)

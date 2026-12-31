@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / publishTrace
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / publishTrace
 
 # Function: publishTrace()
 
@@ -16,7 +16,7 @@ Publish a report to everyone listening on `prefix`. Never throws.
 
 ### report
 
-[`EvalReport`](/windows-xp/docs/zh/api/index/interfaces/EvalReport.md)
+[`EvalReport`](/zh/api/index/interfaces/EvalReport.md)
 
 ## Returns
 

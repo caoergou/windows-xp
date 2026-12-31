@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / SolveOptions
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / SolveOptions
 
 # Interface: SolveOptions
 
@@ -8,7 +8,7 @@ Defined in: src/scenario/solver.ts:27
 
 ### fs?
 
-&gt; `optional` **fs?**: [`SolveFsNode`](/windows-xp/docs/zh/api/index/interfaces/SolveFsNode.md)[]
+&gt; `optional` **fs?**: [`SolveFsNode`](/zh/api/index/interfaces/SolveFsNode.md)[]
 
 Defined in: src/scenario/solver.ts:29
 

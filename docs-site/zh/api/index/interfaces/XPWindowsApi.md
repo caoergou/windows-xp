@@ -2,7 +2,7 @@
 title: "接口：XPWindowsApi"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPWindowsApi
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPWindowsApi
 
 # 接口：XPWindowsApi
 
@@ -32,13 +32,13 @@ title: "接口：XPWindowsApi"
 
 ### list
 
-> **list**: () =&gt; [`XPWindowInfo`](/windows-xp/docs/zh/api/index/interfaces/XPWindowInfo.md)[]
+> **list**: () =&gt; [`XPWindowInfo`](/zh/api/index/interfaces/XPWindowInfo.md)[]
 
 定义于：src/components/XPBridge.tsx:72
 
 #### 返回值
 
-[`XPWindowInfo`](/windows-xp/docs/zh/api/index/interfaces/XPWindowInfo.md)[]
+[`XPWindowInfo`](/zh/api/index/interfaces/XPWindowInfo.md)[]
 
 ---
 

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / postPath
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / postPath
 
 # Function: postPath()
 
@@ -12,7 +12,7 @@ The filesystem key path a post opens at (folder-aware).
 
 ### post
 
-[`BlogPost`](/windows-xp/docs/zh/api/index/interfaces/BlogPost.md)
+[`BlogPost`](/zh/api/index/interfaces/BlogPost.md)
 
 ## Returns
 

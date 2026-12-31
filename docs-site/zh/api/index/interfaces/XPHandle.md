@@ -2,7 +2,7 @@
 title: "接口：XPHandle"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPHandle
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPHandle
 
 # 接口：XPHandle
 
@@ -16,7 +16,7 @@ title: "接口：XPHandle"
 
 ### appearance
 
-> **appearance**: [`XPAppearanceApi`](/windows-xp/docs/zh/api/index/interfaces/XPAppearanceApi.md)
+> **appearance**: [`XPAppearanceApi`](/zh/api/index/interfaces/XPAppearanceApi.md)
 
 定义于：src/components/XPBridge.tsx:151
 
@@ -76,7 +76,7 @@ title: "接口：XPHandle"
 
 ##### event
 
-[`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)
+[`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)
 
 #### 返回值
 
@@ -86,7 +86,7 @@ title: "接口：XPHandle"
 
 ### fs
 
-> **fs**: [`XPFsApi`](/windows-xp/docs/zh/api/index/interfaces/XPFsApi.md)
+> **fs**: [`XPFsApi`](/zh/api/index/interfaces/XPFsApi.md)
 
 定义于：src/components/XPBridge.tsx:147
 
@@ -117,7 +117,7 @@ title: "接口：XPHandle"
 
 ### getSnapshot
 
-> **getSnapshot**: () =&gt; [`XPSnapshot`](/windows-xp/docs/zh/api/index/interfaces/XPSnapshot.md)
+> **getSnapshot**: () =&gt; [`XPSnapshot`](/zh/api/index/interfaces/XPSnapshot.md)
 
 定义于：src/components/XPBridge.tsx:181
 
@@ -125,7 +125,7 @@ title: "接口：XPHandle"
 
 #### 返回值
 
-[`XPSnapshot`](/windows-xp/docs/zh/api/index/interfaces/XPSnapshot.md)
+[`XPSnapshot`](/zh/api/index/interfaces/XPSnapshot.md)
 
 ---
 
@@ -136,13 +136,13 @@ title: "接口：XPHandle"
 定义于：src/components/XPBridge.tsx:186
 
 用快照替换当前实例的状态并重新加载以恢复状态。
-版本缺失或太新时抛出 [XPSnapshotVersionError](/windows-xp/docs/zh/api/index/classes/XPSnapshotVersionError.md)。
+版本缺失或太新时抛出 [XPSnapshotVersionError](/zh/api/index/classes/XPSnapshotVersionError.md)。
 
 #### 参数
 
 ##### snapshot
 
-[`XPSnapshot`](/windows-xp/docs/zh/api/index/interfaces/XPSnapshot.md)
+[`XPSnapshot`](/zh/api/index/interfaces/XPSnapshot.md)
 
 #### 返回值
 
@@ -162,7 +162,7 @@ title: "接口：XPHandle"
 
 ##### options
 
-[`NotifyOptions`](/windows-xp/docs/zh/api/index/interfaces/NotifyOptions.md)
+[`NotifyOptions`](/zh/api/index/interfaces/NotifyOptions.md)
 
 #### 返回值
 
@@ -267,7 +267,7 @@ QQ Messenger 驱动（#119）。
 
 ### scenario
 
-> **scenario**: [`XPScenarioApi`](/windows-xp/docs/zh/api/index/interfaces/XPScenarioApi.md)
+> **scenario**: [`XPScenarioApi`](/zh/api/index/interfaces/XPScenarioApi.md)
 
 定义于：src/components/XPBridge.tsx:179
 
@@ -288,7 +288,7 @@ QQ Messenger 驱动（#119）。
 
 ##### options
 
-[`ScheduleOptions`](/windows-xp/docs/zh/api/index/interfaces/ScheduleOptions.md)
+[`ScheduleOptions`](/zh/api/index/interfaces/ScheduleOptions.md)
 
 #### 返回值
 
@@ -298,7 +298,7 @@ QQ Messenger 驱动（#119）。
 
 ### session
 
-> **session**: [`XPSessionApi`](/windows-xp/docs/zh/api/index/interfaces/XPSessionApi.md)
+> **session**: [`XPSessionApi`](/zh/api/index/interfaces/XPSessionApi.md)
 
 定义于：src/components/XPBridge.tsx:149
 
@@ -372,7 +372,7 @@ QQ Messenger 驱动（#119）。
 
 ##### mode?
 
-[`LessonMode`](/windows-xp/docs/zh/api/index/type-aliases/LessonMode.md)
+[`LessonMode`](/zh/api/index/type-aliases/LessonMode.md)
 
 #### 返回值
 
@@ -396,7 +396,7 @@ QQ Messenger 驱动（#119）。
 
 ### windows
 
-> **windows**: [`XPWindowsApi`](/windows-xp/docs/zh/api/index/interfaces/XPWindowsApi.md)
+> **windows**: [`XPWindowsApi`](/zh/api/index/interfaces/XPWindowsApi.md)
 
 定义于：src/components/XPBridge.tsx:153
 

@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / SchedulerProvider
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / SchedulerProvider
 
 # Variable: SchedulerProvider
 

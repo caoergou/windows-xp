@@ -2,7 +2,7 @@
 title: "接口：SchedulerApi"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / SchedulerApi
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / SchedulerApi
 
 # 接口：SchedulerApi
 
@@ -56,7 +56,7 @@ title: "接口：SchedulerApi"
 
 ##### options
 
-[`ScheduleOptions`](/windows-xp/docs/zh/api/index/interfaces/ScheduleOptions.md)
+[`ScheduleOptions`](/zh/api/index/interfaces/ScheduleOptions.md)
 
 #### 返回值
 

@@ -2,7 +2,7 @@
 title: "接口：ScheduleOptions"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / ScheduleOptions
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / ScheduleOptions
 
 # 接口：ScheduleOptions
 
@@ -32,7 +32,7 @@ title: "接口：ScheduleOptions"
 
 ### event?
 
-&gt; `optional` **event?**: [`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)
+&gt; `optional` **event?**: [`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)
 
 定义于：src/context/SchedulerContext.tsx:41
 

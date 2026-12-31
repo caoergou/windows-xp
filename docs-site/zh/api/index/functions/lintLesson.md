@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / lintLesson
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / lintLesson
 
 # Function: lintLesson()
 
-&gt; **lintLesson**(`lesson`, `hasI18nKey?`): [`LintIssue`](/windows-xp/docs/zh/api/index/interfaces/LintIssue.md)[]
+&gt; **lintLesson**(`lesson`, `hasI18nKey?`): [`LintIssue`](/zh/api/index/interfaces/LintIssue.md)[]
 
 Defined in: src/lesson/lint.ts:25
 
@@ -14,7 +14,7 @@ hint); `warn`s flag likely-unintended authoring. Optionally pass `hasI18nKey`
 
 ### lesson
 
-[`Lesson`](/windows-xp/docs/zh/api/index/interfaces/Lesson.md)
+[`Lesson`](/zh/api/index/interfaces/Lesson.md)
 
 ### hasI18nKey?
 
@@ -22,4 +22,4 @@ hint); `warn`s flag likely-unintended authoring. Optionally pass `hasI18nKey`
 
 ## Returns
 
-[`LintIssue`](/windows-xp/docs/zh/api/index/interfaces/LintIssue.md)[]
+[`LintIssue`](/zh/api/index/interfaces/LintIssue.md)[]

@@ -36,7 +36,7 @@ The e2e stack (Playwright + a pre-installed Chromium at `PW_CHROMIUM_PATH`, e.g.
 `/opt/pw-browsers/chromium`) is already wired for this. For a one-off screenshot,
 write a standalone script and read the PNG back with the file-reading tool.
 
-1. Start the dev server: `npm run dev` (serves `http://localhost:5173/windows-xp/`;
+1. Start the dev server: `npm run dev` (serves `http://localhost:5173/`;
    Vite may fall back to `5174` if `5173` is taken — check the startup log).
 2. Write a script **inside the repo tree** (so Node resolves `playwright` from
    `node_modules`; a scratchpad path will fail with `ERR_MODULE_NOT_FOUND`). Delete
@@ -48,7 +48,7 @@ write a standalone script and read the PNG back with the file-reading tool.
 // _shot.mjs  — run from repo root: `node _shot.mjs`, then `rm _shot.mjs`
 import { chromium } from 'playwright';
 
-const BASE = 'http://localhost:5173/windows-xp/';
+const BASE = 'http://localhost:5173/';
 const OUT = '<your scratchpad dir>';
 const PW = 'forthe2000s'; // e2e/helpers/login.ts LOGIN_PASSWORD
 

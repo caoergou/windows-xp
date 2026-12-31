@@ -1,15 +1,15 @@
 import { defineConfig } from 'vitepress';
 
 // The docs site is served under the same GitHub Pages domain as the landing
-// page (#160), one level down at /windows-xp/docs/ (#214).
+// page (#160), one level down at /docs/ (#214).
 export default defineConfig({
-  base: '/windows-xp/docs/',
+  base: '/docs/',
   title: 'Windows XP Desktop Engine',
   description:
     'Docs for @caoergou/windows-xp — an embeddable, scriptable Windows XP desktop engine for React.',
   cleanUrls: true,
   lastUpdated: true,
-  head: [['link', { rel: 'icon', href: '/windows-xp/favicon.ico' }]],
+  head: [['link', { rel: 'icon', href: '/favicon.ico' }]],
 
   themeConfig: {
     nav: [
@@ -17,7 +17,7 @@ export default defineConfig({
       { text: 'Events', link: '/guide/events' },
       { text: 'Components', link: '/components' },
       { text: 'API', link: '/api/' },
-      { text: 'Live demo', link: '/windows-xp/demo/en/' },
+      { text: 'Live demo', link: 'https://windows-xp.itseric.dev/demo/en/' },
       { text: 'npm', link: 'https://www.npmjs.com/package/@caoergou/windows-xp' },
     ],
     sidebar: {
@@ -83,7 +83,7 @@ export default defineConfig({
           { text: '事件', link: '/zh/guide/events' },
           { text: '组件', link: '/zh/components' },
           { text: 'API', link: '/zh/api/' },
-          { text: '在线演示', link: '/windows-xp/demo/zh/' },
+          { text: '在线演示', link: 'https://windows-xp.itseric.dev/demo/zh/' },
           { text: 'npm', link: 'https://www.npmjs.com/package/@caoergou/windows-xp' },
         ],
         sidebar: {
@@ -144,7 +144,7 @@ export default defineConfig({
   },
 
   // Cross-page anchors carried over from the single USAGE.md and links into the
-  // repo's /docs/*.md and the sibling Pages routes (/windows-xp/…) aren't part
+  // repo's /docs/*.md and the sibling Pages routes (/demo/, /gallery/) aren't part
   // of this VitePress graph — don't fail the build on them.
   ignoreDeadLinks: true,
 });

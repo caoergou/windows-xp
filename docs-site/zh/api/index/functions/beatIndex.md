@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / beatIndex
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / beatIndex
 
 # Function: beatIndex()
 
@@ -12,7 +12,7 @@ Resolve a beat name to its tape index, or −1 when unknown.
 
 ### tape
 
-[`RehearsalTape`](/windows-xp/docs/zh/api/index/interfaces/RehearsalTape.md)
+[`RehearsalTape`](/zh/api/index/interfaces/RehearsalTape.md)
 
 ### beat
 

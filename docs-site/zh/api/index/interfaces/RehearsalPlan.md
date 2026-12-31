@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / RehearsalPlan
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / RehearsalPlan
 
 # Interface: RehearsalPlan
 
@@ -15,6 +15,6 @@ regression walkthrough ("CI for stories").
 
 ### walkthrough
 
-&gt; **walkthrough**: [`RehearsalStep`](/windows-xp/docs/zh/api/index/interfaces/RehearsalStep.md)[]
+&gt; **walkthrough**: [`RehearsalStep`](/zh/api/index/interfaces/RehearsalStep.md)[]
 
 Defined in: src/scenario/types.ts:196

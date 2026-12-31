@@ -2,7 +2,7 @@
 title: "接口：XPSnapshot"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPSnapshot
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPSnapshot
 
 # 接口：XPSnapshot
 
@@ -30,7 +30,7 @@ title: "接口：XPSnapshot"
 
 #### root
 
-&gt; **root**: [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)
+&gt; **root**: [`FileNode`](/zh/api/index/type-aliases/FileNode.md)
 
 ---
 

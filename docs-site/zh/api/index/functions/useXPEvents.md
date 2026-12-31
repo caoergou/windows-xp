@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / useXPEvents
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / useXPEvents
 
 # Function: useXPEvents()
 
@@ -12,7 +12,7 @@ Subscribe to desktop events for the lifetime of the component.
 
 ### listener
 
-[`XPEventListener`](/windows-xp/docs/zh/api/index/type-aliases/XPEventListener.md)
+[`XPEventListener`](/zh/api/index/type-aliases/XPEventListener.md)
 
 ## Returns
 

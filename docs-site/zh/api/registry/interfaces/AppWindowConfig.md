@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [registry](/windows-xp/docs/zh/api/registry/index.md) / AppWindowConfig
+[@caoergou/windows-xp](/zh/api/index.md) / [registry](/zh/api/registry/index.md) / AppWindowConfig
 
 # Interface: AppWindowConfig
 

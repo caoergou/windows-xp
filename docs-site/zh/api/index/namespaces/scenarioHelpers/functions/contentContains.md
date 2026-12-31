@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / [scenarioHelpers](/windows-xp/docs/zh/api/index/namespaces/scenarioHelpers/index.md) / contentContains
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / [scenarioHelpers](/zh/api/index/namespaces/scenarioHelpers/index.md) / contentContains
 
 # Function: contentContains()
 
-&gt; **contentContains**(`path`, `contains`): [`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+&gt; **contentContains**(`path`, `contains`): [`Condition`](/zh/api/index/type-aliases/Condition.md)
 
 Defined in: src/scenario/builder.ts:43
 
@@ -18,4 +18,4 @@ Defined in: src/scenario/builder.ts:43
 
 ## Returns
 
-[`Condition`](/windows-xp/docs/zh/api/index/type-aliases/Condition.md)
+[`Condition`](/zh/api/index/type-aliases/Condition.md)

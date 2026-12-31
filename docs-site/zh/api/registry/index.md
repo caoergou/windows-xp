@@ -2,7 +2,7 @@
 title: "registry"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / registry
+[@caoergou/windows-xp](/zh/api/index.md) / registry
 
 # registry
 
@@ -10,38 +10,38 @@ title: "registry"
 
 ## 接口
 
-- [AppWindowConfig](/windows-xp/docs/zh/api/registry/interfaces/AppWindowConfig.md)
-- [DefineAppConfig](/windows-xp/docs/zh/api/registry/interfaces/DefineAppConfig.md)
+- [AppWindowConfig](/zh/api/registry/interfaces/AppWindowConfig.md)
+- [DefineAppConfig](/zh/api/registry/interfaces/DefineAppConfig.md)
 
 ## 类型别名
 
-- [SerializableProps](/windows-xp/docs/zh/api/registry/type-aliases/SerializableProps.md)
+- [SerializableProps](/zh/api/registry/type-aliases/SerializableProps.md)
 
 ## 变量
 
-- [APP_REGISTRY](/windows-xp/docs/zh/api/registry/variables/APP_REGISTRY.md)
+- [APP_REGISTRY](/zh/api/registry/variables/APP_REGISTRY.md)
 
 ## 函数
 
-- [defineApp](/windows-xp/docs/zh/api/registry/functions/defineApp.md)
-- [getAppDisplayName](/windows-xp/docs/zh/api/registry/functions/getAppDisplayName.md)
-- [resolveFileOpen](/windows-xp/docs/zh/api/registry/functions/resolveFileOpen.md)
-- [restoreApp](/windows-xp/docs/zh/api/registry/functions/restoreApp.md)
+- [defineApp](/zh/api/registry/functions/defineApp.md)
+- [getAppDisplayName](/zh/api/registry/functions/getAppDisplayName.md)
+- [resolveFileOpen](/zh/api/registry/functions/resolveFileOpen.md)
+- [restoreApp](/zh/api/registry/functions/restoreApp.md)
 
 ## 引用
 
 ### AppAssociation
 
-重新导出 [AppAssociation](/windows-xp/docs/zh/api/index/interfaces/AppAssociation.md)
+重新导出 [AppAssociation](/zh/api/index/interfaces/AppAssociation.md)
 
 ---
 
 ### AppLifecycle
 
-重新导出 [AppLifecycle](/windows-xp/docs/zh/api/index/interfaces/AppLifecycle.md)
+重新导出 [AppLifecycle](/zh/api/index/interfaces/AppLifecycle.md)
 
 ---
 
 ### AppRegistryEntry
 
-重新导出 [AppRegistryEntry](/windows-xp/docs/zh/api/index/interfaces/AppRegistryEntry.md)
+重新导出 [AppRegistryEntry](/zh/api/index/interfaces/AppRegistryEntry.md)

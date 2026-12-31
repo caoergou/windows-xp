@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPEventListener
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPEventListener
 
 # Type Alias: XPEventListener
 
@@ -10,7 +10,7 @@ Defined in: src/events.ts:199
 
 ### event
 
-[`XPEvent`](/windows-xp/docs/zh/api/index/type-aliases/XPEvent.md)
+[`XPEvent`](/zh/api/index/type-aliases/XPEvent.md)
 
 ## Returns
 

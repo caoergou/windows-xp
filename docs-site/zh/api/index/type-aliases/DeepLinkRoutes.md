@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / DeepLinkRoutes
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / DeepLinkRoutes
 
 # Type Alias: DeepLinkRoutes
 
-&gt; **DeepLinkRoutes** = `Record`\&lt;`string`, [`DeepLinkRoute`](/windows-xp/docs/zh/api/index/type-aliases/DeepLinkRoute.md)\&gt;
+&gt; **DeepLinkRoutes** = `Record`\&lt;`string`, [`DeepLinkRoute`](/zh/api/index/type-aliases/DeepLinkRoute.md)\&gt;
 
 Defined in: src/utils/deepLink.ts:27
 

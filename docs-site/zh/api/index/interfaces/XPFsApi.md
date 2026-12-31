@@ -2,7 +2,7 @@
 title: "接口：XPFsApi"
 ---
 
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XPFsApi
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XPFsApi
 
 # 接口：XPFsApi
 
@@ -28,7 +28,7 @@ title: "接口：XPFsApi"
 
 ##### node?
 
-`Partial`&lt;[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md)&gt;
+`Partial`&lt;[`FileNode`](/zh/api/index/type-aliases/FileNode.md)&gt;
 
 #### 返回值
 
@@ -78,7 +78,7 @@ title: "接口：XPFsApi"
 
 ### getNode
 
-> **getNode**: (`path`) =&gt; [`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md) \| `null`
+> **getNode**: (`path`) =&gt; [`FileNode`](/zh/api/index/type-aliases/FileNode.md) \| `null`
 
 定义于：src/components/XPBridge.tsx:40
 
@@ -92,7 +92,7 @@ title: "接口：XPFsApi"
 
 #### 返回值
 
-[`FileNode`](/windows-xp/docs/zh/api/index/type-aliases/FileNode.md) \| `null`
+[`FileNode`](/zh/api/index/type-aliases/FileNode.md) \| `null`
 
 ---
 

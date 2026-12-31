@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / AppShortcutNode
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / AppShortcutNode
 
 # Interface: AppShortcutNode
 
@@ -46,7 +46,7 @@ Defined in: src/types/index.ts:42
 
 ### exifData?
 
-&gt; `optional` **exifData?**: [`ExifData`](/windows-xp/docs/zh/api/index/interfaces/ExifData.md)
+&gt; `optional` **exifData?**: [`ExifData`](/zh/api/index/interfaces/ExifData.md)
 
 Defined in: src/types/index.ts:68
 

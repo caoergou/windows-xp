@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / XP_SNAPSHOT_VERSION
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / XP_SNAPSHOT_VERSION
 
 # Variable: XP_SNAPSHOT_VERSION
 

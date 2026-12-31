@@ -11,7 +11,7 @@ hero:
       link: /zh/guide/getting-started
     - theme: alt
       text: 在线演示
-      link: /windows-xp/demo/zh/
+      link: https://windows-xp.itseric.dev/demo/zh/
     - theme: alt
       text: 组件画廊
       link: /zh/components

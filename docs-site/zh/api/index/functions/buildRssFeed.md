@@ -1,4 +1,4 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / buildRssFeed
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / buildRssFeed
 
 # Function: buildRssFeed()
 
@@ -13,11 +13,11 @@ post's desktop permalink so subscribers land on the open window.
 
 ### manifest
 
-[`ContentManifest`](/windows-xp/docs/zh/api/index/type-aliases/ContentManifest.md)
+[`ContentManifest`](/zh/api/index/type-aliases/ContentManifest.md)
 
 ### site
 
-[`SiteMeta`](/windows-xp/docs/zh/api/index/interfaces/SiteMeta.md)
+[`SiteMeta`](/zh/api/index/interfaces/SiteMeta.md)
 
 ## Returns
 

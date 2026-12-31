@@ -1,8 +1,8 @@
-[@caoergou/windows-xp](/windows-xp/docs/zh/api/index.md) / [index](/windows-xp/docs/zh/api/index/index.md) / validateScenario
+[@caoergou/windows-xp](/zh/api/index.md) / [index](/zh/api/index/index.md) / validateScenario
 
 # Function: validateScenario()
 
-&gt; **validateScenario**(`scenario`): [`ScenarioValidation`](/windows-xp/docs/zh/api/index/interfaces/ScenarioValidation.md)
+&gt; **validateScenario**(`scenario`): [`ScenarioValidation`](/zh/api/index/interfaces/ScenarioValidation.md)
 
 Defined in: src/scenario/validate.ts:124
 
@@ -17,4 +17,4 @@ prefixed with the offending path (e.g. `triggers[0].do[1]`). Never throws.
 
 ## Returns
 
-[`ScenarioValidation`](/windows-xp/docs/zh/api/index/interfaces/ScenarioValidation.md)
+[`ScenarioValidation`](/zh/api/index/interfaces/ScenarioValidation.md)
