@@ -84,7 +84,8 @@ Tagging a commit with the engine version (for example `v0.4.0`) triggers
 
 1. Set the engine version in the root `package.json` and the scenario-tools
    version in `tools/scenario-tools/package.json`; keep the tool's engine peer
-   range and `package-lock.json` aligned.
+   range covering the engine version and `package-lock.json` aligned. An
+   engine-only patch release needs no scenario-tools bump.
 2. Move the accumulated changelog entries into a dated version section.
 3. Run `npm run release:preflight -- --tag=v<engine-version>`. The workflow
    rejects mismatched tags, lockfile versions, peer ranges, or changelog entries.

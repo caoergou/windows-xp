@@ -16,9 +16,6 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    env:
-      ENGINE_TARBALL: ./release-artifacts/caoergou-windows-xp-0.4.0.tgz
-      TOOLS_TARBALL: ./release-artifacts/caoergou-xp-scenario-tools-0.1.0.tgz
     steps:
       - uses: actions/checkout@v4
 
@@ -33,6 +30,23 @@ jobs:
       - run: npm ci
 
       - run: npm run release:preflight -- --tag=${{ github.ref_name }}
+
+      # Derive package specs and tarball names from the manifests so a version
+      # bump cannot leave this workflow checking or publishing a stale release.
+      - name: Resolve release artifacts
+        run: |
+          node >> "$GITHUB_ENV" <<'EOF'
+          for (const [key, manifest] of [
+            ['ENGINE', './package.json'],
+            ['TOOLS', './tools/scenario-tools/package.json'],
+          ]) {
+            const { name, version } = require(manifest);
+            const file = `${name.replace('@', '').replace('/', '-')}-${version}.tgz`;
+            console.log(`${key}_SPEC=${name}@${version}`);
+            console.log(`${key}_TARBALL=./release-artifacts/${file}`);
+          }
+          EOF
+
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run typecheck --workspace @caoergou/xp-scenario-tools
@@ -73,16 +87,16 @@ jobs:
       # after a partial publish safely resumes at the missing package.
       - name: Publish engine
         run: |
-          if npm view "@caoergou/windows-xp@0.4.0" version >/dev/null 2>&1; then
-            echo "@caoergou/windows-xp@0.4.0 already exists; skipping"
+          if npm view "$ENGINE_SPEC" version >/dev/null 2>&1; then
+            echo "$ENGINE_SPEC already exists; skipping"
           else
             npm publish "$ENGINE_TARBALL" --access public --provenance
           fi
 
       - name: Publish scenario tools
         run: |
-          if npm view "@caoergou/xp-scenario-tools@0.1.0" version >/dev/null 2>&1; then
-            echo "@caoergou/xp-scenario-tools@0.1.0 already exists; skipping"
+          if npm view "$TOOLS_SPEC" version >/dev/null 2>&1; then
+            echo "$TOOLS_SPEC already exists; skipping"
           else
             npm publish "$TOOLS_TARBALL" --access public --provenance
           fi

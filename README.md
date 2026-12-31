@@ -210,7 +210,7 @@ React 18/19 · TypeScript 5 · styled-components 6 · xp.css (scoped at build ti
 
 MIT — see [LICENSE](LICENSE). Built on the shoulders of [xp.css](https://botoxparty.github.io/XP.css/), inspired by [winXP](https://github.com/ShizukuIchi/winXP).
 
-**Assets:** system icons ([XPIcons](https://github.com/iconicX/XPIcons), [react-xp](https://github.com/zyishai/react-xp)), official XP wallpapers, real `.cur` cursors, original XP event sounds, xp.css fonts, Minesweeper sprites, and boot-screen timing referenced from [PlymouthXP](https://github.com/nulln/PlymouthXP) are used **for educational and nostalgic purposes only**, remain the property of their respective owners, and are not covered by the MIT license.
+**Assets:** system icons (`iconicX/XPIcons`, `zyishai/react-xp`), official XP wallpapers, real `.cur` cursors, original XP event sounds, xp.css fonts, Minesweeper sprites, and boot-screen timing referenced from `nulln/PlymouthXP` are used **for educational and nostalgic purposes only**, remain the property of their respective owners, and are not covered by the MIT license.
 
 <div align="center">
 Made with ❤️ and nostalgia for the millennium era

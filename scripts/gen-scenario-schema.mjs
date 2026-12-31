@@ -175,7 +175,7 @@ const action = {
 
 const scenarioSchema = {
   $schema: 'http://json-schema.org/draft-07/schema#',
-  $id: 'https://caoergou.github.io/windows-xp/schemas/scenario.schema.json',
+  $id: 'https://windows-xp.itseric.dev/schemas/scenario.schema.json',
   title: 'Windows XP Scenario',
   description: 'Declarative scenario rulebook consumed by @caoergou/windows-xp.',
   type: 'object',

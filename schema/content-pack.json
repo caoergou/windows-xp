@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://caoergou.github.io/windows-xp/schemas/content-pack.schema.json",
+  "$id": "https://windows-xp.itseric.dev/schemas/content-pack.schema.json",
   "title": "ContentPack",
   "description": "A content pack (#241): the top-level unit of an official game's content repository. Bundles authorized IE sites, a customFileSystem fragment, a scenario, per-culture string tables, and an asset manifest. Every field is optional.",
   "type": "object",

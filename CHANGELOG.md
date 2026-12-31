@@ -4,6 +4,31 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-31
+
+### Added
+
+- QQ group chat surface, plus configurable QQ login defaults through the
+  culture package's QQ profile (#310, #311).
+- Snapshots record content-pack references, and loading one against missing or
+  mismatched content raises a typed `XPSnapshotContentError` (#306).
+- Optional narrative metadata in content packs, used by the fair-play checks
+  (#307).
+
+### Changed
+
+- The QQ login panel now requires both an account number and a password before
+  it signs in.
+- The website, docs, and demos moved to <https://windows-xp.itseric.dev/>. The
+  package homepage, README links, and JSON Schema `$id` values now use that
+  domain.
+
+### Fixed
+
+- Removed dead links from the README asset credits; attribution is unchanged.
+- The publish workflow derives versions from the package manifests, and an
+  engine patch release no longer requires a scenario-tools release.
+
 ## [0.4.0] - 2026-07-28
 
 This release expands the component library into a configurable desktop

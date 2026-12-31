@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://caoergou.github.io/windows-xp/schema/xpspack-manifest.json",
+  "$id": "https://windows-xp.itseric.dev/schema/xpspack-manifest.json",
   "title": "XpspackManifestV1",
   "type": "object",
   "additionalProperties": false,
