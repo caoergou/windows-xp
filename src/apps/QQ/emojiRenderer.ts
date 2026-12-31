@@ -7,7 +7,7 @@ import { qqEmoticon } from './assets';
  * WeChat and QQ, distributed as 60x60 PNGs.
  *
  * The data layer keeps the original "[中文名]" bracketed code (e.g. "[微笑]"),
- * so culture packages and scenario JSON remain readable and engine-agnostic.
+ * so culture packages remain readable and engine-agnostic.
  * This module turns those codes into `<img>` tags pointing at the actual assets.
  */
 export const QQ_EMOTICON_IMAGES: Record<string, string> = {

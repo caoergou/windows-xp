@@ -10,9 +10,7 @@ import type { XPEventListener } from '../events';
 import type { XPHandle } from '../components/XPBridge';
 import type { OSTheme } from '../themes/contract';
 import type { OSPackage } from '../os/contract';
-import type { Scenario } from '../scenario/types';
 import type { ContentPack } from '../content/types';
-import type { Lesson } from '../lesson/types';
 import type { MarkdownOptions } from '../apps/MarkdownViewer/config';
 import type { ClockConfig } from '../context/ClockContext';
 import type { PowerSequence } from '../context/PowerTransitionContext';
@@ -152,36 +150,13 @@ export interface WindowsXPProps {
    */
   login?: LoginBranding;
   /**
-   * Declarative scenario/story script (#84): flags, triggers, and gated actions
-   * authored as plain JSON. The runtime subscribes to the event stream and drives
-   * gating (doors & keys), pushes (QQ/tray/file events), and progress — no React.
-   * See `docs/SCENARIOS.md`.
-   */
-  scenario?: Scenario;
-  /**
-   * Content packs (#241): the top-level unit of an official game's content
-   * repository. Each pack bundles authorized IE sites (a fake webpage the
-   * player can "visit"), a `customFileSystem` fragment, an asset manifest for
+   * Content packs (#241): each pack bundles authorized IE sites (a fake webpage
+   * the user can "visit"), a `customFileSystem` fragment, an asset manifest for
    * portable file references, and per-culture string tables. Pack files merge
    * into the filesystem (an explicit `customFileSystem` wins on collisions) and
-   * authorized sites become available to Internet Explorer. See
-   * `docs/SCENARIO-PATTERNS.md`.
+   * authorized sites become available to Internet Explorer.
    */
   contentPacks?: ContentPack[];
-  /**
-   * Guided lessons (#141): data-driven Watch/Try/Do tutorials. Register them
-   * here, then start one via the `startLesson(id, mode)` ref handle. Steps
-   * advance on real, event-verified actions; `lesson:*` events report progress.
-   * See `docs/LESSONS.md`.
-   */
-  lessons?: Lesson[];
-  /**
-   * Mount the Scenario / event DevTools overlay (#209): a dev-time panel with the
-   * live event stream, current flags, and per-trigger hit/miss showing **why a
-   * trigger did not fire** (the `when` predicate tree annotated ✓/✗). Opt-in;
-   * leave off in production. See `docs/SCENARIOS.md`.
-   */
-  devtools?: boolean;
   /**
    * Host-supplied backend providers (#148/#149). Wire a BFF's chat endpoint,
    * a moderation check, or a web-page generator without shipping any network
@@ -256,11 +231,8 @@ export const WindowsXP = React.forwardRef<XPHandle, WindowsXPProps>(function Win
     historyIntegration,
     boot,
     login,
-    scenario,
     contentPacks,
-    lessons,
     providers,
-    devtools,
     onEvent,
     theme,
     os,
@@ -295,10 +267,7 @@ export const WindowsXP = React.forwardRef<XPHandle, WindowsXPProps>(function Win
       historyIntegration={historyIntegration}
       boot={boot}
       login={login}
-      scenario={scenario}
       contentPacks={contentPacks}
-      lessons={lessons}
-      devtools={devtools}
       providers={providers}
       onEvent={onEvent}
       theme={theme}
@@ -434,16 +403,7 @@ export type { SanitizeTier, SanitizeOptions } from '../content/sanitizer';
 export { createGeneratedPageCache, normalizeCacheUrl } from '../content/generatedPageCache';
 export type { GeneratedPageCache, GeneratedPageCacheOptions } from '../content/generatedPageCache';
 // Content reference & content-pack model (#241).
-export type {
-  ContentRef,
-  ContentPack,
-  SiteDef,
-  PackStrings,
-  NarrativeRef,
-  ProminentNarrativeItem,
-  RedHerring,
-  NarrativeMetadata,
-} from '../content/types';
+export type { ContentRef, ContentPack, SiteDef, PackStrings } from '../content/types';
 export { isInlineRef, isUrlRef, isAssetRef, isContentRef } from '../content/types';
 export {
   createContentResolver,
@@ -510,71 +470,6 @@ export type {
 export { useXPEvents, useXPEventBus } from '../context/EventBusContext';
 export { EventBusProvider } from '../context/EventBusContext';
 export { XPEventBus, createXPEventBus } from '../events';
-export type {
-  Scenario,
-  Trigger,
-  Condition,
-  Action,
-  FlagValue,
-  ScenarioNote,
-  NoteColor,
-} from '../scenario/types';
-export { resolveText, pickText, type ScenarioStrings } from '../scenario/strings';
-export { prologueScenario } from '../data/scenarios/prologue';
-// Author toolchain (PUZZLE-DESIGN §4): Layer-2 fluent builder + headless solver.
-export { defineScenario, ScenarioBuilder } from '../scenario/builder';
-export * as scenarioHelpers from '../scenario/builder';
-export { solveScenario, ranAction } from '../scenario/solver';
-export type { SolveOptions, SolveResult, SolveFsNode } from '../scenario/solver';
-// Load-time validation (#208): deep, path-named checks for untrusted JSON.
-export {
-  validateScenario,
-  assertValidScenario,
-  ScenarioValidationError,
-  SCENARIO_MAX_BYTES,
-} from '../scenario/validate';
-export type { ScenarioValidation } from '../scenario/validate';
-// Layer 3: the Puzzle Dependency Graph — compiler + graph linter.
-export {
-  compilePuzzleGraph,
-  lintPuzzleGraph,
-  solvedFlag,
-  ladder,
-  ladderKeys,
-} from '../scenario/puzzleGraph';
-export type {
-  PuzzleGraph,
-  PuzzleNode,
-  PuzzleHint,
-  GraphLintIssue,
-  PuzzleGraphReport,
-} from '../scenario/puzzleGraph';
-export { prologueGraph, prologueGraphScenario } from '../data/scenarios/prologueGraph';
-// Rehearsal / deterministic seek (#207): pure seek logic + the DevTools channel
-// the seek bar consumes. Drive it imperatively via `ref.current.scenario.*`.
-export { buildTape, beatIndex, seekResult, fsTreeToSolveNodes } from '../scenario/rehearsal';
-export type { RehearsalTape, SeekResult } from '../scenario/rehearsal';
-export type { RehearsalPlan, RehearsalStep } from '../scenario/types';
-export type { XPScenarioApi } from '../components/XPBridge';
-export type { ScenarioDebugState, ScenarioTriggerState } from '../devtools/rehearsalChannel';
-export { subscribeRehearsalState, getRehearsalController } from '../devtools/rehearsalChannel';
-export type {
-  RehearsalState,
-  RehearsalBeat,
-  RehearsalController,
-} from '../devtools/rehearsalChannel';
-// Scenario / event DevTools (#209): the `devtools` prop mounts the panel, or a
-// host can mount it directly and read the same trace channel.
-export { default as DevToolsPanel } from '../devtools/DevToolsPanel';
-export { traceCondition, type ConditionTrace } from '../scenario/trace';
-export { subscribeTrace, publishTrace, hasTraceListeners } from '../devtools/traceChannel';
-export type { EvalReport, TriggerReport, FlagChange, SkipReason } from '../devtools/traceChannel';
-// Scenario-layer app (#219): the Deduction Sheet + a reference puzzle.
-export type { DeductionSheetProps } from '../apps/DeductionSheet';
-export { demoDeduction } from '../data/scenarios/deductionDemo';
-export type { EvidenceBoardProps, EvidenceItem } from '../apps/EvidenceBoard';
-export { demoEvidence } from '../data/scenarios/evidenceDemo';
-export type { EvidenceReportProps } from '../apps/EvidenceReport';
 export { searchQQArchive } from '../apps/QQ/QQArchive';
 export type {
   QQArchive,
@@ -584,14 +479,6 @@ export type {
   QQLoginConfig,
   QQProfile,
 } from '../data/qq/types';
-export type {
-  Confidence,
-  ClaimResult,
-  ReportClaim,
-  ClaimSubmission,
-  ReportSubmission,
-} from '../apps/EvidenceReport/logic';
-export { judgeClaim, judgeReport } from '../apps/EvidenceReport/logic';
 export type {
   WindowsMediaPlayerProps,
   MediaPlaylist,
@@ -605,20 +492,7 @@ export {
 } from '../apps/InternetExplorer/components/SearchEnginePage';
 export { renderEraPage } from '../content/eraPage';
 export type { EraPage, EraPageLink, EraPageSection, EraPageTemplate } from '../content/eraPage';
-export { demoSearchCorpus } from '../data/scenarios/searchDemo';
-export type {
-  Lesson,
-  LessonStep,
-  LessonHint,
-  LessonMode,
-  LessonScore,
-  ExpectPattern,
-  WrongActionPolicy,
-  WatchAction,
-} from '../lesson/types';
-export { defineLesson } from '../lesson/types';
-export { lintLesson, isLessonValid, type LintIssue } from '../lesson/lint';
-export { notepadBasicsLesson } from '../data/lessons/notepadBasics';
+export { demoSearchCorpus } from '../data/searchDemo';
 export type { SnapshotContentRefEntry, XPSnapshot, XPSnapshotContentErrorCode } from '../snapshot';
 export {
   XP_SNAPSHOT_VERSION,

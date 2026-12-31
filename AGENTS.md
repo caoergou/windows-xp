@@ -4,7 +4,7 @@
 
 ## Project Positioning
 
-An **embeddable, customizable, scriptable Windows XP desktop engine npm package** (`@caoergou/windows-xp`), not a one-off simulator page. Target scenarios: personal homepage shell, brand marketing pages, web puzzle games, nostalgia content sites, teaching sandbox (scenario-by-scenario requirements are derived in `docs/USE-CASES.md`).
+An **embeddable, customizable Windows XP desktop engine npm package** (`@caoergou/windows-xp`), not a one-off simulator page. Target scenarios: personal homepage shell, brand marketing pages, web puzzle games, nostalgia content sites, teaching sandbox (scenario-by-scenario requirements are derived in `docs/USE-CASES.md`).
 
 Platform-level vision (#143 RFC, `docs/OS-PLATFORM-VISION.md`): the engine gradually decouples from "XP"; the OS itself becomes a definable package — XP is the first and default OS package. Until then, the fidelity-first principle remains unchanged.
 
@@ -25,9 +25,6 @@ Platform-level vision (#143 RFC, `docs/OS-PLATFORM-VISION.md`): the engine gradu
 | Workflow: how to run checks, open PRs | `CONTRIBUTING.md` |
 | Roadmap, shipped baseline, and future issue policy | `docs/ROADMAP.md` + `docs/OS-PLATFORM-VISION.md` |
 | What each of the five usage scenarios needs (blog/marketing/game/nostalgia/teaching) | `docs/USE-CASES.md` |
-| Mechanism → event → orchestration derivation for the puzzle game | `docs/PUZZLE-DESIGN.md` |
-| Scenario/content-pack pattern library (lint-adjudicated recipes) + recorded drafting session | `docs/SCENARIO-PATTERNS.md`, `docs/SCENARIO-AUTHORING-WALKTHROUGH.md`, skill: `.claude/skills/scenario/` |
-| Narrative-craft research corpus (jubensha × detective fiction, experience→pattern mapping) | `docs/MYSTERY-DESIGN-RESEARCH.md` |
 | Multi-OS / custom OS platform architecture | `docs/OS-PLATFORM-VISION.md` |
 | July 2026 full audit (current state, gaps, issue index) | `docs/PROJECT-ANALYSIS-2026-07.md` |
 

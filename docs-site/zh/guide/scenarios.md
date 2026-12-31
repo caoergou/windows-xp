@@ -1,83 +1,63 @@
 ---
-title: 场景系统
-description: "用 JSON 场景让 Windows XP 桌面响应玩家操作：解锁文件夹、弹出通知、修改文件。"
+title: 互动剧情
+description: "用 onEvent 和 ref 在 Windows XP 桌面上制作互动剧情或解谜，并从 0.4 的 scenario 迁移。"
 ---
 
-# 场景系统
+# 互动剧情
 
-场景（scenario）是一段 JSON 脚本，它让桌面根据玩家的操作作出反应。例如，当玩家打开某个文件时，你可以解锁一个文件夹、显示一条通知，或者写入一个新文件——不需要写 React 代码。
+用户在桌面上的操作会通过 `onEvent` 通知你的代码，代码再通过 `ref` 控制桌面。用这两样就能做解谜、演示引导或互动故事。
 
-## Hello world 触发器
+## 响应用户操作
 
-```jsx
-import { WindowsXP } from '@caoergou/windows-xp';
-
-const scenario = {
-  id: 'hello',
-  triggers: [
-    {
-      id: 'open-readme',
-      on: 'file:open',
-      when: { event: { name: 'ReadMe.txt' } },
-      do: [{ notify: { title: 'ReadMe', body: '你打开了它！' } }],
-    },
-  ],
-};
-
-<WindowsXP scenario={scenario} autoLogin />;
-```
-
-一个触发器包含三个部分：
-
-- `on` —— 要监听的事件（这里是文件被打开）。
-- `when` —— 可选条件（这里是文件名必须是 `ReadMe.txt`）。
-- `do` —— 要执行的动作列表。
-
-## 更完整的示例
-
-熟悉基本结构后，你可以组合 flags、条件和多个动作来构建一个谜题段落：
+下面的例子在用户打开某个文件时，解锁一个文件夹：
 
 ```jsx
+import { useRef } from 'react';
 import { WindowsXP } from '@caoergou/windows-xp';
+import '@caoergou/windows-xp/style.css';
 
-const scenario = {
-  id: 'prologue-v1',
-  initialFlags: { readLog: false },
-  triggers: [
-    {
-      id: 'read-chat-log',
-      on: 'file:open',
-      when: { event: { name: '聊天记录.txt' } },
-      once: true,
-      do: [
-        { setFlag: 'readLog', value: true },
-        { unlock: ['我的电脑', '本地磁盘 (C:)', 'WINDOWS'] },
-        { qqOnline: 'crystal' }, // 让 QQ 好友 crystal 上线（需配合 QQ 文化包）
-      ],
-    },
-  ],
+const files = {
+  'chat log.txt': { type: 'file', name: 'chat log.txt', app: 'Notepad', content: '去 Secrets 里看看。' },
+  Secrets: { type: 'folder', name: 'Secrets', locked: true, password: '0811', children: {} },
 };
 
-<WindowsXP scenario={scenario} autoLogin />;
+export default function App() {
+  const xp = useRef(null);
+
+  const handleEvent = event => {
+    if (event.type === 'file:open' && event.name === 'chat log.txt') {
+      xp.current.fs.unlockNode(['Secrets']);
+      xp.current.notify({ title: '新线索', body: 'Secrets 文件夹已经解锁。' });
+    }
+  };
+
+  return <WindowsXP ref={xp} autoLogin customFileSystem={files} onEvent={handleEvent} />;
+}
 ```
 
-进度（flags、有限的事件日志、每个触发器的触发次数、待执行的延迟 `after` 动作）会按实例持久化，并在 `scenario.id` 变化时重置；flags 会保存到快照的 `flags` 字段中。完整 schema 参考 —— 包括所有条件和动作、`once`/`max` 语义、`happened`/`count` 谓词、延迟动作，以及一个完整示例 —— 见 [`docs/SCENARIOS.md`](https://github.com/caoergou/windows-xp/blob/main/docs/SCENARIOS.md)。
+能监听的事件见[事件目录](/zh/guide/events)，`locked`、`password`、`broken` 的用法见[打造你的专属桌面](/zh/guide/content)。
 
-## 场景 DevTools
+## 保存进度
 
-`onEvent={console.log}` 已经能告诉你*发生*了什么 —— 因此这个面板不会重复输出事件流。它显示的是普通事件流不会输出的两类内部状态：**触发器为什么没触发**，以及当前的 flags。设置 `devtools` 即可挂载一个 XP 风格的浮层：
+剧情进度就是普通的应用状态，可以放在 React ref、状态库或后端。桌面只会保存自己的文件和窗口；如果刷新后要接着玩，请自己保存进度。
 
-```tsx
-<WindowsXP scenario={scenario} devtools autoLogin />
-```
+## 从 0.4 迁移
 
-两个标签页：
+0.5 移除了场景系统和引导教程，替代方式如下：
 
-- **Triggers** —— 针对最近一个事件，列出每个已注册触发器的结果：`fired`（已触发）、`no match`（事件类型不匹配 `on`），或跳过原因。当触发器匹配但 `when` 为 false 时，条件树会标注 ✓/✗，让**具体为假的谓词**一目了然（例如 `✗ flag door_open (undefined) is truthy` —— 运行时只计算一个布尔值，否则这个现象是不可见的）。
-- **Flags** —— 每个当前 flag 的值，以及*最后是谁修改了它*（哪个事件 → 哪个触发器）。
+| 0.4 | 0.5 |
+| --- | --- |
+| `scenario` prop、`defineScenario()` | 在 `onEvent` 里自己写条件 |
+| `unlock`、`addFile`、`writeFile`、`removeFile` 动作 | `ref.current.fs` 上的方法 |
+| `notify`、`alert`、`openApp`、`playSound` 动作 | `notify()`、`showAlert()`、`openApp()`、`sound.play()` |
+| `qqOnline`、`qqMessage` 动作 | `qq.bringOnline()`、`qq.sendMessage()` |
+| 延时动作 | `schedule()` 和 `time:fire` 事件 |
+| 标志位（flags） | 自己的状态 |
+| `lessons` prop、`startLesson()` | 没有替代，可基于 `onEvent` 自己实现 |
+| `devtools` prop | `onEvent={console.log}` |
+| `DeductionSheet`、`EvidenceBoard`、`EvidenceReport` 应用 | 用 [`defineApp()`](/zh/guide/content) 注册自己的应用 |
+| `content-pack-loader` 入口和 `.xpspack` 文件 | 把普通对象传给 `contentPacks` |
 
-它读取运行时发布的 trace，是可选功能，并且会在生产构建中被打包工具自动移除（tree-shake）（只要从不设置 `devtools`）。高级宿主也可以自行挂载 `<DevToolsPanel/>`，或订阅 `subscribeTrace(prefix, …)` 来接入自己的控制台日志或 UI：
+0.4 的存档仍然可以加载，其中的场景标志和证据报告会被忽略。
 
-```tsx
-import { DevToolsPanel, subscribeTrace } from '@caoergou/windows-xp';
-```
+如果你的项目依赖场景系统，请继续使用 `@caoergou/windows-xp@0.4`。

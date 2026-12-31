@@ -2,8 +2,7 @@
  * Reference content pack (#241, PR-C).
  *
  * A tiny, self-contained {@link ContentPack} that demonstrates the two authoring
- * patterns from `docs/SCENARIO-PATTERNS.md` end-to-end — the template an
- * official puzzle content repository is built from:
+ * patterns end-to-end:
  *
  *  1. **Fictional website** — an authorized IE site (`qingchun-bbs.com`) whose
  *     HTML lives behind an `{ asset }` reference, so IE serves it instead of the

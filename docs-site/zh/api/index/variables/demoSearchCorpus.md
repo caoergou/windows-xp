@@ -4,4 +4,4 @@
 
 &gt; `const` **demoSearchCorpus**: [`SearchResultPage`](/zh/api/index/interfaces/SearchResultPage.md)[]
 
-Defined in: src/data/scenarios/searchDemo.ts:20
+Defined in: src/data/searchDemo.ts:20

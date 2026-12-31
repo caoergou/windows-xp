@@ -124,7 +124,6 @@ describe('snapshot round-trips a contentRef node (#241)', () => {
       openWindows: [],
       wallpaper: null,
       language: null,
-      flags: {},
     };
     // The ref survives serialization and passes structural validation.
     const round = JSON.parse(JSON.stringify(snap));

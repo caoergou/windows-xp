@@ -416,7 +416,6 @@
     "cancel": "Cancel"
   },
   "apps": {
-    "evidenceReport": "Evidence Report",
     "recentDocuments": "My Recent Documents",
     "explorer": "Windows Explorer",
     "notepad": "Notepad",
@@ -428,8 +427,6 @@
     "networkConnections": "Network Connections",
     "minesweeper": "Minesweeper",
     "solitaire": "Solitaire",
-    "deductionSheet": "Deduction Sheet",
-    "evidenceBoard": "Evidence Board",
     "wordpad": "WordPad",
     "mediaPlayer": "Windows Media Player",
     "messenger": "MSN Messenger",
@@ -579,24 +576,6 @@
     "dateModified": "Date Modified",
     "folder": "Folder",
     "file": "File"
-  },
-  "evidenceReport": {
-    "title": "Evidence Report",
-    "confidence": "Confidence",
-    "note": "Notes",
-    "submit": "Submit Report",
-    "confidences": {
-      "proven": "Proven",
-      "probable": "Highly probable",
-      "unconfirmed": "Unconfirmed",
-      "refuted": "Refuted"
-    },
-    "results": {
-      "supported": "Supported by the cited evidence",
-      "under-supported": "Direction plausible, evidence insufficient",
-      "conflicted": "The cited evidence conflicts",
-      "unknown": "Not established"
-    }
   },
   "print": {
     "document": "Document Name",
@@ -1167,12 +1146,7 @@
       "explorer": "File Explorer",
       "internet": "Internet Explorer",
       "applications": "Applications",
-      "settings": "System Settings",
-      "lessons": "Guided Lessons"
-    },
-    "lessons": {
-      "title": "Guided Lessons",
-      "intro": "Pick a lesson to walk through a task step by step. The desktop guides you and advances as you complete each step."
+      "settings": "System Settings"
     },
     "content": {
       "welcome": {
@@ -1219,21 +1193,9 @@
     "restoreFallbackTitle": "Recycle Bin",
     "restoreFallbackMessage": "The original folder of \"{{name}}\" no longer exists. It has been restored to the Desktop."
   },
-  "deductionSheet": {
-    "title": "Deduction",
-    "verify": "Verify",
-    "choose": "— choose —",
-    "wordBank": "Word bank",
-    "solved": "Case closed — every deduction verified."
-  },
   "stickyNote": {
     "defaultTitle": "Note",
     "dismiss": "Dismiss"
-  },
-  "evidenceBoard": {
-    "tray": "Evidence",
-    "unpin": "Remove from board",
-    "linkHint": "Click a card, then another, to string them together."
   },
   "searchOracle": {
     "brand": "Search",
@@ -1242,24 +1204,6 @@
     "stat": "{{count}} results for \"{{query}}\"",
     "empty": "No results for \"{{query}}\"",
     "noResults": "Your search did not match any documents."
-  },
-  "lesson": {
-    "close": "Close lesson",
-    "progress": "Step {{current}} of {{total}}",
-    "done": "Lesson complete!",
-    "score": "Score: {{score}} / 100",
-    "watch": {
-      "pause": "⏸ Pause",
-      "resume": "▶ Resume"
-    },
-    "notepad": {
-      "title": "Lesson: Notepad basics",
-      "step1": "Open Notepad from the Start menu.",
-      "hint1a": "Click the Start button in the bottom-left corner.",
-      "hint1b": "Notepad is under All Programs → Accessories.",
-      "step2": "Type a short note, then save it to My Documents.",
-      "hint2": "Open the File menu and choose Save, then confirm the location."
-    }
   },
   "setup": {
     "welcomeTitle": "Welcome to the {{product}} Setup Wizard",

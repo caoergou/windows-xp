@@ -78,8 +78,7 @@ export default defineConfig({
             { text: 'Make the desktop yours', link: '/guide/content' },
             { text: 'Build a blog on the desktop', link: '/guide/blog' },
             { text: 'Events & imperative control', link: '/guide/events' },
-            { text: 'Scenario system', link: '/guide/scenarios' },
-            { text: 'Guided lessons', link: '/guide/lessons' },
+            { text: 'Interactive stories', link: '/guide/scenarios' },
           ],
         },
         {
@@ -144,7 +143,7 @@ export default defineConfig({
               text: '核心概念',
               items: [
                 { text: '事件与命令式控制', link: '/zh/guide/events' },
-                { text: '场景系统', link: '/zh/guide/scenarios' },
+                { text: '互动剧情', link: '/zh/guide/scenarios' },
                 { text: '嵌入宿主应用', link: '/zh/guide/embedding' },
               ],
             },
@@ -152,7 +151,6 @@ export default defineConfig({
               text: '更多参考',
               items: [
                 { text: '键盘快捷键', link: '/zh/guide/keyboard' },
-                { text: '引导式教程', link: '/zh/guide/lessons' },
                 { text: 'SSR / Next.js', link: '/zh/guide/ssr' },
                 { text: '子路径导入与基础组件', link: '/zh/guide/subpaths' },
                 { text: '样式定制', link: '/zh/guide/styling' },

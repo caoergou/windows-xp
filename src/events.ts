@@ -3,8 +3,7 @@
  *
  * Everything noteworthy that happens inside the simulated desktop is emitted
  * as a typed XPEvent. Hosts subscribe via the `onEvent` prop on <WindowsXP/>
- * (or the `useXPEvents` hook inside the tree); the scenario system (#84) reads
- * the same stream as its trigger vocabulary.
+ * (or the `useXPEvents` hook inside the tree).
  *
  * This union is the SINGLE SOURCE OF TRUTH. The naming grammar, the canonical
  * domain list, payload-field conventions, and the additive-evolution policy are
@@ -43,7 +42,7 @@ export type XPEventBody =
   | { type: 'file:open'; path: string[]; name: string; nodeType: string; app?: string }
   /** A file or folder was created. */
   | { type: 'file:create'; path: string[]; name: string; nodeType: 'file' | 'folder' }
-  /** A file's properties were edited; `content` is present when its text changed (the "player typed the passphrase" puzzle beat). */
+  /** A file's properties were edited; `content` is present when its text changed (so a host can react to what was typed). */
   | { type: 'file:update'; path: string[]; name: string; content?: string }
   /** A file was deleted (moved to the Recycle Bin). */
   | { type: 'file:delete'; path: string[]; name: string }
@@ -55,9 +54,9 @@ export type XPEventBody =
   | { type: 'file:copy'; from: string[]; to: string[]; name: string }
   /** A file was restored from the Recycle Bin. */
   | { type: 'file:restore'; name: string }
-  /** A locked node was unlocked (correct password, or a host/scenario force-unlock). */
+  /** A locked node was unlocked (correct password, or a host force-unlock). */
   | { type: 'file:unlock'; name: string }
-  /** A file's Properties dialog was opened — metadata (size, dates) inspected; a clue channel for scenarios (M1). */
+  /** A file's Properties dialog was opened — metadata (size, dates) inspected. */
   | { type: 'file:properties'; path: string[]; name: string }
   /** A folder was deleted (files emit `file:delete`; folders emit this). */
   | { type: 'folder:delete'; path: string[]; name: string }
@@ -92,9 +91,6 @@ export type XPEventBody =
   | { type: 'session:blackout'; mode: 'shutdown' | 'restart' | 'logout' }
   /** The power transition completed and is ready for host navigation or reload. */
   | { type: 'session:shutdown-complete'; mode: 'shutdown' | 'restart' | 'logout' }
-  // ── flag: scenario flag lifecycle (#207) ────────────────────────────────────
-  /** A scenario flag's value changed (set/inc). Lets a trigger fire on progress itself, not only on a UI event. Emitted by the scenario runtime, not the core engine. */
-  | { type: 'flag:change'; flag: string; value: string | number | boolean | null }
   // ── cmd: command prompt ─────────────────────────────────────────────────────
   /** A command was executed in the Command Prompt. */
   | { type: 'cmd:exec'; command: string }
@@ -143,7 +139,7 @@ export type XPEventBody =
   | { type: 'qq:online'; buddyId: string; nickname: string }
   /** A QQ message was sent or received; `direction` is 'incoming' (from the buddy) or 'outgoing' (from the player). */
   | { type: 'qq:message'; buddyId: string; direction: 'incoming' | 'outgoing'; text: string }
-  /** The player sent a reply to a buddy (the puzzle-relevant "player answered" beat). */
+  /** The player sent a reply to a buddy (free text typed by the player). */
   | { type: 'qq:reply'; buddyId: string; text: string }
   /** A buddy went offline. */
   | { type: 'qq:offline'; buddyId: string }
@@ -190,49 +186,9 @@ export type XPEventBody =
   | { type: 'media:track-change'; playlistId: string; trackId: string; index: number }
   /** A playlist reached its deterministic end without repeating. */
   | { type: 'media:playlist-ended'; playlistId: string }
-  // ── search: in-world search oracle (#134, scenario-layer) ────────────────────
-  /** A query was run against an in-world search engine (a fake Baidu/AltaVista); hit is whether authored results matched. Emitted by the scenario runtime/app, not the core engine. */
+  // ── search: in-world search engine (#134) ───────────────────────────────────
+  /** A query was run against an in-world search engine (a fake Baidu/AltaVista); hit is whether authored results matched. Emitted by the search page inside Internet Explorer. */
   | { type: 'search:query'; query: string; hit: boolean; resultIds?: string[] }
-  // ── evidence: clue collection & pinboard (#134, scenario-layer) ──────────────
-  /** A term/clue entered the player's word bank (clicked a highlighted term, or granted by the scenario). */
-  | { type: 'evidence:collect'; termId: string; source?: string }
-  /** An item was pinned to the evidence board. */
-  | { type: 'evidence:pin'; itemId: string }
-  /** Two pinned items were linked on the evidence board. */
-  | { type: 'evidence:link'; sourceId: string; targetId: string }
-  /** An item was removed from the evidence board. */
-  | { type: 'evidence:unpin'; itemId: string }
-  // ── deduction: constrained answer submission (#134, scenario-layer) ──────────
-  /** The player submitted a deduction form (Mad-Libs slots / Obra-Dinn triples); `slots` maps slot id → chosen value. */
-  | { type: 'deduction:submit'; formId: string; slots?: Record<string, string> }
-  /** A submitted deduction verified as correct; `groups` names the slot-groups that matched (supports verify-in-batches). */
-  | { type: 'deduction:verified'; formId: string; groups?: string[] }
-  /** A submitted deduction was rejected; `groups` names the slot-groups that failed. */
-  | { type: 'deduction:failed'; formId: string; groups?: string[] }
-  /** A structured evidence report was submitted with confidence and evidence citations. */
-  | {
-      type: 'deduction:report-submit';
-      reportId: string;
-      submission: import('./apps/EvidenceReport/logic').ReportSubmission;
-    }
-  /** One report claim was judged without exposing slot-by-slot solution details. */
-  | {
-      type: 'deduction:claim-result';
-      reportId: string;
-      claimId: string;
-      result: import('./apps/EvidenceReport/logic').ClaimResult;
-    }
-  // ── lesson: guided-tutorial lifecycle (#141) ─────────────────────────────────
-  /** A guided lesson started. */
-  | { type: 'lesson:start'; lessonId: string }
-  /** A lesson step was completed (the learner performed the expected action). */
-  | { type: 'lesson:step-complete'; lessonId: string; stepId: string }
-  /** A hint was shown for the current step (hint-ladder escalation). */
-  | { type: 'lesson:hint-shown'; lessonId: string; stepId: string; hintId?: string }
-  /** The learner took a wrong action on a step. */
-  | { type: 'lesson:step-failed'; lessonId: string; stepId: string }
-  /** A lesson finished; `score` is the assessed result when the lesson grades. */
-  | { type: 'lesson:complete'; lessonId: string; score?: number }
   // ── install: software-install lifecycle (#142) ───────────────────────────────
   /** A software install/setup flow started. */
   | { type: 'install:start'; appId: string }
@@ -241,7 +197,7 @@ export type XPEventBody =
   /** A software install was cancelled before completing. */
   | { type: 'install:cancelled'; appId: string }
   // ── ui: semantic in-app control changes (#142) ───────────────────────────────
-  /** A semantic app control changed (checkbox toggled, option selected); `control` names it and `value` is the new value. Emitted by data-driven apps (defineApp), gated by `settingEquals`. */
+  /** A semantic app control changed (checkbox toggled, option selected); `control` names it and `value` is the new value. Emitted by data-driven apps (defineApp). */
   | { type: 'ui:action'; appId: string; control: string; value?: string | number | boolean }
   // ── agent: scoped-handle audit trail (#150) ──────────────────────────────────
   /** A scoped-handle method was invoked successfully; `cap` names the capability, `method` the handle method, `args` a sanitized summary. */
@@ -260,15 +216,8 @@ export type XPEventBody =
   /** The visitor followed a link out of the fiction to an external URL — the conversion signal campaigns measure. `newTab` is whether it opened in a new tab; `source` is the originating window id or file path, when known. */
   | { type: 'link:external'; url: string; newTab: boolean; source?: string };
 
-/**
- * The engine's event type. {@link XPEventBody} is the payload union; the optional
- * `rehearsal` marker (#207) is stamped by the seek/rehearsal engine on events it
- * replays into the journal. The `onEvent` host bridge drops rehearsal events, so
- * fast-forwarding to a beat never fires external side effects or pollutes host
- * analytics — while the engine's own `happened`/`count` predicates still see
- * them (gating stays correct). Real gameplay never sets it.
- */
-export type XPEvent = XPEventBody & { rehearsal?: boolean };
+/** The engine's event type. */
+export type XPEvent = XPEventBody;
 
 export type XPEventType = XPEvent['type'];
 export type XPEventListener = (event: XPEvent) => void;

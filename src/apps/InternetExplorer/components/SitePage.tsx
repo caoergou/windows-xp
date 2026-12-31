@@ -5,7 +5,7 @@
  * `html` {@link ContentRef} (inline / url / asset) through the content resolver,
  * then shows it in the same sandboxed, link-forwarding iframe the shell uses for
  * authored `html` pages. An authorized site always wins over the search corpus
- * and the Wayback fallback, so this is how a scenario ships a fake webpage.
+ * and the Wayback fallback, so this is how a content pack ships a fake webpage.
  *
  * While the ref resolves we show a minimal "opening" state; if it fails to
  * resolve (dead url / missing asset) we render an error page so a broken pack

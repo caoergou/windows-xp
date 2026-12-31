@@ -1,5 +1,9 @@
 # USE-CASES.md — Scenario-Driven Requirements Derivation
 
+> **Historical note:** version 0.5 removed the scenario and lesson systems. The
+> parts below that build on them, and the design documents they cite, are kept as
+> background only.
+
 > Companion to `PROJECT-ANALYSIS-2026-07.md` (state audit) and `PUZZLE-DESIGN.md`
 > (game-mechanics derivation). Method here: for each **real usage scenario** of
 > this package, look at how people actually build such things today (reference

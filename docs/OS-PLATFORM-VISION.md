@@ -1,5 +1,9 @@
 # OS-PLATFORM-VISION.md — From XP Simulator to OS-Simulation Platform
 
+> **Historical note:** version 0.5 removed the scenario and lesson systems. The
+> parts below that build on them, and the design documents they cite, are kept as
+> background only.
+
 > Strategic design document. Question posed by the maintainer: what if this
 > project is not an XP simulator but an **operating-system simulator** — able to
 > host Win7, macOS-like systems, and ultimately **user-defined, custom OS

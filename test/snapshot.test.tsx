@@ -28,7 +28,7 @@ describe('XPSnapshot save/load (#117)', () => {
     localStorage.clear();
   });
 
-  it('getSnapshot captures created files with content + version/flags', async () => {
+  it('getSnapshot captures created files with content + version', async () => {
     const { ref } = await mount('snapget_');
 
     act(() => {
@@ -41,7 +41,6 @@ describe('XPSnapshot save/load (#117)', () => {
 
     const snap = ref.current!.getSnapshot();
     expect(snap.version).toBe(XP_SNAPSHOT_VERSION);
-    expect(snap.flags).toEqual({});
 
     const root = snap.fs.root;
     const node = isContainerNode(root) ? root.children?.['save.txt'] : undefined;
@@ -59,7 +58,6 @@ describe('XPSnapshot save/load (#117)', () => {
       openWindows: [],
       wallpaper: null,
       language: null,
-      flags: {},
     };
 
     await expect(

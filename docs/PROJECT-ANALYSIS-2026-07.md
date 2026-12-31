@@ -1,5 +1,9 @@
 # Project Analysis & Supplementary Issue Plan — July 2026
 
+> **Historical note:** version 0.5 removed the scenario and lesson systems. The
+> parts below that build on them, and the design documents they cite, are kept as
+> background only.
+
 > A deep-dive audit of the project against the roadmap (#86): what has actually
 > landed, which serious problems remain across functional design, architecture,
 > packaging/exports, gameplay, customizability, API ergonomics and overall

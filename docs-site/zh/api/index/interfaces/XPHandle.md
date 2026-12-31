@@ -9,7 +9,7 @@ title: "接口：XPHandle"
 定义于：src/components/XPBridge.tsx:124
 
 通过 &lt;WindowsXP/&gt; 的 `ref` 暴露的命令式句柄（#76，在 #115 中扩展）：
-让宿主以编程方式驱动桌面（演示、测试、场景脚本）。保留五个原始顶层方法以向后兼容；
+让宿主以编程方式驱动桌面（演示、测试、脚本）。保留五个原始顶层方法以向后兼容；
 新能力按领域分组。
 
 ## 属性
@@ -70,7 +70,7 @@ title: "接口：XPHandle"
 
 定义于：src/components/XPBridge.tsx:161
 
-将事件注入到 `onEvent` 和场景 triggers 读取的同一总线。
+将事件注入到 `onEvent` 读取的同一总线。
 
 #### 参数
 
@@ -265,16 +265,6 @@ QQ Messenger 驱动（#119）。
 
 ---
 
-### scenario
-
-> **scenario**: [`XPScenarioApi`](/zh/api/index/interfaces/XPScenarioApi.md)
-
-定义于：src/components/XPBridge.tsx:179
-
-对场景 walkthrough 的排练/确定性寻址（#207）。
-
----
-
 ### schedule
 
 > **schedule**: (`options`) =&gt; `string`
@@ -349,46 +339,6 @@ QQ Messenger 驱动（#119）。
 `string`
 
 ##### 返回值
-
-`void`
-
----
-
-### startLesson
-
-> **startLesson**: (`lessonId`, `mode?`) =&gt; `boolean`
-
-定义于：src/components/XPBridge.tsx:175
-
-按 id 启动一个引导课程（#141），模式可为 `try`（默认）、`do` 或 `watch`。
-如果未通过 `lessons` prop 注册该课程，则返回 false。触发 `lesson:*` 事件；
-进度在每个实例中持久化。
-
-#### 参数
-
-##### lessonId
-
-`string`
-
-##### mode?
-
-[`LessonMode`](/zh/api/index/type-aliases/LessonMode.md)
-
-#### 返回值
-
-`boolean`
-
----
-
-### stopLesson
-
-> **stopLesson**: () =&gt; `void`
-
-定义于：src/components/XPBridge.tsx:177
-
-停止正在运行的课程并清除其保存的进度（#141）。
-
-#### 返回值
 
 `void`
 

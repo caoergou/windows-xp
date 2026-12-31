@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import styled from 'styled-components';
 import XPIcon from '../components/XPIcon';
 import { useTranslation } from 'react-i18next';
-import { useLesson } from '../context/LessonContext';
 import { resolveOSTheme } from '../themes/useOSTheme';
 
 const Container = styled.div`
@@ -78,30 +77,6 @@ const TopicContent = styled.div`
   color: ${({ theme }) => resolveOSTheme(theme).tokens.GREY_66};
 `;
 
-const LessonRow = styled.button`
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  text-align: left;
-  padding: 10px 12px;
-  margin-bottom: 8px;
-  background: ${({ theme }) => resolveOSTheme(theme).tokens.SURFACE};
-  border: 1px solid ${({ theme }) => resolveOSTheme(theme).tokens.BUTTON_BORDER};
-  border-radius: 3px;
-  font-family: inherit;
-  font-size: 12px;
-  cursor: pointer;
-  &:hover {
-    background: ${({ theme }) => resolveOSTheme(theme).tokens.MENU_HIGHLIGHT};
-    color: white;
-  }
-`;
-
-const LessonRowText = styled.span`
-  flex: 1 1 auto;
-`;
-
 interface Topic {
   id: string;
   icon: string;
@@ -114,7 +89,6 @@ interface TopicContent {
 
 const HelpAndSupport = () => {
   const { t } = useTranslation();
-  const { catalog, start } = useLesson();
   const [selectedTopic, setSelectedTopic] = useState<string>('welcome');
 
   const topics: Topic[] = [
@@ -125,8 +99,6 @@ const HelpAndSupport = () => {
     { id: 'internet', icon: 'ie' },
     { id: 'applications', icon: 'programs' },
     { id: 'settings', icon: 'settings' },
-    // The diegetic lesson catalog — only when the host registered lessons (#141).
-    ...(catalog.length ? [{ id: 'lessons', icon: 'help' }] : []),
   ];
 
   const topicContent: Record<string, TopicContent> = {
@@ -180,36 +152,14 @@ const HelpAndSupport = () => {
           ))}
         </Sidebar>
         <MainContent>
-          {selectedTopic === 'lessons' ? (
-            <>
-              <TopicTitle>{t('helpAndSupport.lessons.title')}</TopicTitle>
-              <TopicContent>
-                <p style={{ margin: '0 0 12px 0' }}>{t('helpAndSupport.lessons.intro')}</p>
-                {catalog.map(lesson => (
-                  <LessonRow
-                    key={lesson.id}
-                    data-testid={`lesson-launch-${lesson.id}`}
-                    onClick={() => start(lesson.id, 'try')}
-                  >
-                    <XPIcon name="help" size={16} />
-                    <LessonRowText>{t(lesson.title)}</LessonRowText>
-                    <span aria-hidden>▶</span>
-                  </LessonRow>
-                ))}
-              </TopicContent>
-            </>
-          ) : (
-            <>
-              <TopicTitle>{topicContent[selectedTopic].title}</TopicTitle>
-              <TopicContent>
-                {topicContent[selectedTopic].content.split('\n').map((paragraph, index) => (
-                  <p key={index} style={{ margin: '0 0 10px 0' }}>
-                    {paragraph}
-                  </p>
-                ))}
-              </TopicContent>
-            </>
-          )}
+          <TopicTitle>{topicContent[selectedTopic].title}</TopicTitle>
+          <TopicContent>
+            {topicContent[selectedTopic].content.split('\n').map((paragraph, index) => (
+              <p key={index} style={{ margin: '0 0 10px 0' }}>
+                {paragraph}
+              </p>
+            ))}
+          </TopicContent>
         </MainContent>
       </Content>
     </Container>

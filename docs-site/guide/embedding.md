@@ -107,7 +107,7 @@ const campaignFiles = {
   props — set either pair; the `login` group wins on the login screen.
 - `boot.startupSound` plays instead of the XP chime and honors the volume/mute
   plumbing; `boot.progressColor` swaps the XP loading GIF for a branded bar.
-- Shutdown and BSOD text stay XP (BSOD copy is a scenario action, not branding).
+- Shutdown and BSOD text stay XP (they are not part of branding).
 
 Combine with `fileSystemMode="replace"`, `persistence="none"` (above), and
 deep links and you have boot → login → desktop with zero Microsoft

@@ -51,8 +51,7 @@ export interface BaseFileNode {
   hint?: string;
   /**
    * XP "Hidden" attribute (#219). Filtered out of Explorer unless the user turns
-   * on "show hidden files"; shown ghosted (dimmed) when revealed. Lets a scenario
-   * hide a clue the player must go looking for.
+   * on "show hidden files"; shown ghosted (dimmed) when revealed.
    */
   hidden?: boolean;
   /**
@@ -104,7 +103,7 @@ export interface FileContentNode extends BaseFileNode {
    * A reference to the file's body (#241) — a host asset URL or a content-pack
    * asset key — for content too large to inline (a fake webpage, a long letter,
    * media). Mutually exclusive with `content`: `content` is the inline fast
-   * path, `contentRef` moves the body out of the scenario JSON. Resolved lazily
+   * path, `contentRef` moves the body out of the filesystem data. Resolved lazily
    * via the content resolver (`src/content/resolver.ts`); prefer `content` for
    * short bodies. See {@link ContentRef}.
    */

@@ -6,10 +6,9 @@
  *   ref.openApp('InternetExplorer', { url: 'http://www.baidu.com', searchCorpus: demoSearchCorpus })
  *
  * Each result carries the 'html' landing page IE renders when it's clicked, so
- * the player can actually read into a clue. A scenario then gates on
- * 'searched('水晶女孩')' or 'found('bbs-thread')'.
+ * the player can read it.
  */
-import type { SearchResultPage } from '../../apps/InternetExplorer/types';
+import type { SearchResultPage } from '../apps/InternetExplorer/types';
 
 const page = (heading: string, body: string): string =>
   `<html><head><meta charset="utf-8" /><style>` +

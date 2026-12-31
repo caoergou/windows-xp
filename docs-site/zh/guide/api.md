@@ -16,7 +16,6 @@ description: "Windows XP 桌面 React 组件的中文 API 速查手册，汇总�
 - [`XPFsApi`](/zh/api/index/interfaces/XPFsApi) / [`XPWindowsApi`](/zh/api/index/interfaces/XPWindowsApi) / [`XPSessionApi`](/zh/api/index/interfaces/XPSessionApi) / [`XPAppearanceApi`](/zh/api/index/interfaces/XPAppearanceApi) — 分组 API。
 - [`defineApp()`](/zh/api/registry/functions/defineApp) / [`DefineAppConfig`](/zh/api/registry/interfaces/DefineAppConfig) — 注册自定义应用。
 - [`defineCulture()`](/zh/api/index/functions/defineCulture) / [`CulturePackage`](/zh/api/index/interfaces/CulturePackage) — 文化包。
-- [`defineScenario()`](/zh/api/index/functions/defineScenario) / [`Scenario`](/zh/api/index/interfaces/Scenario) — 场景/解谜脚本。
 - [`buildContentFs()`](/zh/api/index/functions/buildContentFs) / [`postFromMarkdown()`](/zh/api/index/functions/postFromMarkdown) — Markdown 博客。
 - [Hooks 索引](/zh/api/hooks/) / [`useApp()`](/zh/api/hooks/functions/useApp) — 常用 Hooks。
 
@@ -33,9 +32,7 @@ import '@caoergou/windows-xp/style.css';
 | ------------------------------------------------- | ---------------------------------- |
 | `defineApp(config)`                               | 把 React 组件注册成桌面应用。      |
 | `defineCulture(config)`                           | 创建文化包。                       |
-| `defineLesson(config)`                            | 创建引导式教程。                   |
 | `buildContentFs(posts)` / `postFromMarkdown(...)` | 把 Markdown 博客转成桌面文件系统。 |
-| `defineScenario(...)` / `ScenarioBuilder`         | 创建数据驱动的剧情/解谜脚本。      |
 
 以下子路径入口用于按需引入内部模块：
 
@@ -97,9 +94,6 @@ import '@caoergou/windows-xp/style.css';
 
 | Prop             | 类型                             | 说明                                                                                                                                                 |
 | ---------------- | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `scenario`       | `Scenario`                       | 用 JSON 描述的事件驱动剧情/解谜流程，例如“打开 QQ 后触发下一步”。详见[场景系统](/zh/guide/scenarios)。                                               |
-| `lessons`        | `Lesson[]`                       | 注册引导式教程。详见[引导式教程](/zh/guide/lessons)。                                                                                                |
-| `devtools`       | `boolean`                        | 是否挂载场景/事件开发调试面板。生产环境请关闭。                                                                                                      |
 | `markdown`       | `MarkdownOptions`                | Markdown 查看器行为配置。常用字段：`linkTarget: 'ie' \| 'external'`、`components`、`remarkPlugins`。                                                 |
 | `boot` / `login` | `BootBranding` / `LoginBranding` | 开机动画/登录界面品牌定制。`boot` 字段如 `{ logo, text, progressColor, startupSound }`；`login` 字段如 `{ background, title, userTile, userName }`。 |
 
@@ -136,7 +130,6 @@ function Host() {
 | `emit(event)`                                             | 向事件总线注入一个事件，例如 `emit({ type: 'app:launch', payload: { appId: 'notepad' } })`。                                  |
 | `notify(options)`                                         | 弹出托盘气泡通知，例如 `notify({ title: '提示', message: '内容' })`。                                                         |
 | `schedule(options)` / `cancelSchedule(id)`                | 延迟或定时触发事件，例如 `schedule({ delayMs: 5000, event: { type: 'time:fire' } })`。                                        |
-| `startLesson(id, mode?)` / `stopLesson()`                 | 开始 / 停止引导式教程。`mode` 可选 `'watch'`、`'try'`、`'do'`。                                                               |
 
 ### 分组 API
 
@@ -146,7 +139,6 @@ function Host() {
 | `ref.current.fs`               | 文件系统操作：[`XPFsApi`](/zh/api/index/interfaces/XPFsApi)（读/写/创建/删除文件）。                         |
 | `ref.current.session`          | 会话控制：[`XPSessionApi`](/zh/api/index/interfaces/XPSessionApi)（登录/注销/关机/重启）。                   |
 | `ref.current.appearance`       | 外观控制：[`XPAppearanceApi`](/zh/api/index/interfaces/XPAppearanceApi)（切换壁纸/语言）。                   |
-| `ref.current.scenario`         | 场景排练：[`XPScenarioApi`](/zh/api/index/interfaces/XPScenarioApi)（跳转到指定节拍、前进/后退）。           |
 | `ref.current.sound.play(name)` | 播放命名系统音效，例如 `sound.play('startup')`。                                                             |
 | `ref.current.qq`               | QQ 相关驱动接口，例如 `qq.open('crystal')`、`qq.sendMessage('crystal', 'hi')`、`qq.bringOnline('crystal')`。 |
 

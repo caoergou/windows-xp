@@ -15,14 +15,13 @@ working; each entry below maps to a page on the docs site.
 
 - [Make the desktop yours](https://windows-xp.itseric.dev/docs/guide/content) — custom file system, wallpapers, culture packages, custom apps, blog-on-the-desktop.
 - [Events & imperative control](https://windows-xp.itseric.dev/docs/guide/events) — the typed `onEvent` catalog and the `XPHandle` ref API.
-- [Scenario system](https://windows-xp.itseric.dev/docs/guide/scenarios) — flags, triggers, dynamic sticky notes.
-- [Guided lessons](https://windows-xp.itseric.dev/docs/guide/lessons) — lessons-as-data with Watch/Try/Do.
+- [Interactive stories](https://windows-xp.itseric.dev/docs/guide/scenarios) — react to events from code; migration from 0.4.
 
 ## Embedding
 
 - [Embedding in a host app](https://windows-xp.itseric.dev/docs/guide/embedding) — `mode="embedded"`, storage isolation, persistence, campaign skinning.
 - [SSR / Next.js](https://windows-xp.itseric.dev/docs/guide/ssr) — the `ssr: false` dynamic import; verified consumption.
-- [Subpath imports & standalone primitives](https://windows-xp.itseric.dev/docs/guide/subpaths) — `@caoergou/windows-xp/components|apps|hooks|theme|registry|os|content-pack-loader`.
+- [Subpath imports & standalone primitives](https://windows-xp.itseric.dev/docs/guide/subpaths) — `@caoergou/windows-xp/components|apps|hooks|theme|registry|os`.
 
 ## Select or author an OS package
 

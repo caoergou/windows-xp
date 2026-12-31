@@ -59,7 +59,7 @@ const InternetExplorer: React.FC<InternetExplorerProps> = ({
 
   // The in-world search engine (baidu.com) is a first-class IE page, not a
   // separate window (#219 / #134). Compose it onto the active plugin so a
-  // search is an ordinary navigation; the scenario `searchCorpus` (if any)
+  // search is an ordinary navigation; the host's `searchCorpus` (if any)
   // rides in via closure — no corpus just means every query misses.
   const effectivePlugin = useCallback(
     (

@@ -40,7 +40,7 @@
 
 ## 六、内容与彩蛋政策
 
-- 文件内容进 `filesystem.json`，回收站叙事进 `src/data/recycle_bin/*.json`；剧情类内容未来统一走 scenario 系统（#84）
+- 文件内容进 `filesystem.json`，回收站叙事进 `src/data/recycle_bin/*.json`
 - 彩蛋四原则：
   1. **可发现**：每个彩蛋至少一条游戏内线索路径（cmd help 暗示、文件内容提示），不做纯靠攻略的死彩蛋
   2. **无害**：不打断正常使用；BSOD 类"惊吓"彩蛋必须可通过 `disableGlobalShortcuts` 等开关禁用

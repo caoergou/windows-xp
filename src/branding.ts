@@ -1,7 +1,7 @@
 /**
  * Boot & login branding (#139) — opt-in content-level skinning of the first
  * five seconds. These are plain serializable values (image URLs, strings,
- * CSS colors), so they compose with snapshots and scenario packs. Defaults
+ * CSS colors), so they compose with snapshots. Defaults
  * remain pixel-faithful Windows XP; setting any field on a screen suppresses
  * the remaining Microsoft trademarks on that screen (no half-branded
  * frankenscreens). This is skinning, not the theme engine (#135).

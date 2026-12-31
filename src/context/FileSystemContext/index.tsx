@@ -112,7 +112,7 @@ interface FileSystemContextType {
   clipboard: ClipboardItem | null;
   getFile: (path: string[]) => FileNode | null;
   checkAccess: (node: FileNode, passwordInput: string) => boolean;
-  /** Persistently clear a node's `locked` flag (host/scenario-driven unlock). */
+  /** Persistently clear a node's `locked` flag (host-driven unlock). */
   unlockNode: (path: string[]) => void;
   updateFile: (path: string[], updates: Partial<FileNode>) => void;
   createFile: (
@@ -178,12 +178,6 @@ interface FileSystemContextType {
     tree: { root: FileNode },
     recycleBin: Record<string, RecycleBinItem>
   ) => Promise<void>;
-  /**
-   * Replace the live tree in memory (state + persist) WITHOUT a reload (#207).
-   * Unlike {@link loadFsSnapshot}, this re-renders synchronously — the rehearsal
-   * engine uses it to restore the baseline filesystem when seeking backward.
-   */
-  applyFsSnapshotInMemory: (tree: { root: FileNode }) => void;
   uploadTextFile: (parentPath: string[], fileName: string, content: string) => void;
   downloadTextFile: (path: string[], fileName: string) => void;
 }
@@ -535,7 +529,7 @@ export const FileSystemProvider: React.FC<{
   );
 
   // Persistently clear `locked` on a node and announce it (#115). Unlike
-  // checkAccess this is a host/scenario-driven force-unlock (no password),
+  // checkAccess this is a host-driven force-unlock (no password),
   // and it mutates the tree so the unlock survives reload.
   const unlockNode = useCallback(
     (path: string[]) => {
@@ -572,7 +566,7 @@ export const FileSystemProvider: React.FC<{
       const didPaste = fileOperations.pasteFile(destinationPath, clipboard, fs);
       if (didPaste && clipboard) {
         // Paste is a move (cut) or a copy (copy) — surface it as such (#116) so
-        // scenarios can react to the relocation, not just the clipboard action.
+        // hosts can react to the relocation, not just the clipboard action.
         const names = clipboard.fileNames?.length ? clipboard.fileNames : [clipboard.fileName];
         const eventType = clipboard.type === 'cut' ? 'file:move' : 'file:copy';
         names.forEach(name => {
@@ -685,17 +679,6 @@ export const FileSystemProvider: React.FC<{
     [storage]
   );
 
-  // In-memory tree replacement for rehearsal/seek (#207): re-render now, persist,
-  // no reload. A deep clone keeps the caller's baseline immutable across seeks.
-  const applyFsSnapshotInMemory = useCallback(
-    (tree: { root: FileNode }) => {
-      const cloned = JSON.parse(JSON.stringify(tree)) as { root: FileNode };
-      setFs(cloned);
-      doPersistFs(cloned);
-    },
-    [doPersistFs]
-  );
-
   const uploadTextFile = useCallback(
     (parentPath: string[], fileName: string, content: string) => {
       fileOperations.createFile(parentPath, fileName, 'file', { content, app: 'Notepad' });
@@ -747,7 +730,6 @@ export const FileSystemProvider: React.FC<{
     getFsSnapshot,
     getRecycleBinItems,
     loadFsSnapshot,
-    applyFsSnapshotInMemory,
     uploadTextFile,
     downloadTextFile,
   };

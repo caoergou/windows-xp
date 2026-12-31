@@ -52,14 +52,14 @@ conventions live in [`docs/EVENTS.md`](https://github.com/caoergou/windows-xp/bl
 | `contextmenu:open` | `target?`, `path?` | A right-click context menu was opened; `target` classifies what was clicked ('desktop' / 'file' / 'app' …) and `path` locates the node when one was the target. |
 | `file:open` | `path`, `name`, `nodeType`, `app?` | A file or folder was opened (double-clicked / launched). |
 | `file:create` | `path`, `name`, `nodeType` | A file or folder was created. |
-| `file:update` | `path`, `name`, `content?` | A file's properties were edited; `content` is present when its text changed (the "player typed the passphrase" puzzle beat). |
+| `file:update` | `path`, `name`, `content?` | A file's properties were edited; `content` is present when its text changed (so a host can react to what was typed). |
 | `file:delete` | `path`, `name` | A file was deleted (moved to the Recycle Bin). |
 | `file:rename` | `path`, `oldName`, `newName` | A file or folder was renamed. |
 | `file:move` | `from`, `to`, `name` | A file was moved (cut+paste or drag) from `from` to `to`. |
 | `file:copy` | `from`, `to`, `name` | A file was copied from `from` to `to`. |
 | `file:restore` | `name` | A file was restored from the Recycle Bin. |
-| `file:unlock` | `name` | A locked node was unlocked (correct password, or a host/scenario force-unlock). |
-| `file:properties` | `path`, `name` | A file's Properties dialog was opened — metadata (size, dates) inspected; a clue channel for scenarios (M1). |
+| `file:unlock` | `name` | A locked node was unlocked (correct password, or a host force-unlock). |
+| `file:properties` | `path`, `name` | A file's Properties dialog was opened — metadata (size, dates) inspected. |
 | `folder:delete` | `path`, `name` | A folder was deleted (files emit `file:delete`; folders emit this). |
 | `recyclebin:empty` | — | The Recycle Bin was emptied. |
 | `print:queue-open` | `printerId` | A printer queue was opened. |
@@ -75,7 +75,6 @@ conventions live in [`docs/EVENTS.md`](https://github.com/caoergou/windows-xp/bl
 | `session:shutdown-request` | `mode` | A power transition was requested, before persistence and presentation begin. |
 | `session:blackout` | `mode` | The configured power transition entered its blackout sequence. |
 | `session:shutdown-complete` | `mode` | The power transition completed and is ready for host navigation or reload. |
-| `flag:change` | `flag`, `value` | A scenario flag's value changed (set/inc). Lets a trigger fire on progress itself, not only on a UI event. Emitted by the scenario runtime, not the core engine. |
 | `cmd:exec` | `command` | A command was executed in the Command Prompt. |
 | `chat:request` | `buddyId` | A chat reply was requested from the host's ChatProvider. |
 | `chat:reply` | `buddyId`, `text` | A chat reply was received from the provider and rendered. |
@@ -96,7 +95,7 @@ conventions live in [`docs/EVENTS.md`](https://github.com/caoergou/windows-xp/bl
 | `qq:open` | `buddyId?` | The QQ client opened, or a specific buddy chat was opened (`buddyId`). |
 | `qq:online` | `buddyId`, `nickname` | A buddy came online. |
 | `qq:message` | `buddyId`, `direction`, `text` | A QQ message was sent or received; `direction` is 'incoming' (from the buddy) or 'outgoing' (from the player). |
-| `qq:reply` | `buddyId`, `text` | The player sent a reply to a buddy (the puzzle-relevant "player answered" beat). |
+| `qq:reply` | `buddyId`, `text` | The player sent a reply to a buddy (free text typed by the player). |
 | `qq:offline` | `buddyId` | A buddy went offline. |
 | `qq:status` | `buddyId`, `status?`, `signature?` | A buddy's status or signature changed — a world reaction (e.g. a mood line the player is meant to notice). |
 | `qq:choice` | `buddyId`, `choiceId` | The player picked a scripted reply option (a branching choice, distinct from the free-text `qq:reply`). |
@@ -113,25 +112,11 @@ conventions live in [`docs/EVENTS.md`](https://github.com/caoergou/windows-xp/bl
 | `media:seek` | `path?`, `position`, `trackId?`, `playlistId?` | The playhead was moved; `position` is the new time in seconds. |
 | `media:track-change` | `playlistId`, `trackId`, `index` | The active track in a data-driven playlist changed. |
 | `media:playlist-ended` | `playlistId` | A playlist reached its deterministic end without repeating. |
-| `search:query` | `query`, `hit`, `resultIds?` | A query was run against an in-world search engine (a fake Baidu/AltaVista); hit is whether authored results matched. Emitted by the scenario runtime/app, not the core engine. |
-| `evidence:collect` | `termId`, `source?` | A term/clue entered the player's word bank (clicked a highlighted term, or granted by the scenario). |
-| `evidence:pin` | `itemId` | An item was pinned to the evidence board. |
-| `evidence:link` | `sourceId`, `targetId` | Two pinned items were linked on the evidence board. |
-| `evidence:unpin` | `itemId` | An item was removed from the evidence board. |
-| `deduction:submit` | `formId`, `slots?` | The player submitted a deduction form (Mad-Libs slots / Obra-Dinn triples); `slots` maps slot id → chosen value. |
-| `deduction:verified` | `formId`, `groups?` | A submitted deduction verified as correct; `groups` names the slot-groups that matched (supports verify-in-batches). |
-| `deduction:failed` | `formId`, `groups?` | A submitted deduction was rejected; `groups` names the slot-groups that failed. |
-| `deduction:report-submit` | `reportId`, `submission` | A structured evidence report was submitted with confidence and evidence citations. |
-| `deduction:claim-result` | `reportId`, `claimId`, `result` | One report claim was judged without exposing slot-by-slot solution details. |
-| `lesson:start` | `lessonId` | A guided lesson started. |
-| `lesson:step-complete` | `lessonId`, `stepId` | A lesson step was completed (the learner performed the expected action). |
-| `lesson:hint-shown` | `lessonId`, `stepId`, `hintId?` | A hint was shown for the current step (hint-ladder escalation). |
-| `lesson:step-failed` | `lessonId`, `stepId` | The learner took a wrong action on a step. |
-| `lesson:complete` | `lessonId`, `score?` | A lesson finished; `score` is the assessed result when the lesson grades. |
+| `search:query` | `query`, `hit`, `resultIds?` | A query was run against an in-world search engine (a fake Baidu/AltaVista); hit is whether authored results matched. Emitted by the search page inside Internet Explorer. |
 | `install:start` | `appId` | A software install/setup flow started. |
 | `install:complete` | `appId` | A software install completed. |
 | `install:cancelled` | `appId` | A software install was cancelled before completing. |
-| `ui:action` | `appId`, `control`, `value?` | A semantic app control changed (checkbox toggled, option selected); `control` names it and `value` is the new value. Emitted by data-driven apps (defineApp), gated by `settingEquals`. |
+| `ui:action` | `appId`, `control`, `value?` | A semantic app control changed (checkbox toggled, option selected); `control` names it and `value` is the new value. Emitted by data-driven apps (defineApp). |
 | `agent:call` | `cap`, `method`, `args?`, `latencyMs?` | A scoped-handle method was invoked successfully; `cap` names the capability, `method` the handle method, `args` a sanitized summary. |
 | `agent:denied` | `cap`, `method`, `args?` | A scoped-handle call was denied (capability not in the allowlist); `cap` names the missing capability. |
 | `agent:approved` | `cap`, `method`, `args?` | A scoped-handle call required and received approval from the human gate before executing. |
@@ -189,7 +174,6 @@ whole desktop. Common methods:
 - `openApp(appId, props?)`, `openFile(path)`, `closeWindow(id)`
 - `showAlert(title, message)`, `notify(options)`
 - `openExternal(url, { newTab })`, `getShareUrl(windowId)`
-- `startLesson(lessonId)`, `stopLesson()`
 - `getSnapshot()`, `loadSnapshot(snapshot)`, `reset()`
 - `emit(event)` — inject an event onto the same bus `onEvent` reads
 

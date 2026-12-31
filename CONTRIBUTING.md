@@ -40,11 +40,6 @@ In addition, `visual.yml` runs the micro-component screenshot diff on every PR,
 and `deploy.yml` builds and publishes to GitHub Pages on pushes to `main`. A PR
 that breaks any of these goes red before it can merge.
 
-Scenario and content changes also run `npm run scenario:ci`: the reference
-prologue must pass `lint` and headless `solve`, and the directory-form reference
-content pack must pass `pack --check`. This is the deterministic story/content
-gate provided by `@caoergou/xp-scenario-tools`.
-
 ### First-paint budget (#210)
 
 For the marketing / 404-egg scenarios (`docs/USE-CASES.md` S3) the first paint
@@ -82,43 +77,24 @@ chunk caches across visits). Keep bytes out of the first paint:
 Tagging a commit with the engine version (for example `v0.4.0`) triggers
 `.github/workflows/publish.yml`. Before tagging:
 
-1. Set the engine version in the root `package.json` and the scenario-tools
-   version in `tools/scenario-tools/package.json`; keep the tool's engine peer
-   range covering the engine version and `package-lock.json` aligned. An
-   engine-only patch release needs no scenario-tools bump.
+1. Set the version in `package.json` and `package-lock.json`.
 2. Move the accumulated changelog entries into a dated version section.
 3. Run `npm run release:preflight -- --tag=v<engine-version>`. The workflow
-   rejects mismatched tags, lockfile versions, peer ranges, or changelog entries.
+   rejects mismatched tags, lockfile versions, or changelog entries.
 
-The workflow runs the full quality and scenario gates, builds both workspaces,
-and packs `@caoergou/windows-xp` and `@caoergou/xp-scenario-tools` exactly once.
-Those tarballs are then installed in clean consumer projects:
+The workflow runs the full quality gates, builds the library, and packs it once.
+That tarball is installed in a clean Vite + React app, which checks rendering,
+package subpaths, CSS and i18n side effects, and types against React 18 and 19.
 
-- The engine smoke test builds and renders a Vite + React app, verifies package
-  subpaths, CSS and i18n side effects, and type-checks against React 18 and 19.
-- The scenario-tools smoke test installs both packages and runs `lint`, `solve`,
-  `graph`, and `pack --check` against a copied content pack.
-
-Only those tested artifacts are published. Each package is checked independently
-on npm first, so rerunning a partially successful release skips an existing
-version and resumes with the missing package. The tarballs are also retained as
-a workflow artifact for 30 days.
+Only the tested tarball is published. If the version already exists on npm, the
+publish step does nothing. The tarball is kept as a workflow artifact for 30 days.
 
 Authentication uses **npm OIDC trusted publishing** via the workflow's
 `id-token: write` permission — **no `NPM_TOKEN` or other secret is required**,
 and provenance is attached automatically. The workflow pins Node 22.22 and npm
 11.11 because trusted publishing requires Node 22.14+ and npm 11.5.1+.
-Trusted publishing is configured separately for every npm package. Link each
-package to the `caoergou/windows-xp` repository and the `publish.yml` workflow,
+Trusted publishing links the package to the `caoergou/windows-xp` repository and the `publish.yml` workflow,
 with no GitHub environment unless the workflow adds one.
-
-npm only permits trusted-publisher configuration after a package exists. When a
-new workspace package is introduced, bootstrap its first version in a separately
-reviewed, one-time workflow using a short-lived token. Immediately configure the
-package's trusted publisher, remove the bootstrap workflow and token, and use
-`publish.yml` for every later release. The bootstrap version cannot gain
-provenance retroactively; subsequent OIDC-published versions include it
-automatically.
 
 ## Design Principles
 
@@ -139,7 +115,7 @@ automatically.
 4. When changing UI interactions or styles, check and update the matching
    entry in `FIDELITY.md` (the XP fidelity baseline).
 5. **New user-visible interaction → register an event per the spec.** The event
-   catalog (`src/events.ts`) is public API for scenario authors. Follow the
+   catalog (`src/events.ts`) is public API. Follow the
    `domain:action` grammar and payload rules in
    [`docs/EVENTS.md`](docs/EVENTS.md), then run `npm run docs:events` to
    regenerate the USAGE reference table — CI fails if it drifts.

@@ -1,99 +1,70 @@
 ---
-title: Scenario system
-description: "Write JSON scenarios that make the Windows XP desktop react to the player: unlock folders, show notifications, and change files."
+title: Interactive stories
+description: "Build a story or puzzle on the Windows XP desktop with onEvent and the ref handle, and migrate from the 0.4 scenario prop."
 ---
 
-# Scenario system
+# Interactive stories
 
-A scenario is a JSON script that makes the desktop react to the player. For
-example, when the player opens a file, you can unlock a folder, show a
-notification, or write a new file — no React code required.
+The desktop reports what the user does through `onEvent`, and the `ref` handle
+lets your code respond. Together they are enough for a puzzle, a guided demo, or
+an interactive story.
 
-## Hello world trigger
+## React to an action
 
-```jsx
-import { WindowsXP } from '@caoergou/windows-xp';
-
-const scenario = {
-  id: 'hello',
-  triggers: [
-    {
-      id: 'open-readme',
-      on: 'file:open',
-      when: { event: { name: 'ReadMe.txt' } },
-      do: [{ notify: { title: 'ReadMe', body: 'You opened it!' } }],
-    },
-  ],
-};
-
-<WindowsXP scenario={scenario} autoLogin />;
-```
-
-A trigger has three parts:
-
-- `on` — the event to listen for (here, a file was opened).
-- `when` — optional condition (here, the file name must be `ReadMe.txt`).
-- `do` — the list of actions to run.
-
-## A fuller example
-
-Once you are comfortable with the basic shape, you can combine flags,
-conditions, and multiple actions to build a puzzle beat:
+This example unlocks a folder when the user opens a file:
 
 ```jsx
+import { useRef } from 'react';
 import { WindowsXP } from '@caoergou/windows-xp';
+import '@caoergou/windows-xp/style.css';
 
-const scenario = {
-  id: 'prologue-v1',
-  initialFlags: { readLog: false },
-  triggers: [
-    {
-      id: 'read-chat-log',
-      on: 'file:open',
-      when: { event: { name: '聊天记录.txt' } },
-      once: true,
-      do: [
-        { setFlag: 'readLog', value: true },
-        { unlock: ['我的电脑', '本地磁盘 (C:)', 'WINDOWS'] },
-        { qqOnline: 'crystal' },
-      ],
-    },
-  ],
+const files = {
+  'chat log.txt': { type: 'file', name: 'chat log.txt', app: 'Notepad', content: 'Look in Secrets.' },
+  Secrets: { type: 'folder', name: 'Secrets', locked: true, password: '0811', children: {} },
 };
 
-<WindowsXP scenario={scenario} autoLogin />;
+export default function App() {
+  const xp = useRef(null);
+
+  const handleEvent = event => {
+    if (event.type === 'file:open' && event.name === 'chat log.txt') {
+      xp.current.fs.unlockNode(['Secrets']);
+      xp.current.notify({ title: 'New clue', body: 'The Secrets folder is open.' });
+    }
+  };
+
+  return <WindowsXP ref={xp} autoLogin customFileSystem={files} onEvent={handleEvent} />;
+}
 ```
 
-Progress (flags, a bounded event journal, per-trigger fire counts, pending
-delayed `after` actions) persists per instance and resets when `scenario.id`
-changes; flags feed the snapshot `flags` slot. Full schema reference — every
-condition and action, `once`/`max` semantics, `happened`/`count` predicates,
-delayed actions, and a worked example — lives in
-[`docs/SCENARIOS.md`](https://github.com/caoergou/windows-xp/blob/main/docs/SCENARIOS.md).
+The [event catalog](/guide/events) lists everything you can listen for, and
+[Make the desktop yours](/guide/content) covers `locked`, `password`, and `broken`
+files.
 
-## Scenario DevTools
+## Keep track of progress
 
-`onEvent={console.log}` already shows you _what_ happened — so this panel doesn't
-duplicate an event stream. It surfaces the two things that live _inside_ the
-engine and never reach the console: **why a trigger didn't fire**, and the
-current flags. Set `devtools` to mount an XP-styled overlay:
+Progress is ordinary application state. Keep it in a React ref, your store, or
+your backend. The desktop saves its own files and windows, so save your progress
+next to it if the story should survive a refresh.
 
-```tsx
-<WindowsXP scenario={scenario} devtools autoLogin />
-```
+## Migrate from 0.4
 
-Two tabs:
+Version 0.5 removed the scenario and lesson systems. The table shows what to use
+instead:
 
-- **Triggers** — for the most recent event, each registered trigger's outcome:
-  `fired`, `no match` (event type didn't match `on`), or a skip reason. When a
-  trigger matched but its `when` was false, the condition tree is shown annotated
-  ✓/✗ so the **exact false predicate** is obvious (e.g. `✗ flag door_open
-(undefined) is truthy` — the runtime only ever computes a single boolean, so
-  this is otherwise invisible).
-- **Flags** — every current flag with its value and _who last changed it_ (which
-  event → which trigger).
+| 0.4 | 0.5 |
+| --- | --- |
+| `scenario` prop, `defineScenario()` | `onEvent` with your own conditions |
+| `unlock`, `addFile`, `writeFile`, `removeFile` actions | `ref.current.fs` methods |
+| `notify`, `alert`, `openApp`, `playSound` actions | `notify()`, `showAlert()`, `openApp()`, `sound.play()` |
+| `qqOnline`, `qqMessage` actions | `qq.bringOnline()`, `qq.sendMessage()` |
+| Delayed actions | `schedule()` and the `time:fire` event |
+| Flags | Your own state |
+| `lessons` prop, `startLesson()` | No replacement; build it on `onEvent` |
+| `devtools` prop | `onEvent={console.log}` |
+| `DeductionSheet`, `EvidenceBoard`, `EvidenceReport` apps | Your own app with [`defineApp()`](/guide/content) |
+| `content-pack-loader` entry and `.xpspack` files | Pass a plain object to `contentPacks` |
 
-It reads the trace the runtime publishes, is opt-in, and tree-shakes out of a
-production build that never sets `devtools`. Advanced hosts can mount
-`<DevToolsPanel/>` themselves or subscribe to `subscribeTrace(prefix, …)` to feed
-their own console logging or UI.
+Saves from 0.4 still load. Their scenario flags and evidence reports are ignored.
+
+If you depend on the scenario system, stay on `@caoergou/windows-xp@0.4`.

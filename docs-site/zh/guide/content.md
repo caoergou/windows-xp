@@ -47,7 +47,7 @@ export default function App() {
 | `app`                            | string                                   | 打开该节点的已注册应用 id，如 `'Notepad'`、`'InternetExplorer'`。                                                                                |
 | `content`                        | string（可选）                           | 文件内容，文本文件有效。                                                                                                                         |
 | `children`                       | object（可选）                           | 文件夹的子节点。                                                                                                                                 |
-| `locked` / `password` / `broken` | boolean / string（可选）                 | 解谜属性，可把普通文件变成关卡。完整交互模型见 [docs/PUZZLE-DESIGN.md](https://github.com/caoergou/windows-xp/blob/main/docs/PUZZLE-DESIGN.md)。 |
+| `locked` / `password` / `broken` | boolean / string（可选）                 | 加密或损坏的文件。用代码解锁的例子见[互动剧情](/zh/guide/scenarios)。 |
 
 **文件类型与应用关联：** `Notepad`（文本）、`PhotoViewer`（图片）、`InternetExplorer`（html/url）、`WindowsMediaPlayer`（音频/视频）。
 

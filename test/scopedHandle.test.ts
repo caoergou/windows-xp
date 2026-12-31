@@ -59,26 +59,6 @@ const mockHandle = (): XPHandle & { _emitted: XPEvent[] } => {
     emit: vi.fn((e: XPEvent) => emitted.push(e)),
     schedule: vi.fn(() => 'sched-1'),
     cancelSchedule: vi.fn(),
-    startLesson: vi.fn(() => true),
-    stopLesson: vi.fn(),
-    scenario: {
-      seekTo: vi.fn(() => false),
-      seekToIndex: vi.fn(),
-      stepBack: vi.fn(),
-      stepForward: vi.fn(),
-      exitRehearsal: vi.fn(),
-      getState: vi.fn(() => ({ active: false, index: -1, length: 0, beats: [] })),
-      setFlag: vi.fn(() => false),
-      getDebugState: vi.fn(() => ({
-        scenarioId: null,
-        flags: {},
-        fires: {},
-        journalLength: 0,
-        pending: [],
-        rehearsal: { active: false, index: -1, length: 0, beats: [] },
-        triggers: [],
-      })),
-    },
     getSnapshot: vi.fn(() => ({
       version: 1,
       fs: {
@@ -95,7 +75,6 @@ const mockHandle = (): XPHandle & { _emitted: XPEvent[] } => {
       openWindows: [],
       wallpaper: null,
       language: null,
-      flags: {},
     })),
     loadSnapshot: vi.fn(async () => {}),
     _emitted: emitted,
@@ -325,49 +304,5 @@ describe('createScopedHandle', () => {
     expect(scoped.capabilities.has('fs.read')).toBe(true);
     expect(scoped.capabilities.has('session.login')).toBe(true);
     expect(scoped.capabilities.has('session.logout')).toBe(false);
-  });
-});
-
-describe('settingEquals condition', () => {
-  it('evaluates true when setting matches', async () => {
-    const { evaluateCondition } = await import('../src/scenario/engine');
-    const ctx = {
-      flags: {},
-      journal: [],
-      fs: { exists: () => false, unlocked: () => false, content: () => null },
-      appSettings: {
-        get: (appId: string, key: string) => {
-          if (appId === 'DisplaySettings' && key === 'wallpaper') return 'bliss';
-          return undefined;
-        },
-      },
-    };
-    expect(
-      evaluateCondition(
-        { settingEquals: { appId: 'DisplaySettings', key: 'wallpaper', value: 'bliss' } },
-        ctx
-      )
-    ).toBe(true);
-    expect(
-      evaluateCondition(
-        { settingEquals: { appId: 'DisplaySettings', key: 'wallpaper', value: 'hills' } },
-        ctx
-      )
-    ).toBe(false);
-    expect(
-      evaluateCondition({ settingEquals: { appId: 'Unknown', key: 'foo', value: 'bar' } }, ctx)
-    ).toBe(false);
-  });
-
-  it('returns false when appSettings is not provided', async () => {
-    const { evaluateCondition } = await import('../src/scenario/engine');
-    const ctx = {
-      flags: {},
-      journal: [],
-      fs: { exists: () => false, unlocked: () => false, content: () => null },
-    };
-    expect(evaluateCondition({ settingEquals: { appId: 'A', key: 'k', value: 'v' } }, ctx)).toBe(
-      false
-    );
   });
 });

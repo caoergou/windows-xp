@@ -4,7 +4,7 @@
 
 Defined in: src/apps/InternetExplorer/types.ts:24
 
-One authored page in a scenario's in-world "web" (#219 / #134). It surfaces in
+One authored page in the in-world "web" (#219 / #134). It surfaces in
 the search engine (see `searchCorpus`) and, when the player clicks through,
 IE renders its `html` as the landing page. `match` lists the query terms that
 surface it (case-insensitive substring against the query).

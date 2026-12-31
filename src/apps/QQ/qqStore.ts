@@ -62,8 +62,6 @@ export interface QQDriver {
   chatProvider?: ChatProvider;
   /** Host-supplied moderation provider (#148). */
   moderationProvider?: ModerationProvider;
-  /** Read current scenario flags for context assembly (#148). */
-  getFlags?: () => Record<string, string | number | boolean | null>;
   /** Check a filesystem node's existence/locked state for context assembly (#148). */
   getFileSummary?: (path: string[]) => { exists: boolean; locked?: boolean; name: string } | null;
   /** Read recent events from the ring buffer for context assembly (#148). */
@@ -121,15 +119,6 @@ function assembleWorldContext(
 ): WorldContextItem[] {
   if (!selectors) return [];
   const items: WorldContextItem[] = [];
-
-  if (selectors.flags && drv.getFlags) {
-    const flags = drv.getFlags();
-    for (const name of selectors.flags) {
-      if (name in flags) {
-        items.push({ kind: 'flag', key: name, value: flags[name], author: 'system' });
-      }
-    }
-  }
 
   if (selectors.recentEvents && drv.getRecentEvents) {
     const events = drv.getRecentEvents();

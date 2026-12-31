@@ -55,7 +55,6 @@ export interface ScopedDescription {
   windows: ScopedWindowInfo[];
   desktop: ScopedDesktopItem[];
   recentEvents?: unknown[];
-  flags?: Record<string, unknown>;
 }
 
 export interface ScopedWindowInfo {

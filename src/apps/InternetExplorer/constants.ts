@@ -12,7 +12,7 @@ export const toWaybackUrl = (url: string): string => {
 export const DEFAULT_HOMEPAGE = 'https://web.archive.org/web/20060615000000/http://www.hao123.com/';
 
 // ── In-world search engine (#219 / #134) ─────────────────────────────────────
-// The scenario-layer search page lives inside IE at baidu.com; the player's
+// The search page lives inside IE at baidu.com; the player's
 // query rides in the URL (`?wd=`) so Back/Forward replay searches naturally.
 // google.com is blacklisted era-accurately, so a search there redirects here.
 export const SEARCH_ENGINE_HOME = 'http://www.baidu.com';

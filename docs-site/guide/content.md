@@ -49,10 +49,9 @@ the mode for portfolios, campaigns, and custom games.
 **File-type → app associations:** `Notepad` (text), `PhotoViewer` (images),
 `InternetExplorer` (html/url), `WindowsMediaPlayer` (audio/video).
 
-**Puzzle attributes.** Files and folders can be marked `locked`, `password`,
-or `broken` to turn them into puzzle gates. See
-[docs/PUZZLE-DESIGN.md](https://github.com/caoergou/windows-xp/blob/main/docs/PUZZLE-DESIGN.md)
-for the full interaction model.
+**Locked and broken files.** Files and folders can be marked `locked` (with a
+`password`) or `broken`. See [Interactive stories](/guide/scenarios) for an
+example that unlocks a folder from code.
 
 ## Wallpapers & avatar
 

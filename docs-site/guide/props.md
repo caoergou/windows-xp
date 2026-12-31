@@ -33,8 +33,6 @@ list.
 | `defaultWallpaper` | string                   | built-in      | Initial wallpaper — a wallpaper id or a direct image URL                                                                                                 |
 | `cultures`         | `CulturePackage[]`       | `[]`          | Culture packages extending/overriding built-in `en`/`zh`                                                                                                 |
 | `apps`             | `AppRegistryEntry[]`     | `[]`          | Custom applications merged over the built-in registry                                                                                                    |
-| `scenario`         | `Scenario`               | —             | Declarative scenario/story script: flags, triggers, and gated actions authored as plain JSON. See [Scenario system](/guide/scenarios)                    |
-| `lessons`          | `Lesson[]`               | —             | Guided lessons: data-driven Watch/Try/Do tutorials. Register them here, then start one via the `ref` handle. See [Guided lessons](/guide/lessons)        |
 | `markdown`         | `MarkdownOptions`        | —             | Markdown viewer options: `linkTarget` (`'ie'` \| `'external'`), custom `components`, and `remarkPlugins`. See [Build a blog on the desktop](/guide/blog) |
 
 ## Host integration
@@ -55,7 +53,6 @@ list.
 | Prop                      | Type                             | Default                               | Description                                                                                                                   |
 | ------------------------- | -------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | `onEvent`                 | `(e: XPEvent) => void`           | —                                     | Subscribe to every desktop event (see [Events](/guide/events))                                                                |
-| `devtools`                | boolean                          | `false`                               | Mount the Scenario / event DevTools overlay (dev-time; tree-shaken out when off). See [Scenario system](/guide/scenarios)     |
 | `disableContextMenuBlock` | boolean                          | `false` (`true` in `mode='embedded'`) | Allow the browser's right-click menu                                                                                          |
 | `disableDevToolsBlock`    | boolean                          | `false` (`true` in `mode='embedded'`) | Allow F12 / Ctrl+Shift+I/J/C                                                                                                  |
 | `disableGlobalShortcuts`  | boolean                          | `false` (`true` in `mode='embedded'`) | Disable every global-scope shortcut (Ctrl+Esc, Alt+F4, Alt+Tab, BSOD egg)                                                     |
