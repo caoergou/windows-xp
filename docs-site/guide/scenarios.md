@@ -1,5 +1,6 @@
 ---
 title: Scenario system
+description: "Write JSON scenarios that make the Windows XP desktop react to the player: unlock folders, show notifications, and change files."
 ---
 
 # Scenario system

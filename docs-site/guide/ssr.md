@@ -1,5 +1,6 @@
 ---
 title: SSR / Next.js
+description: "Load the Windows XP React component on the client only in the Next.js App Router, Pages Router, and Astro."
 ---
 
 # SSR / Next.js

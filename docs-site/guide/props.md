@@ -1,5 +1,6 @@
 ---
 title: Props reference
+description: "Every prop of the WindowsXP React component: login and boot flow, files, wallpapers, apps, embedding, and persistence."
 ---
 
 # Props reference

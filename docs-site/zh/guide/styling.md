@@ -1,5 +1,6 @@
 ---
 title: 样式定制
+description: "Windows XP 样式的作用域、支持的定制方式，以及不应依赖的类名。"
 ---
 
 # 样式定制

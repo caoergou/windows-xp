@@ -1,4 +1,7 @@
-import { defineConfig } from 'vitepress';
+import { defineConfig, type HeadConfig } from 'vitepress';
+
+const DOCS_URL = 'https://windows-xp.itseric.dev/docs/';
+const isApiPage = (path: string) => /^(zh\/)?api\//.test(path);
 
 // The docs site is served under the same GitHub Pages domain as the landing
 // page (#160), one level down at /docs/ (#214).
@@ -7,9 +10,48 @@ export default defineConfig({
   title: 'Windows XP Desktop Engine',
   description:
     'Docs for @caoergou/windows-xp — an embeddable, scriptable Windows XP desktop engine for React.',
+  srcExclude: ['README.md'],
   cleanUrls: true,
   lastUpdated: true,
   head: [['link', { rel: 'icon', href: '/favicon.ico' }]],
+
+  // The generated TypeDoc pages stay crawlable, but only guides are submitted.
+  sitemap: {
+    hostname: DOCS_URL,
+    transformItems: items => items.filter(item => !isApiPage(item.url)),
+  },
+
+  transformHead({ pageData, title, description, siteConfig }) {
+    const { relativePath } = pageData;
+    if (relativePath === '404.md') return [];
+    const toUrl = (path: string) =>
+      DOCS_URL + path.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '');
+    const url = toUrl(relativePath);
+    const isZh = relativePath.startsWith('zh/');
+    const head: HeadConfig[] = [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:type', content: 'website' }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:locale', content: isZh ? 'zh_CN' : 'en_US' }],
+      ['meta', { property: 'og:image', content: new URL('/images/og.png', DOCS_URL).href }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ];
+
+    const enPath = isZh ? relativePath.slice('zh/'.length) : relativePath;
+    const zhPath = `zh/${enPath}`;
+    if (siteConfig.pages.includes(enPath) && siteConfig.pages.includes(zhPath)) {
+      for (const [hreflang, path] of [
+        ['en', enPath],
+        ['zh-CN', zhPath],
+        ['x-default', enPath],
+      ]) {
+        head.push(['link', { rel: 'alternate', hreflang, href: toUrl(path) }]);
+      }
+    }
+    return head;
+  },
 
   themeConfig: {
     nav: [

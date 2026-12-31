@@ -1,5 +1,6 @@
 ---
 title: Props 参考
+description: "WindowsXP 组件的完整 props 参考：登录与开机、文件、壁纸、应用、嵌入方式和持久化。"
 ---
 
 # Props 参考

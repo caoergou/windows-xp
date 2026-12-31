@@ -1,5 +1,6 @@
 ---
 title: Guided lessons
+description: "Build step-by-step lessons on the Windows XP desktop that advance when the learner completes a real action."
 ---
 
 # Guided lessons

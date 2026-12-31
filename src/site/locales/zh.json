@@ -1,9 +1,10 @@
 {
-  "tagline": "回到千禧年的互联网——一个实机运行、可嵌入 React 的 Windows XP 桌面。",
+  "tagline": "可嵌入 React 的 Windows XP 桌面，实机运行，回到千禧年的互联网。",
   "hero.powerOn": "点击开机",
   "hero.mobileOpen": "进入桌面",
   "install.copy": "复制安装命令",
   "install.copied": "已复制",
+  "links.about": "介绍",
   "links.demoZh": "中文桌面",
   "links.demoEn": "English desktop",
   "links.docs": "文档",

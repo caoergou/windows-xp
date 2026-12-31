@@ -1,5 +1,6 @@
 ---
 title: Embedding in a host app
+description: "Embed the Windows XP desktop inside an existing web app: embedded mode, storage, branding, and small screens."
 ---
 
 # Embedding in a host app

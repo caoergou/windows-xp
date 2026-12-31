@@ -1,5 +1,6 @@
 ---
 title: Build a blog on the desktop
+description: "Turn Markdown files into a blog that opens in Windows XP windows, with permalinks, RSS, a sitemap, and static pages for search engines."
 ---
 
 # Build a blog on the desktop

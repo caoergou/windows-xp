@@ -1,5 +1,6 @@
 ---
 title: Make the desktop yours
+description: "Add your own files, folders, wallpapers, avatar, and culture packages to the Windows XP desktop using plain data."
 ---
 
 # Content: make the desktop yours

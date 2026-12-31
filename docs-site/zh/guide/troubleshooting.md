@@ -1,5 +1,6 @@
 ---
 title: 故障排查
+description: "排查 Windows XP React 组件的常见问题：白屏、窗口不保存、样式冲突和文件不显示。"
 ---
 
 # 故障排查

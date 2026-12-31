@@ -1,0 +1,44 @@
+/* Static intro on the demo pages. The delay keeps it from flashing on fast loads. */
+.demo-floor {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #000;
+  color: #fff;
+  font:
+    14px/1.6 Tahoma,
+    'Microsoft YaHei',
+    sans-serif;
+  animation: demo-floor-in 0.3s 0.6s both;
+}
+
+.demo-floor h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.demo-floor p {
+  max-width: 520px;
+}
+
+.demo-floor nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.demo-floor a {
+  color: #8fb4f0;
+}
+
+@keyframes demo-floor-in {
+  from {
+    color: #000;
+  }
+}

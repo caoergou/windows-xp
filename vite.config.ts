@@ -7,6 +7,7 @@ import pkg from './package.json';
 // Multi-page app (#160/#161, reshaped by #250): real HTML entries instead of
 // query-string routing on a single bundle.
 //   /            → landing page (one monitor, the millennium internet)
+//   /zh/         → landing page in Chinese
 //   /demo/zh/    → Chinese-context live XP desktop
 //   /demo/en/    → English-context live XP desktop
 //   /gallery/    → component gallery (was /?gallery)
@@ -36,6 +37,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         landing: resolve(__dirname, 'index.html'),
+        landingZh: resolve(__dirname, 'zh/index.html'),
         demoZh: resolve(__dirname, 'demo/zh/index.html'),
         demoEn: resolve(__dirname, 'demo/en/index.html'),
         gallery: resolve(__dirname, 'gallery/index.html'),

@@ -1,5 +1,6 @@
 ---
 title: Component gallery
+description: "Live gallery of the Windows XP-style React components in @caoergou/windows-xp, from buttons and dialogs to menus and tabs."
 ---
 
 # Component gallery

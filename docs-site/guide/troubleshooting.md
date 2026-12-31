@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+description: "Fix common problems with the Windows XP React component: windows that do not persist, style conflicts, and missing files."
 ---
 
 # Troubleshooting

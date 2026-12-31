@@ -1,5 +1,6 @@
 ---
 title: API 参考
+description: "Windows XP 桌面 React 组件的中文 API 速查手册，汇总常用的 props、方法、事件和类型。"
 ---
 
 # API 参考

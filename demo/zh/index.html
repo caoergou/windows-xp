@@ -4,12 +4,45 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Windows XP 中文桌面 demo — 2005–2007 中国互联网记忆：QQ、360、迅雷、暴风影音、酷狗、WPS。可嵌入、可编剧的桌面引擎实机演示。" />
-    <meta name="robots" content="index, follow" />
-    <title>中文桌面 · Windows XP Desktop Engine Demo</title>
+    <title>Windows XP 模拟器在线体验：浏览器里的中文 XP 桌面</title>
+    <meta
+      name="description"
+      content="在浏览器里打开复刻的中文 Windows XP 桌面，玩扫雷和纸牌，重温 QQ、360 安全卫士、迅雷、暴风影音和酷狗音乐，无需安装。"
+    />
+    <link rel="canonical" href="https://windows-xp.itseric.dev/demo/zh/" />
+    <link rel="alternate" hreflang="en" href="https://windows-xp.itseric.dev/demo/en/" />
+    <link rel="alternate" hreflang="zh" href="https://windows-xp.itseric.dev/demo/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://windows-xp.itseric.dev/demo/en/" />
+    <meta property="og:title" content="Windows XP 模拟器在线体验：浏览器里的中文 XP 桌面" />
+    <meta
+      property="og:description"
+      content="在浏览器里打开复刻的中文 Windows XP 桌面，玩扫雷和纸牌，重温 QQ、360 安全卫士、迅雷、暴风影音和酷狗音乐，无需安装。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://windows-xp.itseric.dev/demo/zh/" />
+    <meta property="og:image" content="https://windows-xp.itseric.dev/images/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/demo/floor.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown while the desktop loads; replaced by React. -->
+      <main class="demo-floor">
+        <h1>浏览器里的中文 Windows XP 桌面</h1>
+        <p>
+          玩扫雷和纸牌，用画图随手画两笔，或者打开 QQ、迅雷和酷狗音乐，重温 2000
+          年代的中文互联网。页面需要 JavaScript，加载可能要等一会儿。
+        </p>
+        <nav>
+          <a href="/demo/en/" hreflang="en">English desktop</a>
+          <a href="/zh/">项目介绍</a>
+          <a href="/docs/zh/">文档</a>
+        </nav>
+      </main>
+    </div>
     <script type="module" src="../../src/demo/zh-main.tsx"></script>
   </body>
 </html>

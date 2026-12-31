@@ -1,5 +1,6 @@
 ---
 title: Installation & quick start
+description: "Install the Windows XP desktop component for React from npm and render your first desktop in Vite, Next.js, or Create React App."
 ---
 
 # Installation

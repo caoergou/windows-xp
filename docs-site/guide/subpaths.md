@@ -1,5 +1,6 @@
 ---
 title: Subpath imports & primitives
+description: "Import only the Windows XP components, apps, hooks, or theme you need, including buttons and dialogs that work without a provider."
 ---
 
 # Subpath imports & standalone primitives

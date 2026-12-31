@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07090f" />
+    <title>Windows XP 桌面 React 组件：在线体验与 npm 安装</title>
+    <meta
+      name="description"
+      content="开源 React 组件，在浏览器里还原 Windows XP 桌面。可以在线体验，用 npm 安装，再换成自己的文件和应用。"
+    />
+    <meta name="author" content="caoergou" />
+    <link rel="canonical" href="https://windows-xp.itseric.dev/zh/" />
+    <link rel="alternate" hreflang="en" href="https://windows-xp.itseric.dev/" />
+    <link rel="alternate" hreflang="zh" href="https://windows-xp.itseric.dev/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://windows-xp.itseric.dev/" />
+    <meta property="og:title" content="Windows XP 桌面 React 组件：在线体验与 npm 安装" />
+    <meta
+      property="og:description"
+      content="开源 React 组件，在浏览器里还原 Windows XP 桌面。可以在线体验，用 npm 安装，再换成自己的文件和应用。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://windows-xp.itseric.dev/zh/" />
+    <meta property="og:image" content="https://windows-xp.itseric.dev/images/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/site/static.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "@caoergou/windows-xp",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "description": "在浏览器里渲染 Windows XP 桌面的 React 组件，可自定义内容，也可嵌入已有页面。",
+        "url": "https://windows-xp.itseric.dev/zh/",
+        "inLanguage": "zh",
+        "image": "https://windows-xp.itseric.dev/images/og.png",
+        "license": "https://opensource.org/licenses/MIT",
+        "downloadUrl": "https://www.npmjs.com/package/@caoergou/windows-xp",
+        "sameAs": "https://github.com/caoergou/windows-xp",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- First paint; replaced by the React landing. -->
+      <div class="site-floor">
+        <h1>可嵌入 React 的 Windows XP 桌面，实机运行，回到千禧年的互联网。</h1>
+        <p><a href="/demo/zh/">进入中文桌面</a> · <a href="/docs/zh/">文档</a></p>
+      </div>
+    </div>
+    <!-- Static on purpose: outside #root, so it is readable without JavaScript. -->
+    <section id="about" class="site-about">
+      <h2>这是什么？</h2>
+      <p>
+        <code>@caoergou/windows-xp</code> 是一个开源的 React 组件，可以在浏览器里渲染 Windows XP
+        桌面：开始菜单、任务栏、可拖动的窗口、系统音效，以及能实际使用的应用。你可以用它做作品集、博客、解谜游戏或活动页。上面这个桌面，就是你从
+        npm 安装的同一个组件。
+      </p>
+
+      <h2>装进你的 React 项目</h2>
+      <pre><code>npm install @caoergou/windows-xp react react-dom styled-components</code></pre>
+      <pre><code>import { WindowsXP } from '@caoergou/windows-xp';
+import '@caoergou/windows-xp/style.css';
+
+export default function App() {
+  return &lt;WindowsXP language="zh" autoLogin skipBoot /&gt;;
+}</code></pre>
+      <p>
+        支持 React 18 和 19。Next.js 里需要只在客户端加载，代码见
+        <a href="/docs/zh/guide/ssr">SSR 指南</a>。完整步骤见
+        <a href="/docs/zh/guide/getting-started">安装与快速开始</a>。
+      </p>
+
+      <h2>可以用来做什么</h2>
+      <ul>
+        <li>
+          <strong>作品集、个人主页</strong>：把项目放成<a href="/docs/zh/guide/content"
+            >桌面上的文件夹和文件</a
+          >。
+        </li>
+        <li>
+          <strong>博客</strong>：用窗口打开 Markdown 文章，支持<a href="/docs/zh/guide/blog"
+            >永久链接、RSS 和站点地图</a
+          >。
+        </li>
+        <li>
+          <strong>互动故事或游戏</strong>：打开文件、启动应用都会触发<a href="/docs/zh/guide/events"
+            >带类型的事件</a
+          >，由你的代码响应。
+        </li>
+        <li>
+          <strong>嵌进已有产品</strong>：<a href="/docs/zh/guide/embedding">嵌入模式</a
+          >不会占用宿主页面的快捷键和右键菜单。
+        </li>
+      </ul>
+
+      <h2>直接体验</h2>
+      <ul>
+        <li>
+          <a href="/demo/zh/">中文 Windows XP 桌面</a>：QQ、360
+          安全卫士、迅雷、酷狗音乐、扫雷和纸牌。
+        </li>
+        <li>
+          <a href="/demo/en/" hreflang="en">英文 Windows XP 桌面</a>：Winamp、iTunes、Norton
+          AntiVirus 和画图。
+        </li>
+        <li><a href="/gallery/" hreflang="en">XP 组件库</a>：按钮、对话框、菜单和标签页。</li>
+      </ul>
+
+      <h2>常见问题</h2>
+      <h3>这是 Windows XP 模拟器吗？</h3>
+      <p>
+        它用 React 和 CSS 复刻桌面的外观和操作，不运行真正的 Windows 系统，也不能打开
+        <code>.exe</code> 程序。
+      </p>
+      <h3>能只用 XP 风格的按钮和对话框吗？</h3>
+      <p>
+        可以，从
+        <code>@caoergou/windows-xp/components</code> 单独导入，不需要整个桌面。可用的组件见<a
+          href="/docs/zh/guide/subpaths"
+          >子路径导入指南</a
+        >。
+      </p>
+      <h3>免费吗？</h3>
+      <p>
+        代码采用
+        <a href="https://github.com/caoergou/windows-xp/blob/main/LICENSE">MIT 许可证</a>。Windows
+        XP 原版图标、音效、字体和壁纸归各自的权利人所有，不在该许可范围内。
+      </p>
+
+      <footer>
+        独立的爱好者项目，与微软没有关联，也未获其认可。
+        <a href="/" hreflang="en">English</a>
+      </footer>
+    </section>
+    <script type="module" src="/src/site/landing-main.tsx"></script>
+  </body>
+</html>
