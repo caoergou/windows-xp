@@ -28,7 +28,10 @@ test.describe('Issue #87 behavior fidelity', () => {
       expect(cursor).toContain(asset);
     }
 
-    const roles = await page.locator('[data-testid="desktop"]').evaluate(desktop => {
+    // While a window is opening, the desktop's busy cursor overrides its children.
+    const desktop = page.locator('[data-testid="desktop"]');
+    await expect(desktop).not.toHaveClass(/xp-progress/);
+    const roles = await desktop.evaluate(root => {
       const samples = [
         ['link', 'a', 'xp-link'],
         ['text', 'input', ''],
@@ -47,7 +50,7 @@ test.describe('Issue #87 behavior fidelity', () => {
         if (name === 'link') (element as HTMLAnchorElement).href = '#cursor-test';
         if (name === 'text') (element as HTMLInputElement).type = 'text';
         if (name === 'checkbox') (element as HTMLInputElement).type = 'checkbox';
-        desktop.appendChild(element);
+        root.appendChild(element);
         result[name] = getComputedStyle(element).cursor;
         element.remove();
       });
@@ -295,19 +298,22 @@ test.describe('Issue #87 behavior fidelity', () => {
     expect(menuBox.y + menuBox.height).toBeLessThanOrEqual(taskbarBox.y);
     await page.getByText('Tile Windows Vertically', { exact: true }).click();
 
-    const boxes = await page.locator('.xp-window').evaluateAll(elements =>
-      elements
-        .map(element => element.getBoundingClientRect())
-        .map(rect => ({ x: rect.x, y: rect.y, width: rect.width, height: rect.height }))
-        .sort((a, b) => a.x - b.x)
-    );
     const viewport = page.viewportSize();
     if (!viewport) throw new Error('A fixed viewport is required for the layout assertion');
     const halfWidth = viewport.width / 2;
-    expect(boxes[0].x).toBeCloseTo(0, 0);
-    expect(boxes[1].x).toBeCloseTo(halfWidth, 0);
-    expect(boxes[0].width).toBeCloseTo(halfWidth, 0);
-    expect(Math.abs(boxes[0].height - (viewport.height - 30))).toBeLessThanOrEqual(1);
+    // The layout can land a frame after the click, so retry until it settles.
+    await expect(async () => {
+      const boxes = await page.locator('.xp-window').evaluateAll(elements =>
+        elements
+          .map(element => element.getBoundingClientRect())
+          .map(rect => ({ x: rect.x, y: rect.y, width: rect.width, height: rect.height }))
+          .sort((a, b) => a.x - b.x)
+      );
+      expect(boxes[0].x).toBeCloseTo(0, 0);
+      expect(boxes[1].x).toBeCloseTo(halfWidth, 0);
+      expect(boxes[0].width).toBeCloseTo(halfWidth, 0);
+      expect(Math.abs(boxes[0].height - (viewport.height - 30))).toBeLessThanOrEqual(1);
+    }).toPass({ timeout: 5000 });
   });
 
   test('Show the Desktop restores exactly the windows hidden by the previous command', async ({
