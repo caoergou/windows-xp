@@ -15,7 +15,8 @@ permissions:
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    # Playwright 1.57 has no Chromium build for the Ubuntu 26.04 ubuntu-latest image.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
