@@ -1,5 +1,6 @@
 ---
 title: Styling
+description: "How the Windows XP styles are scoped, which customization points are supported, and which class names to avoid."
 ---
 
 # Styling

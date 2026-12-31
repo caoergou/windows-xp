@@ -1,5 +1,6 @@
 ---
 title: Keyboard shortcuts
+description: "All keyboard shortcuts in the Windows XP desktop for React, with their ids and how to remap or disable them."
 ---
 
 # Keyboard shortcuts

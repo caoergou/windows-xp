@@ -26,4 +26,5 @@ features:
   - title: 随处嵌入
     details: 一个 `<WindowsXP>` 组件，每实例存储隔离，兼容 Next.js 等 SSR 框架，并可按需单独导入 XP 按钮、对话框等基础组件。
     link: /zh/guide/embedding
+description: "@caoergou/windows-xp 文档：在浏览器里渲染可自定义 Windows XP 桌面的 React 组件。"
 ---

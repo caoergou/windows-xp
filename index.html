@@ -7,36 +7,33 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#07090f" />
+    <title>Windows XP Desktop for React: Live Demo &amp; npm Component</title>
     <meta
       name="description"
-      content="The millennium internet — a live, embeddable Windows XP desktop for React. Drag a real, running desktop right on the page; drive it with an imperative API; inject your own content."
-    />
-    <meta
-      name="keywords"
-      content="Windows XP, desktop engine, React, embeddable, scriptable, retro, Y2K, nostalgia, component library, QQ, Winamp"
+      content="An open-source React component that puts a working Windows XP desktop in the browser. Try the live demo, install it from npm, and add your own files and apps."
     />
     <meta name="author" content="caoergou" />
-    <meta property="og:title" content="The millennium internet · 回到千禧年的互联网" />
+    <link rel="canonical" href="https://windows-xp.itseric.dev/" />
+    <link rel="alternate" hreflang="en" href="https://windows-xp.itseric.dev/" />
+    <link rel="alternate" hreflang="zh" href="https://windows-xp.itseric.dev/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://windows-xp.itseric.dev/" />
+    <meta
+      property="og:title"
+      content="Windows XP Desktop for React: Live Demo &amp; npm Component"
+    />
     <meta
       property="og:description"
-      content="A live, embeddable Windows XP desktop for React. The landing page IS the product — a real desktop you can drag."
+      content="An open-source React component that puts a working Windows XP desktop in the browser. Try the live demo, install it from npm, and add your own files and apps."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
     <meta property="og:url" content="https://windows-xp.itseric.dev/" />
     <meta property="og:image" content="https://windows-xp.itseric.dev/images/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="The millennium internet · 回到千禧年的互联网" />
-    <meta
-      name="twitter:description"
-      content="A live, embeddable Windows XP desktop for React. Drag a real, running desktop on the page."
-    />
-    <meta name="twitter:image" content="https://windows-xp.itseric.dev/images/og.png" />
-    <link rel="canonical" href="https://windows-xp.itseric.dev/" />
-    <link rel="preload" as="image" href="/images/desktop_bg.jpg" />
-    <title>The millennium internet · Windows XP Desktop Engine for React</title>
+    <link rel="stylesheet" href="/src/site/static.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -44,11 +41,18 @@
         "name": "@caoergou/windows-xp",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Web",
-        "description": "A live, embeddable, scriptable Windows XP desktop engine for React — typed events, imperative ref handle, injectable filesystem and culture packages.",
+        "description": "A React component that renders a customizable, embeddable Windows XP desktop in the browser.",
         "url": "https://windows-xp.itseric.dev/",
+        "inLanguage": "en",
+        "image": "https://windows-xp.itseric.dev/images/og.png",
+        "license": "https://opensource.org/licenses/MIT",
         "downloadUrl": "https://www.npmjs.com/package/@caoergou/windows-xp",
-        "codeRepository": "https://github.com/caoergou/windows-xp",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+        "sameAs": "https://github.com/caoergou/windows-xp",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       }
     </script>
     <!-- Legacy query-string routes (#160): redirect to the new multi-page paths. -->
@@ -69,97 +73,97 @@
         }
       })();
     </script>
-    <style>
-      html,
-      body {
-        margin: 0;
-        height: 100%;
-        background: #07090f;
-      }
-      /* Static first-paint / no-JS floor: real marketing copy for SEO and for
-         the ~1s before the engine embed lazy-loads. The React landing renders
-         its own real-DOM copy over this; kept inside <noscript> as the no-JS floor. */
-      #ssr-floor {
-        position: fixed;
-        inset: 0;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 18px;
-        text-align: center;
-        padding: 24px;
-        color: #fff;
-        font-family: 'Trebuchet MS', Tahoma, sans-serif;
-        background:
-          linear-gradient(rgba(0, 40, 104, 0.35), rgba(0, 40, 104, 0.5)),
-          url('/images/desktop_bg.jpg') center / cover no-repeat;
-      }
-      #ssr-floor h1 {
-        font-size: clamp(28px, 5vw, 52px);
-        margin: 0;
-        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-      }
-      #ssr-floor p {
-        max-width: 640px;
-        font-size: clamp(14px, 2vw, 18px);
-        line-height: 1.6;
-        margin: 0;
-        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
-      }
-      #ssr-floor .links {
-        display: flex;
-        gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      #ssr-floor a {
-        color: #fff;
-        background: rgba(0, 0, 0, 0.35);
-        border: 1px solid rgba(255, 255, 255, 0.5);
-        padding: 8px 16px;
-        border-radius: 4px;
-        text-decoration: none;
-        font-size: 15px;
-      }
-    </style>
   </head>
   <body>
     <div id="root">
-      <!-- First-paint poster + real marketing copy (replaced by the React landing,
-           which re-renders the same copy as real DOM). -->
-      <div id="ssr-floor">
-        <h1>The millennium internet</h1>
-        <p>
-          A live, embeddable Windows&nbsp;XP desktop for React. This page is not a screenshot —
-          it loads a real, running desktop you can drag, and drives itself with the same
-          imperative API you get. 回到千禧年的互联网：实机运行、可嵌入的桌面引擎。
-        </p>
-        <div class="links">
-          <a href="demo/zh/">进入中文桌面</a>
-          <a href="demo/en/">Enter the English desktop</a>
-          <a href="docs/">Docs</a>
-          <a href="gallery/">Component gallery</a>
-          <a href="https://github.com/caoergou/windows-xp">GitHub</a>
-        </div>
+      <!-- First paint; replaced by the React landing. -->
+      <div class="site-floor">
+        <h1>A Windows XP desktop for React: the millennium internet, live and embeddable.</h1>
+        <p><a href="/demo/en/">Open the English desktop</a> · <a href="/docs/">Docs</a></p>
       </div>
     </div>
-    <noscript>
-      <div style="padding: 24px; font-family: Tahoma, sans-serif">
-        <h1>The millennium internet · 回到千禧年的互联网</h1>
-        <p>
-          A live, embeddable Windows XP desktop for React. JavaScript is required for the live
-          desktop, but you can still open the demos directly:
-        </p>
-        <ul>
-          <li><a href="demo/zh/">中文桌面 demo</a></li>
-          <li><a href="demo/en/">English desktop demo</a></li>
-          <li><a href="docs/">Documentation</a></li>
-          <li><a href="gallery/">Component gallery</a></li>
-          <li><a href="https://github.com/caoergou/windows-xp">GitHub repository</a></li>
-        </ul>
-      </div>
-    </noscript>
-    <script type="module" src="./src/site/landing-main.tsx"></script>
+    <!-- Static on purpose: outside #root, so it is readable without JavaScript. -->
+    <section id="about" class="site-about">
+      <h2>What is this?</h2>
+      <p>
+        <code>@caoergou/windows-xp</code> is an open-source React component that renders a Windows
+        XP desktop in the browser: Start menu, taskbar, draggable windows, sounds, and working apps.
+        Use it as a portfolio, a blog, a puzzle game, or a themed campaign page. The desktop above
+        is the same component you install from npm.
+      </p>
+
+      <h2>Add it to a React app</h2>
+      <pre><code>npm install @caoergou/windows-xp react react-dom styled-components</code></pre>
+      <pre><code>import { WindowsXP } from '@caoergou/windows-xp';
+import '@caoergou/windows-xp/style.css';
+
+export default function App() {
+  return &lt;WindowsXP autoLogin skipBoot /&gt;;
+}</code></pre>
+      <p>
+        It supports React 18 and 19. For Next.js, load it on the client only; the
+        <a href="/docs/guide/ssr">SSR guide</a> has the code. See the
+        <a href="/docs/guide/getting-started">installation guide</a> for the rest.
+      </p>
+
+      <h2>What you can build</h2>
+      <ul>
+        <li>
+          <strong>Portfolio or personal site:</strong> your projects become
+          <a href="/docs/guide/content">folders and files on the desktop</a>.
+        </li>
+        <li>
+          <strong>Blog:</strong> Markdown posts open in windows, with
+          <a href="/docs/guide/blog">permalinks, RSS, and a sitemap</a>.
+        </li>
+        <li>
+          <strong>Interactive story or game:</strong> your code reacts to
+          <a href="/docs/guide/events">typed events</a> such as opening a file or launching an app.
+        </li>
+        <li>
+          <strong>Part of an existing product:</strong>
+          <a href="/docs/guide/embedding">embedded mode</a> leaves the host page's shortcuts and
+          right-click menu alone.
+        </li>
+      </ul>
+
+      <h2>Try the desktops</h2>
+      <ul>
+        <li>
+          <a href="/demo/en/">English Windows XP desktop</a>: Minesweeper, Solitaire, Paint, Winamp,
+          and iTunes.
+        </li>
+        <li>
+          <a href="/demo/zh/" hreflang="zh">Chinese Windows XP desktop</a>: QQ, 360 Safe Guard,
+          Thunder, and Kugou Music.
+        </li>
+        <li><a href="/gallery/">XP component gallery</a>: buttons, dialogs, menus, and tabs.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <h3>Is this a Windows XP emulator?</h3>
+      <p>
+        No. It recreates the desktop with React and CSS. It does not run Windows or
+        <code>.exe</code> files.
+      </p>
+      <h3>Can I use only the XP-style buttons and dialogs?</h3>
+      <p>
+        Yes. Import them from <code>@caoergou/windows-xp/components</code> without the desktop. The
+        <a href="/docs/guide/subpaths">subpath imports guide</a> lists what is available.
+      </p>
+      <h3>Is it free?</h3>
+      <p>
+        The code is
+        <a href="https://github.com/caoergou/windows-xp/blob/main/LICENSE">MIT licensed</a>. The
+        original Windows XP icons, sounds, fonts, and wallpapers belong to their owners and are not
+        covered by that license.
+      </p>
+
+      <footer>
+        An independent fan project, not affiliated with or endorsed by Microsoft.
+        <a href="/zh/" hreflang="zh">中文</a>
+      </footer>
+    </section>
+    <script type="module" src="/src/site/landing-main.tsx"></script>
   </body>
 </html>

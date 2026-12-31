@@ -46,13 +46,13 @@ const HERO_FS: Record<string, FileNode> = {
   中文桌面: {
     type: 'external_link',
     name: '中文桌面',
-    href: 'demo/zh/',
+    href: '/demo/zh/',
     newTab: false,
   },
   'English Desktop': {
     type: 'external_link',
     name: 'English Desktop',
-    href: 'demo/en/',
+    href: '/demo/en/',
     newTab: false,
   },
 };

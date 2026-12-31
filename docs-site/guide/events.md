@@ -1,5 +1,6 @@
 ---
 title: Events & imperative control
+description: "Listen to typed desktop events with onEvent, and use the XPHandle ref to open apps, read and write files, and save snapshots."
 ---
 
 # Events and imperative control

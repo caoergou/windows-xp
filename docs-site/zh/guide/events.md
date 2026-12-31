@@ -1,5 +1,6 @@
 ---
 title: 事件与命令式控制
+description: "用 onEvent 监听桌面上带类型的事件，用 XPHandle ref 打开应用、读写文件和保存快照。"
 ---
 
 # 事件与命令式控制

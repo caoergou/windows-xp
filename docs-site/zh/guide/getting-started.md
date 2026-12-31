@@ -1,5 +1,6 @@
 ---
 title: 安装与快速开始
+description: "用 npm 安装 Windows XP 桌面 React 组件，在 Vite、Next.js 或 Create React App 项目里渲染第一个桌面。"
 ---
 
 # 安装

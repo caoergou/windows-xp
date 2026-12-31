@@ -9,9 +9,10 @@ const HeroDesktop = React.lazy(() => import('./HeroDesktop'));
  * Landing page v3 (#250) — "one monitor, one room, the millennium internet".
  * A single act: a CRT monitor glowing in a dark room, running the real engine.
  * All explanation is diegetic (readme + desktop shortcuts inside the screen) or
- * lives in docs; the page carries one tagline, one install command and one
- * quiet line of links. No sections, no page-level XP chrome — the only taskbar
- * anywhere is the genuine one inside the desktop.
+ * lives in docs; the first screen carries one tagline, one install command and
+ * one quiet line of links. No page-level XP chrome — the only taskbar anywhere
+ * is the genuine one inside the desktop. The static #about section below the
+ * fold lives in index.html and zh/index.html, outside the React root.
  */
 
 const prefersReducedMotion = () =>
@@ -21,7 +22,6 @@ const isSmallViewport = () =>
   typeof window !== 'undefined' && window.matchMedia?.('(max-width: 520px)').matches;
 
 const GlobalReset = createGlobalStyle`
-  #ssr-floor { display: none !important; }
   html, body {
     margin: 0;
     background: #07090f;
@@ -213,8 +213,7 @@ const QuietLine = styled.nav`
   font-size: 12.5px;
   letter-spacing: 0.4px;
   color: #4c5a75;
-  a,
-  button {
+  a {
     color: #7c8aa5;
     text-decoration: none;
     background: none;
@@ -236,8 +235,7 @@ const QuietLine = styled.nav`
   @media (max-width: 520px) {
     font-size: 15px;
     gap: 10px 0;
-    a[data-demo],
-    button {
+    a[data-demo] {
       padding: 8px 10px;
     }
     a[data-demo] {
@@ -250,7 +248,7 @@ const QuietLine = styled.nav`
 const INSTALL_CMD = 'npm install @caoergou/windows-xp';
 
 const Landing: React.FC = () => {
-  const { t, lang, setLang } = useSiteI18n();
+  const { t, lang } = useSiteI18n();
   const reduced = prefersReducedMotion();
   // ≤520px the live desktop is illegible — serve the poster + big demo links
   // instead of a shrunken engine (honest and fast beats interactive and broken).
@@ -291,7 +289,7 @@ const Landing: React.FC = () => {
     }
   };
 
-  const demoHref = lang === 'zh' ? 'demo/zh/' : 'demo/en/';
+  const demoHref = lang === 'zh' ? '/demo/zh/' : '/demo/en/';
 
   return (
     <Page>
@@ -335,23 +333,25 @@ const Landing: React.FC = () => {
       </InstallPill>
 
       <QuietLine aria-label="site">
-        <a href="demo/zh/" data-demo>
+        <a href="#about">{t('links.about')}</a>
+        <span className="sep">·</span>
+        <a href="/demo/zh/" hrefLang="zh" data-demo>
           {t('links.demoZh')}
         </a>
         <span className="sep">·</span>
-        <a href="demo/en/" data-demo>
+        <a href="/demo/en/" hrefLang="en" data-demo>
           {t('links.demoEn')}
         </a>
         <span className="sep">·</span>
-        <a href="docs/">{t('links.docs')}</a>
+        <a href={lang === 'zh' ? '/docs/zh/' : '/docs/'}>{t('links.docs')}</a>
         <span className="sep">·</span>
-        <a href="gallery/">{t('links.gallery')}</a>
+        <a href="/gallery/">{t('links.gallery')}</a>
         <span className="sep">·</span>
         <a href="https://github.com/caoergou/windows-xp">GitHub</a>
         <span className="sep">·</span>
-        <button onClick={() => setLang(lang === 'en' ? 'zh' : 'en')} title="language">
+        <a href={lang === 'en' ? '/zh/' : '/'} hrefLang={lang === 'en' ? 'zh' : 'en'}>
           {t('lang.switch')}
-        </button>
+        </a>
       </QuietLine>
     </Page>
   );

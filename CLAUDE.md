@@ -417,6 +417,12 @@ The landing page is the single-act "one monitor, one room, the millennium
 internet" design (#250): live hero desktop with the real Notepad auto-typing
 (`autoTypeText`/`autoTypeSpeed` props), zh/en `external_link` desktop shortcuts,
 tagline + install pill + quiet link line, glass box relocated to `/lab/`.
+
+`/` is English and `/zh/` is Chinese; neither follows the browser language. The
+`#about` copy is static HTML in `index.html` and `zh/index.html`, outside
+`#root`, so crawlers can read it without JavaScript. Keep both files in step,
+and list new public pages in `public/sitemap.xml` (docs generate their own).
+
 Still open:
 
 - [ ] **Landing page hero boot animation**: Remove `skipBoot` from

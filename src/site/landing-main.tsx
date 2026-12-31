@@ -6,7 +6,7 @@ import '../scoped.css';
 // Landing page entry (#160). The engine embed itself is lazy-loaded inside
 // Landing → HeroDesktop, keeping this entry lean (§7.7 budget).
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
-  <SiteI18nProvider>
+  <SiteI18nProvider lang={document.documentElement.lang === 'zh' ? 'zh' : 'en'}>
     <Landing />
   </SiteI18nProvider>
 );

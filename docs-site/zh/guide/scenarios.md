@@ -1,5 +1,6 @@
 ---
 title: 场景系统
+description: "用 JSON 场景让 Windows XP 桌面响应玩家操作：解锁文件夹、弹出通知、修改文件。"
 ---
 
 # 场景系统

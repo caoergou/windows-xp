@@ -47,13 +47,13 @@ test.describe('Landing page (#250)', () => {
   test('the quiet line links every destination and the demos are real links', async ({ page }) => {
     await page.goto('./');
     const nav = page.locator('nav[aria-label="site"]');
-    await expect(nav.locator('a[href="demo/zh/"]')).toBeVisible();
-    await expect(nav.locator('a[href="demo/en/"]')).toBeVisible();
-    await expect(nav.locator('a[href="docs/"]')).toBeVisible();
-    await expect(nav.locator('a[href="gallery/"]')).toBeVisible();
+    await expect(nav.locator('a[href="/demo/zh/"]')).toBeVisible();
+    await expect(nav.locator('a[href="/demo/en/"]')).toBeVisible();
+    await expect(nav.locator('a[href="/docs/"]')).toBeVisible();
+    await expect(nav.locator('a[href="/gallery/"]')).toBeVisible();
     await expect(nav.locator('a[href="https://github.com/caoergou/windows-xp"]')).toBeVisible();
 
-    await nav.locator('a[href="demo/zh/"]').click();
+    await nav.locator('a[href="/demo/zh/"]').click();
     await expect(page).toHaveURL(/\/demo\/zh\/$/);
     await expect(page.locator('[data-testid="taskbar"]')).toBeVisible({ timeout: 20000 });
   });
@@ -87,8 +87,8 @@ test.describe('Landing page (#250)', () => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('./');
     await expect(page.getByRole('heading', { name: /millennium/i })).toBeVisible();
-    await expect(page.locator('a[href="demo/zh/"]').first()).toBeVisible();
-    await expect(page.locator('a[href="demo/en/"]').first()).toBeVisible();
+    await expect(page.locator('a[href="/demo/zh/"]').first()).toBeVisible();
+    await expect(page.locator('a[href="/demo/en/"]').first()).toBeVisible();
     // The desktop still comes up, with the greeter fully typed instantly.
     const editor = page.locator('[data-xp-anchor="notepad.textarea"]');
     await expect(editor).toBeVisible({ timeout: 8000 });
@@ -104,6 +104,52 @@ test.describe('Landing page (#250)', () => {
     await expect(poster).toHaveAttribute('href', /demo\/(zh|en)\/$/);
     await page.waitForTimeout(2500); // past the auto power-on window
     await expect(page.locator('[data-xp-anchor="notepad.textarea"]')).toHaveCount(0);
+  });
+});
+
+test.describe('Search-engine content', () => {
+  const PAGES = [
+    { path: './', lang: 'en', url: '/', heading: /Windows XP desktop for React/ },
+    { path: './zh/', lang: 'zh', url: '/zh/', heading: /Windows XP 桌面/ },
+    { path: './demo/en/', lang: 'en', url: '/demo/en/', heading: /Windows XP desktop/ },
+    { path: './demo/zh/', lang: 'zh', url: '/demo/zh/', heading: /Windows XP 桌面/ },
+  ];
+
+  test('static HTML has copy, canonical, and reciprocal hreflang', async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    for (const { path, lang, url, heading } of PAGES) {
+      await page.goto(path);
+      await expect(page.locator('html')).toHaveAttribute('lang', lang);
+      await expect(page.locator('h1')).toHaveCount(1);
+      await expect(page.locator('h1')).toHaveText(heading);
+      const canonical = page.locator('link[rel="canonical"]');
+      await expect(canonical).toHaveAttribute('href', `https://windows-xp.itseric.dev${url}`);
+      const alternates = await page
+        .locator('link[rel="alternate"]')
+        .evaluateAll(links => links.map(link => link.getAttribute('hreflang')));
+      expect(alternates).toEqual(['en', 'zh', 'x-default']);
+    }
+    await context.close();
+  });
+
+  test('each landing URL keeps its own language and links to the other', async ({ browser }) => {
+    // A Chinese browser on `/` must still get the English page.
+    const context = await browser.newContext({ locale: 'zh-CN' });
+    const page = await context.newPage();
+    await page.goto('./');
+    const nav = page.locator('nav[aria-label="site"]');
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('h1')).toHaveText(/Windows XP desktop for React/);
+    await expect(page.locator('#about')).toContainText('What is this?');
+
+    await nav.locator('a[href="/zh/"]').click();
+    await expect(page).toHaveURL(/\/zh\/$/);
+    await expect(page.locator('h1')).toHaveText(/Windows XP 桌面/);
+    await expect(page.locator('#about')).toContainText('这是什么？');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh');
+    await expect(nav.locator('a[href="/"]')).toBeVisible();
+    await context.close();
   });
 });
 

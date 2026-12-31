@@ -1,5 +1,6 @@
 ---
 title: 键盘快捷键
+description: "Windows XP 桌面组件的全部键盘快捷键，以及如何按 id 修改或禁用。"
 ---
 
 # 键盘快捷键

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://windows-xp.itseric.dev/sitemap.xml
+Sitemap: https://windows-xp.itseric.dev/docs/sitemap.xml

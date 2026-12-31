@@ -1,9 +1,10 @@
 {
-  "tagline": "The millennium internet — a live, embeddable Windows XP desktop for React.",
+  "tagline": "A Windows XP desktop for React: the millennium internet, live and embeddable.",
   "hero.powerOn": "Click to power on",
   "hero.mobileOpen": "Open the desktop",
   "install.copy": "Copy the install command",
   "install.copied": "Copied",
+  "links.about": "About",
   "links.demoZh": "中文桌面",
   "links.demoEn": "English desktop",
   "links.docs": "Docs",

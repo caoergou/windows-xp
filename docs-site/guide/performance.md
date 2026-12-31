@@ -1,5 +1,6 @@
 ---
 title: Performance
+description: "Load the Windows XP desktop faster: choose the right entry point, skip the boot sequence, and understand the bundle."
 ---
 
 # Performance

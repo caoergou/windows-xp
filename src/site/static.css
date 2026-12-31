@@ -1,0 +1,91 @@
+/* Styles for the static HTML of the landing pages (index.html, zh/index.html). */
+html,
+body {
+  margin: 0;
+  background: #07090f;
+}
+
+.site-floor {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+  font-family: 'Trebuchet MS', Tahoma, 'Microsoft YaHei', sans-serif;
+}
+
+.site-floor h1 {
+  max-width: 720px;
+  margin: 0;
+  font-size: clamp(17px, 2.4vw, 24px);
+  font-weight: normal;
+  line-height: 1.55;
+}
+
+.site-about {
+  max-width: 720px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 48px 20px 72px;
+  color: #b9c9e4;
+  font-family: 'Trebuchet MS', Tahoma, 'Microsoft YaHei', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.site-about h2 {
+  margin: 44px 0 12px;
+  color: #e8eef7;
+  font-size: 20px;
+}
+
+.site-about h3 {
+  margin: 24px 0 4px;
+  color: #dbe5f5;
+  font-size: 15px;
+}
+
+.site-about p {
+  margin: 0 0 12px;
+}
+
+.site-about ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.site-about li {
+  margin-bottom: 8px;
+}
+
+.site-floor a,
+.site-about a {
+  color: #8fb4f0;
+}
+
+.site-about code {
+  font-family: 'Courier New', monospace;
+  font-size: 13.5px;
+}
+
+.site-about pre {
+  overflow-x: auto;
+  margin: 0 0 12px;
+  padding: 14px 16px;
+  border: 1px solid rgba(143, 180, 240, 0.28);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.site-about footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(143, 180, 240, 0.2);
+  color: #8593ad;
+  font-size: 13px;
+}

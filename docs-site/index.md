@@ -26,4 +26,5 @@ features:
   - title: Embed anywhere
     details: One `WindowsXP` component, isolated storage per instance, works with Next.js and other SSR frameworks, and individual UI primitives can be imported separately.
     link: /guide/embedding
+description: "Documentation for @caoergou/windows-xp, a React component that renders a customizable Windows XP desktop in the browser."
 ---

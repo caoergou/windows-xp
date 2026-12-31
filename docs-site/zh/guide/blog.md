@@ -1,5 +1,6 @@
 ---
 title: 在桌面上搭建博客
+description: "把 Markdown 文章放进 Windows XP 桌面，用窗口打开，并生成永久链接、RSS、站点地图和可收录的静态页。"
 ---
 
 # 在桌面上搭建博客

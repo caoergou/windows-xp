@@ -1,5 +1,6 @@
 ---
 title: SSR / Next.js
+description: "在 Next.js App Router、Pages Router 等项目里，只在客户端加载 Windows XP React 组件。"
 ---
 
 # SSR / Next.js

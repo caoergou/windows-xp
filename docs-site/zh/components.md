@@ -1,5 +1,6 @@
 ---
 title: 组件画廊
+description: "@caoergou/windows-xp 里 Windows XP 风格 React 组件的实时画廊，包括按钮、对话框、菜单和标签页。"
 ---
 
 # 组件画廊
